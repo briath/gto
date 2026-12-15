@@ -12,7 +12,7 @@ from DREAM_and_DeepCFR.workers.la.AvrgWrapper import AvrgTrainingArgs
 from DREAM_and_DeepCFR.workers.la.sampling_algorithms.LearnedBaselineLearner import BaselineArgs
 from PokerRL.game import bet_sets
 from PokerRL.game.games import DiscretizedNLLeduc
-from PokerRL.game.wrappers import FlatLimitPokerEnvBuilder
+from PokerRL.game.wrappers import FlatLimitPokerEnvBuilder, VanillaEnvBuilder
 from PokerRL.rl.base_cls.TrainingProfileBase import TrainingProfileBase
 from PokerRL.rl.neural.AvrgStrategyNet import AvrgNetArgs
 from PokerRL.rl.neural.DuelingQNet import DuelingQArgs
@@ -117,7 +117,7 @@ class TrainingProfile(TrainingProfileBase):
 
                  ):
         if nn_type == "feedforward":
-            env_bldr_cls = FlatLimitPokerEnvBuilder
+            env_bldr_cls = FlatLimitPokerEnvBuilder if game_cls.IS_FIXED_LIMIT_GAME else VanillaEnvBuilder
 
             from PokerRL.rl.neural.MainPokerModuleFLAT import MPMArgsFLAT
 

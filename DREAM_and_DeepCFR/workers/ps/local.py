@@ -126,7 +126,7 @@ class ParameterServer(ParameterServerBase):
             state["avrg_optim"] = self._avrg_optim.state_dict()
             state["avrg_lr_sched"] = self._avrg_lr_scheduler.state_dict()
 
-        if self._BASELINE:
+        if self._BASELINE and hasattr(self, "_baseline_net"):
             state["baseline_net"] = self._baseline_net.state_dict()
             state["baseline_optim"] = self._baseline_optim.state_dict()
 
@@ -152,7 +152,7 @@ class ParameterServer(ParameterServerBase):
             self._avrg_optim.load_state_dict(state["avrg_optim"])
             self._avrg_lr_scheduler.load_state_dict(state["avrg_lr_sched"])
 
-        if self._BASELINE:
+        if self._BASELINE and "baseline_net" in state:
             self._baseline_net.load_state_dict(state["baseline_net"])
             self._baseline_optim.load_state_dict(state["baseline_optim"])
 

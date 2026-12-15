@@ -84,18 +84,18 @@ class _CardGroupEmb(nn.Module):
     def forward(self, ranks, suits, cards):
         bs, n_cards = cards.shape
 
-        r = ranks.view(-1)
-        valid_r = r.ge(0).unsqueeze(1).to(torch.float32)
-        r = r.clamp(min=0)
+        r = ranks.reshape(-1)
+        valid_r = r.ge(0).logical_and(r.lt(self._env_bldr.rules.N_RANKS)).unsqueeze(1).to(torch.float32)
+        r = r.clamp(min=0, max=self._env_bldr.rules.N_RANKS - 1)
         embs = self.rank(r) * valid_r
 
         if self._env_bldr.rules.SUITS_MATTER:
-            s = suits.view(-1)
-            c = cards.view(-1)
-            valid_s = s.ge(0).unsqueeze(1).to(torch.float32)
-            valid_c = c.ge(0).unsqueeze(1).to(torch.float32)
-            s = s.clamp(min=0)
-            c = c.clamp(min=0)
+            s = suits.reshape(-1)
+            c = cards.reshape(-1)
+            valid_s = s.ge(0).logical_and(s.lt(self._env_bldr.rules.N_SUITS)).unsqueeze(1).to(torch.float32)
+            valid_c = c.ge(0).logical_and(c.lt(self._env_bldr.rules.N_CARDS_IN_DECK)).unsqueeze(1).to(torch.float32)
+            s = s.clamp(min=0, max=self._env_bldr.rules.N_SUITS - 1)
+            c = c.clamp(min=0, max=self._env_bldr.rules.N_CARDS_IN_DECK - 1)
 
             embs += self.card(c) * valid_c + self.suit(s) * valid_s
 

@@ -25,9 +25,9 @@ class VanillaWrapper(Wrapper):
         self.env.print_obs(wrapped_obs)
 
     def get_current_obs(self, env_obs=None):
-        if env_obs:
+        if env_obs is not None:
             return env_obs
-        return self.env.get_current_obs()
+        return self.env.get_current_obs(is_terminal=False)
 
     def state_dict(self):
         return {
