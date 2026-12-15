@@ -1,0 +1,27 @@
+{
+  "scope_id": "btn_vs_bb_flop_seed_v1",
+  "name": "BTN vs BB flop seed v1",
+  "position_family": "BTN_vs_BB",
+  "street": "flop",
+  "stack_depths_bb": [20, 30, 38, 40, 60],
+  "board_sets": [
+    ["As", "7d", "2c"],
+    ["Kd", "9s", "4h"],
+    ["Ts", "8s", "2d"],
+    ["7h", "6h", "2c"]
+  ],
+  "hero_hands": [
+    ["Ah", "Kh"],
+    ["Qh", "Jh"],
+    ["9h", "9d"],
+    ["Ad", "5d"]
+  ],
+  "pot_bb": 5.5,
+  "hero_stack_offset_bb": 4.5,
+  "preflop_open_bb": 2.5,
+  "bb_call_bb": 2.5,
+  "flop_oop_action": "check",
+  "solver_kind": "fake_external_solver",
+  "solver_version": null,
+  "config_name": "btn_vs_bb_flop_seed_v1"
+}

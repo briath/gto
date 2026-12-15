@@ -1,0 +1,37 @@
+{
+  "schema": "pokerbot.solver-training-audit.v1",
+  "dataset": "C:\\Users\\baka-\\Documents\\PokerBOT\\datasets\\solver_training\\texas_solver_validated.jsonl",
+  "status": "valid",
+  "row_count": 2603,
+  "errors": [],
+  "duplicate_solution_ids": [],
+  "split_counts": {
+    "train": 1972,
+    "validation": 261,
+    "test": 248,
+    "shadow": 122
+  },
+  "split_protocol": "train_75_validation_10_test_10_shadow_5",
+  "streets": {
+    "flop": 2603
+  },
+  "quality_statuses": {
+    "validated": 2603
+  },
+  "stack_depth_buckets": {
+    "20-39": 1186,
+    "40-74": 770,
+    "75-124": 354,
+    "125+": 293
+  },
+  "action_types": {
+    "check": 2603,
+    "bet": 5206
+  },
+  "split_paths": {
+    "train": "C:\\Users\\baka-\\Documents\\PokerBOT\\datasets\\solver_training\\shadow_splits\\train.jsonl",
+    "validation": "C:\\Users\\baka-\\Documents\\PokerBOT\\datasets\\solver_training\\shadow_splits\\validation.jsonl",
+    "test": "C:\\Users\\baka-\\Documents\\PokerBOT\\datasets\\solver_training\\shadow_splits\\test.jsonl",
+    "shadow": "C:\\Users\\baka-\\Documents\\PokerBOT\\datasets\\solver_training\\shadow_splits\\shadow.jsonl"
+  }
+}

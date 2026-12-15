@@ -1,0 +1,59 @@
+{
+  "schema": "pokerbot.parallel-colab-plan.v1",
+  "plan_id": "colab_retry_2h_round02",
+  "created_at": "2026-06-02T04:39:11.732144Z",
+  "worker_zip": "pokerbot_colab_worker.zip",
+  "notebook": "notebooks/pokerbot_colab_solver_worker.ipynb",
+  "lane_count": 4,
+  "requested_hours": 2.0,
+  "workers_per_lane": 2,
+  "observed_seconds_per_item": 150.0,
+  "utilization": 0.85,
+  "items_per_lane": 81,
+  "lanes": [
+    {
+      "lane_id": "colab_retry_2h_round02_lane01_batch4",
+      "batch_id": 4,
+      "bundle_id": "remote_05f96f159a28441484e6200239b6606b",
+      "bundle_file": "colab_retry_2h_round02_lane01_batch4.json",
+      "expected_result_file": "colab_retry_2h_round02_lane01_batch4.result.json",
+      "task_count": 81,
+      "workers": 2,
+      "estimated_hours": 1.69,
+      "lease_expires_at": "2026-06-02T10:37:42.003998Z"
+    },
+    {
+      "lane_id": "colab_retry_2h_round02_lane02_batch5",
+      "batch_id": 5,
+      "bundle_id": "remote_64841ba2f959452b944198718743840b",
+      "bundle_file": "colab_retry_2h_round02_lane02_batch5.json",
+      "expected_result_file": "colab_retry_2h_round02_lane02_batch5.result.json",
+      "task_count": 81,
+      "workers": 2,
+      "estimated_hours": 1.69,
+      "lease_expires_at": "2026-06-02T10:38:10.394806Z"
+    },
+    {
+      "lane_id": "colab_retry_2h_round02_lane03_batch3",
+      "batch_id": 3,
+      "bundle_id": "remote_67d45fac6922425481e963d97f12c1ed",
+      "bundle_file": "colab_retry_2h_round02_lane03_batch3.json",
+      "expected_result_file": "colab_retry_2h_round02_lane03_batch3.result.json",
+      "task_count": 81,
+      "workers": 2,
+      "estimated_hours": 1.69,
+      "lease_expires_at": "2026-06-02T10:38:30.327833Z"
+    },
+    {
+      "lane_id": "colab_retry_2h_round02_lane04_batch13",
+      "batch_id": 13,
+      "bundle_id": "remote_394b6ed45312408c91dd2d430ba0881c",
+      "bundle_file": "colab_retry_2h_round02_lane04_batch13.json",
+      "expected_result_file": "colab_retry_2h_round02_lane04_batch13.result.json",
+      "task_count": 81,
+      "workers": 2,
+      "estimated_hours": 1.69,
+      "lease_expires_at": "2026-06-02T10:38:56.170358Z"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "name": "BTN vs BB flop real-solver expansion",
+  "description": "Sequential persistent PostgreSQL fill plan. Add reviewed seed configs here to grow the exact-solution library.",
+  "configs": [
+    "config\\kb_seed\\btn_vs_bb_flop_mass_1000.json",
+    "config\\kb_seed\\btn_vs_bb_flop_mass_next_1000.json",
+    "config\\kb_seed\\btn_vs_bb_flop_mass_deep_1000.json",
+    "config\\kb_seed\\btn_vs_bb_flop_mass_tournament_1000.json",
+    "config\\kb_seed\\btn_vs_bb_flop_mass_mid_1000.json",
+    "config\\kb_seed\\btn_vs_bb_flop_mass_balanced_1000.json",
+    "config\\kb_seed\\btn_vs_bb_flop_donk33_tournament_1000.json",
+    "config\\kb_seed\\bb_vs_btn_flop_facing_cbet33_tournament_1000.json",
+    "config\\kb_seed\\bb_vs_btn_flop_facing_cbet75_tournament_1000.json",
+    "config\\kb_seed\\btn_vs_bb_flop_donk75_tournament_1000.json",
+    "config\\kb_seed\\btn_vs_bb_flop_donk33_expansion_1000.json",
+    "config\\kb_seed\\bb_vs_btn_flop_facing_cbet33_expansion_1000.json",
+    "config\\kb_seed\\bb_vs_btn_flop_facing_cbet75_expansion_1000.json",
+    "config\\kb_seed\\btn_vs_bb_flop_donk75_expansion_1000.json"
+  ]
+}

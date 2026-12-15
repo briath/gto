@@ -1,0 +1,4371 @@
+{
+  "schema": "pokerbot.remote-solver-result.v1",
+  "bundle_id": "remote_491abb6352544c958adea39f214b6e87",
+  "batch_id": 4,
+  "config_id": "texas_solver_9cf0927b5f8bc167",
+  "created_at": "2026-06-01T06:46:50.581702Z",
+  "solve_started_at": "2026-06-01T05:46:17.626605Z",
+  "solve_duration_seconds": 3632.955,
+  "workers": 2,
+  "result_count": 25,
+  "done_count": 25,
+  "failed_count": 0,
+  "results": [
+    {
+      "item_id": 2003,
+      "spot_id": "bb_vs_btn_flop_4h3c2c_ad2d_75bb_bet_e1d517b6",
+      "solution_id": "bb_vs_btn_flop_4h3c2c_ad2d_75bb_bet_e1d517b6__texas_solver_9cf0927b5f8bc167",
+      "status": "done",
+      "analysis": {
+        "source": "solver",
+        "recommended_action": {
+          "action_type": "check",
+          "amount": 0.0,
+          "label": "Check",
+          "ev_bb": 0.3653,
+          "profitability_percent": 6.64,
+          "frequency_percent": 2.38,
+          "verdict": "best"
+        },
+        "legal_actions": [
+          {
+            "action_type": "check",
+            "amount": 0.0,
+            "label": "Check"
+          },
+          {
+            "action_type": "bet",
+            "amount": 1.815,
+            "label": "Bet 33% pot"
+          },
+          {
+            "action_type": "bet",
+            "amount": 2.75,
+            "label": "Bet 50% pot"
+          },
+          {
+            "action_type": "bet",
+            "amount": 4.125,
+            "label": "Bet 75% pot"
+          },
+          {
+            "action_type": "bet",
+            "amount": 5.5,
+            "label": "Bet 100% pot"
+          },
+          {
+            "action_type": "all_in",
+            "amount": 79.5,
+            "label": "All-in 79.5"
+          }
+        ],
+        "action_evaluations": [
+          {
+            "action_type": "check",
+            "amount": 0.0,
+            "label": "Check",
+            "ev_bb": 0.3653,
+            "profitability_percent": 6.64,
+            "frequency_percent": 2.38,
+            "verdict": "best"
+          },
+          {
+            "action_type": "bet",
+            "amount": 2.0,
+            "label": "Bet 36% pot",
+            "ev_bb": 0.1657,
+            "profitability_percent": 3.01,
+            "frequency_percent": 65.19,
+            "verdict": "plus_ev"
+          },
+          {
+            "action_type": "bet",
+            "amount": 4.0,
+            "label": "Bet 73% pot",
+            "ev_bb": 0.0938,
+            "profitability_percent": 1.71,
+            "frequency_percent": 32.44,
+            "verdict": "plus_ev"
+          }
+        ],
+        "metrics": {
+          "effective_stack": 75.0,
+          "hero_stack_bb": 79.5,
+          "pot_bb": 5.5,
+          "spr": 13.6364,
+          "amount_to_call": 0.0,
+          "pot_odds": null,
+          "min_raise": 1.0
+        },
+        "confidence": 0.8,
+        "explanation": "TexasSolver real output parsed at the resolved action node. The result includes action EV values for the hero combo, so actions are ranked by EV.",
+        "metadata": {
+          "solver_name": "texas_solver",
+          "solver_kind": "texas_solver",
+          "real_solver": true,
+          "solver_output_schema": "texas_solver_tree_json",
+          "node_path": "root/CHECK",
+          "node_type": "action_node",
+          "node_player": 0,
+          "node_resolution": "resolved",
+          "hero_combo": "Ad2d",
+          "requested_hero_combo": "Ad2d",
+          "hero_combo_resolution": "found",
+          "has_real_ev": true,
+          "has_approx_ev": false,
+          "has_ev_like_fields": true,
+          "has_real_frequencies": true,
+          "ev_source": "texas_solver_action_evs",
+          "ev_unavailable_reason": null,
+          "ev_unit": "bb",
+          "frequency_source": "texas_solver_strategy",
+          "strategy_source": "node_strategy",
+          "run_dir": "/content/pokerbot_workspace/PokerBOT/solver_runs/texas_solver_6bf26d77f1fa4b98b96ec53492487363",
+          "input_file": "/content/pokerbot_workspace/PokerBOT/solver_runs/texas_solver_6bf26d77f1fa4b98b96ec53492487363/commands.txt",
+          "output_file": "/content/pokerbot_workspace/PokerBOT/solver_runs/texas_solver_6bf26d77f1fa4b98b96ec53492487363/result.json",
+          "stdout_file": "/content/pokerbot_workspace/PokerBOT/solver_runs/texas_solver_6bf26d77f1fa4b98b96ec53492487363/stdout.log",
+          "stderr_file": "/content/pokerbot_workspace/PokerBOT/solver_runs/texas_solver_6bf26d77f1fa4b98b96ec53492487363/stderr.log",
+          "quality_status": "validated",
+          "quality_checks": [
+            {
+              "name": "scope_supported",
+              "status": "ok",
+              "message": "Spot is inside the currently checked scope."
+            },
+            {
+              "name": "actions_exist",
+              "status": "ok",
+              "message": "Action evaluations are present."
+            },
+            {
+              "name": "frequency_sum",
+              "status": "ok",
+              "message": "Frequencies sum to 100.01%."
+            },
+            {
+              "name": "finite_frequencies",
+              "status": "ok",
+              "message": "All frequencies are finite."
+            },
+            {
+              "name": "ev_present",
+              "status": "ok",
+              "message": "EV is present from texas_solver_action_evs."
+            },
+            {
+              "name": "finite_ev",
+              "status": "ok",
+              "message": "All EV values are finite."
+            },
+            {
+              "name": "recommended_action",
+              "status": "ok",
+              "message": "Recommended action has the best EV."
+            },
+            {
+              "name": "ev_sanity",
+              "status": "ok",
+              "message": "EV magnitudes are within a broad sanity bound."
+            },
+            {
+              "name": "high_frequency_ev_alignment",
+              "status": "ok",
+              "message": "High-frequency actions are close to best EV."
+            },
+            {
+              "name": "mixed_action_ev_gap",
+              "status": "ok",
+              "message": "Mixed actions are within 0.07bb EV."
+            }
+          ],
+          "quality_warnings": []
+        }
+      },
+      "started_at": "2026-06-01T05:46:17.626984Z",
+      "finished_at": "2026-06-01T05:51:13.687040Z",
+      "duration_seconds": 296.06
+    },
+    {
+      "item_id": 2004,
+      "spot_id": "bb_vs_btn_flop_4h3c2c_ah2h_75bb_bet_e1d517b6",
+      "solution_id": "bb_vs_btn_flop_4h3c2c_ah2h_75bb_bet_e1d517b6__texas_solver_9cf0927b5f8bc167",
+      "status": "done",
+      "analysis": {
+        "source": "solver",
+        "recommended_action": {
+          "action_type": "check",
+          "amount": 0.0,
+          "label": "Check",
+          "ev_bb": 0.4781,
+          "profitability_percent": 8.69,
+          "frequency_percent": 3.09,
+          "verdict": "best"
+        },
+        "legal_actions": [
+          {
+            "action_type": "check",
+            "amount": 0.0,
+            "label": "Check"
+          },
+          {
+            "action_type": "bet",
+            "amount": 1.815,
+            "label": "Bet 33% pot"
+          },
+          {
+            "action_type": "bet",
+            "amount": 2.75,
+            "label": "Bet 50% pot"
+          },
+          {
+            "action_type": "bet",
+            "amount": 4.125,
+            "label": "Bet 75% pot"
+          },
+          {
+            "action_type": "bet",
+            "amount": 5.5,
+            "label": "Bet 100% pot"
+          },
+          {
+            "action_type": "all_in",
+            "amount": 79.5,
+            "label": "All-in 79.5"
+          }
+        ],
+        "action_evaluations": [
+          {
+            "action_type": "check",
+            "amount": 0.0,
+            "label": "Check",
+            "ev_bb": 0.4781,
+            "profitability_percent": 8.69,
+            "frequency_percent": 3.09,
+            "verdict": "best"
+          },
+          {
+            "action_type": "bet",
+            "amount": 2.0,
+            "label": "Bet 36% pot",
+            "ev_bb": 0.2902,
+            "profitability_percent": 5.28,
+            "frequency_percent": 95.07,
+            "verdict": "best"
+          },
+          {
+            "action_type": "bet",
+            "amount": 4.0,
+            "label": "Bet 73% pot",
+            "ev_bb": 0.2236,
+            "profitability_percent": 4.07,
+            "frequency_percent": 1.84,
+            "verdict": "best"
+          }
+        ],
+        "metrics": {
+          "effective_stack": 75.0,
+          "hero_stack_bb": 79.5,
+          "pot_bb": 5.5,
+          "spr": 13.6364,
+          "amount_to_call": 0.0,
+          "pot_odds": null,
+          "min_raise": 1.0
+        },
+        "confidence": 0.8,
+        "explanation": "TexasSolver real output parsed at the resolved action node. The result includes action EV values for the hero combo, so actions are ranked by EV.",
+        "metadata": {
+          "solver_name": "texas_solver",
+          "solver_kind": "texas_solver",
+          "real_solver": true,
+          "solver_output_schema": "texas_solver_tree_json",
+          "node_path": "root/CHECK",
+          "node_type": "action_node",
+          "node_player": 0,
+          "node_resolution": "resolved",
+          "hero_combo": "Ah2h",
+          "requested_hero_combo": "Ah2h",
+          "hero_combo_resolution": "found",
+          "has_real_ev": true,
+          "has_approx_ev": false,
+          "has_ev_like_fields": true,
+          "has_real_frequencies": true,
+          "ev_source": "texas_solver_action_evs",
+          "ev_unavailable_reason": null,
+          "ev_unit": "bb",
+          "frequency_source": "texas_solver_strategy",
+          "strategy_source": "node_strategy",
+          "run_dir": "/content/pokerbot_workspace/PokerBOT/solver_runs/texas_solver_edf7c91e14ce4ac7b62ccadc685c65aa",
+          "input_file": "/content/pokerbot_workspace/PokerBOT/solver_runs/texas_solver_edf7c91e14ce4ac7b62ccadc685c65aa/commands.txt",
+          "output_file": "/content/pokerbot_workspace/PokerBOT/solver_runs/texas_solver_edf7c91e14ce4ac7b62ccadc685c65aa/result.json",
+          "stdout_file": "/content/pokerbot_workspace/PokerBOT/solver_runs/texas_solver_edf7c91e14ce4ac7b62ccadc685c65aa/stdout.log",
+          "stderr_file": "/content/pokerbot_workspace/PokerBOT/solver_runs/texas_solver_edf7c91e14ce4ac7b62ccadc685c65aa/stderr.log",
+          "quality_status": "validated",
+          "quality_checks": [
+            {
+              "name": "scope_supported",
+              "status": "ok",
+              "message": "Spot is inside the currently checked scope."
+            },
+            {
+              "name": "actions_exist",
+              "status": "ok",
+              "message": "Action evaluations are present."
+            },
+            {
+              "name": "frequency_sum",
+              "status": "ok",
+              "message": "Frequencies sum to 100.00%."
+            },
+            {
+              "name": "finite_frequencies",
+              "status": "ok",
+              "message": "All frequencies are finite."
+            },
+            {
+              "name": "ev_present",
+              "status": "ok",
+              "message": "EV is present from texas_solver_action_evs."
+            },
+            {
+              "name": "finite_ev",
+              "status": "ok",
+              "message": "All EV values are finite."
+            },
+            {
+              "name": "recommended_action",
+              "status": "ok",
+              "message": "Recommended action has the best EV."
+            },
+            {
+              "name": "ev_sanity",
+              "status": "ok",
+              "message": "EV magnitudes are within a broad sanity bound."
+            },
+            {
+              "name": "high_frequency_ev_alignment",
+              "status": "ok",
+              "message": "High-frequency actions are close to best EV."
+            },
+            {
+              "name": "mixed_action_ev_gap",
+              "status": "ok",
+              "message": "No multi-action mix above the diagnostic threshold."
+            }
+          ],
+          "quality_warnings": []
+        }
+      },
+      "started_at": "2026-06-01T05:46:17.628425Z",
+      "finished_at": "2026-06-01T05:51:14.343620Z",
+      "duration_seconds": 296.715
+    },
+    {
+      "item_id": 2005,
+      "spot_id": "bb_vs_btn_flop_4h3c2c_as2s_75bb_bet_e1d517b6",
+      "solution_id": "bb_vs_btn_flop_4h3c2c_as2s_75bb_bet_e1d517b6__texas_solver_9cf0927b5f8bc167",
+      "status": "done",
+      "analysis": {
+        "source": "solver",
+        "recommended_action": {
+          "action_type": "check",
+          "amount": 0.0,
+          "label": "Check",
+          "ev_bb": 0.3653,
+          "profitability_percent": 6.64,
+          "frequency_percent": 2.38,
+          "verdict": "best"
+        },
+        "legal_actions": [
+          {
+            "action_type": "check",
+            "amount": 0.0,
+            "label": "Check"
+          },
+          {
+            "action_type": "bet",
+            "amount": 1.815,
+            "label": "Bet 33% pot"
+          },
+          {
+            "action_type": "bet",
+            "amount": 2.75,
+            "label": "Bet 50% pot"
+          },
+          {
+            "action_type": "bet",
+            "amount": 4.125,
+            "label": "Bet 75% pot"
+          },
+          {
+            "action_type": "bet",
+            "amount": 5.5,
+            "label": "Bet 100% pot"
+          },
+          {
+            "action_type": "all_in",
+            "amount": 79.5,
+            "label": "All-in 79.5"
+          }
+        ],
+        "action_evaluations": [
+          {
+            "action_type": "check",
+            "amount": 0.0,
+            "label": "Check",
+            "ev_bb": 0.3653,
+            "profitability_percent": 6.64,
+            "frequency_percent": 2.38,
+            "verdict": "best"
+          },
+          {
+            "action_type": "bet",
+            "amount": 2.0,
+            "label": "Bet 36% pot",
+            "ev_bb": 0.1657,
+            "profitability_percent": 3.01,
+            "frequency_percent": 65.19,
+            "verdict": "plus_ev"
+          },
+          {
+            "action_type": "bet",
+            "amount": 4.0,
+            "label": "Bet 73% pot",
+            "ev_bb": 0.0938,
+            "profitability_percent": 1.71,
+            "frequency_percent": 32.44,
+            "verdict": "plus_ev"
+          }
+        ],
+        "metrics": {
+          "effective_stack": 75.0,
+          "hero_stack_bb": 79.5,
+          "pot_bb": 5.5,
+          "spr": 13.6364,
+          "amount_to_call": 0.0,
+          "pot_odds": null,
+          "min_raise": 1.0
+        },
+        "confidence": 0.8,
+        "explanation": "TexasSolver real output parsed at the resolved action node. The result includes action EV values for the hero combo, so actions are ranked by EV.",
+        "metadata": {
+          "solver_name": "texas_solver",
+          "solver_kind": "texas_solver",
+          "real_solver": true,
+          "solver_output_schema": "texas_solver_tree_json",
+          "node_path": "root/CHECK",
+          "node_type": "action_node",
+          "node_player": 0,
+          "node_resolution": "resolved",
+          "hero_combo": "As2s",
+          "requested_hero_combo": "As2s",
+          "hero_combo_resolution": "found",
+          "has_real_ev": true,
+          "has_approx_ev": false,
+          "has_ev_like_fields": true,
+          "has_real_frequencies": true,
+          "ev_source": "texas_solver_action_evs",
+          "ev_unavailable_reason": null,
+          "ev_unit": "bb",
+          "frequency_source": "texas_solver_strategy",
+          "strategy_source": "node_strategy",
+          "run_dir": "/content/pokerbot_workspace/PokerBOT/solver_runs/texas_solver_7c7d6c8edbba48c99441eb5203e0f187",
+          "input_file": "/content/pokerbot_workspace/PokerBOT/solver_runs/texas_solver_7c7d6c8edbba48c99441eb5203e0f187/commands.txt",
+          "output_file": "/content/pokerbot_workspace/PokerBOT/solver_runs/texas_solver_7c7d6c8edbba48c99441eb5203e0f187/result.json",
+          "stdout_file": "/content/pokerbot_workspace/PokerBOT/solver_runs/texas_solver_7c7d6c8edbba48c99441eb5203e0f187/stdout.log",
+          "stderr_file": "/content/pokerbot_workspace/PokerBOT/solver_runs/texas_solver_7c7d6c8edbba48c99441eb5203e0f187/stderr.log",
+          "quality_status": "validated",
+          "quality_checks": [
+            {
+              "name": "scope_supported",
+              "status": "ok",
+              "message": "Spot is inside the currently checked scope."
+            },
+            {
+              "name": "actions_exist",
+              "status": "ok",
+              "message": "Action evaluations are present."
+            },
+            {
+              "name": "frequency_sum",
+              "status": "ok",
+              "message": "Frequencies sum to 100.01%."
+            },
+            {
+              "name": "finite_frequencies",
+              "status": "ok",
+              "message": "All frequencies are finite."
+            },
+            {
+              "name": "ev_present",
+              "status": "ok",
+              "message": "EV is present from texas_solver_action_evs."
+            },
+            {
+              "name": "finite_ev",
+              "status": "ok",
+              "message": "All EV values are finite."
+            },
+            {
+              "name": "recommended_action",
+              "status": "ok",
+              "message": "Recommended action has the best EV."
+            },
+            {
+              "name": "ev_sanity",
+              "status": "ok",
+              "message": "EV magnitudes are within a broad sanity bound."
+            },
+            {
+              "name": "high_frequency_ev_alignment",
+              "status": "ok",
+              "message": "High-frequency actions are close to best EV."
+            },
+            {
+              "name": "mixed_action_ev_gap",
+              "status": "ok",
+              "message": "Mixed actions are within 0.07bb EV."
+            }
+          ],
+          "quality_warnings": []
+        }
+      },
+      "started_at": "2026-06-01T05:51:13.687960Z",
+      "finished_at": "2026-06-01T05:56:08.308793Z",
+      "duration_seconds": 294.621
+    },
+    {
+      "item_id": 2006,
+      "spot_id": "bb_vs_btn_flop_4h3c2c_4d3d_75bb_bet_e1d517b6",
+      "solution_id": "bb_vs_btn_flop_4h3c2c_4d3d_75bb_bet_e1d517b6__texas_solver_9cf0927b5f8bc167",
+      "status": "done",
+      "analysis": {
+        "source": "solver",
+        "recommended_action": {
+          "action_type": "bet",
+          "amount": 4.0,
+          "label": "Bet 73% pot",
+          "ev_bb": 1.802,
+          "profitability_percent": 32.76,
+          "frequency_percent": 53.24,
+          "verdict": "best"
+        },
+        "legal_actions": [
+          {
+            "action_type": "check",
+            "amount": 0.0,
+            "label": "Check"
+          },
+          {
+            "action_type": "bet",
+            "amount": 1.815,
+            "label": "Bet 33% pot"
+          },
+          {
+            "action_type": "bet",
+            "amount": 2.75,
+            "label": "Bet 50% pot"
+          },
+          {
+            "action_type": "bet",
+            "amount": 4.125,
+            "label": "Bet 75% pot"
+          },
+          {
+            "action_type": "bet",
+            "amount": 5.5,
+            "label": "Bet 100% pot"
+          },
+          {
+            "action_type": "all_in",
+            "amount": 79.5,
+            "label": "All-in 79.5"
+          }
+        ],
+        "action_evaluations": [
+          {
+            "action_type": "bet",
+            "amount": 4.0,
+            "label": "Bet 73% pot",
+            "ev_bb": 1.802,
+            "profitability_percent": 32.76,
+            "frequency_percent": 53.24,
+            "verdict": "best"
+          },
+          {
+            "action_type": "bet",
+            "amount": 2.0,
+            "label": "Bet 36% pot",
+            "ev_bb": 1.7897,
+            "profitability_percent": 32.54,
+            "frequency_percent": 46.76,
+            "verdict": "best"
+          },
+          {
+            "action_type": "check",
+            "amount": 0.0,
+            "label": "Check",
+            "ev_bb": 1.363,
+            "profitability_percent": 24.78,
+            "frequency_percent": 0.0,
+            "verdict": "best"
+          }
+        ],
+        "metrics": {
+          "effective_stack": 75.0,
+          "hero_stack_bb": 79.5,
+          "pot_bb": 5.5,
+          "spr": 13.6364,
+          "amount_to_call": 0.0,
+          "pot_odds": null,
+          "min_raise": 1.0
+        },
+        "confidence": 0.8,
+        "explanation": "TexasSolver real output parsed at the resolved action node. The result includes action EV values for the hero combo, so actions are ranked by EV.",
+        "metadata": {
+          "solver_name": "texas_solver",
+          "solver_kind": "texas_solver",
+          "real_solver": true,
+          "solver_output_schema": "texas_solver_tree_json",
+          "node_path": "root/CHECK",
+          "node_type": "action_node",
+          "node_player": 0,
+          "node_resolution": "resolved",
+          "hero_combo": "4d3d",
+          "requested_hero_combo": "4d3d",
+          "hero_combo_resolution": "found",
+          "has_real_ev": true,
+          "has_approx_ev": false,
+          "has_ev_like_fields": true,
+          "has_real_frequencies": true,
+          "ev_source": "texas_solver_action_evs",
+          "ev_unavailable_reason": null,
+          "ev_unit": "bb",
+          "frequency_source": "texas_solver_strategy",
+          "strategy_source": "node_strategy",
+          "run_dir": "/content/pokerbot_workspace/PokerBOT/solver_runs/texas_solver_28551689783949a4bd938b17e100213b",
+          "input_file": "/content/pokerbot_workspace/PokerBOT/solver_runs/texas_solver_28551689783949a4bd938b17e100213b/commands.txt",
+          "output_file": "/content/pokerbot_workspace/PokerBOT/solver_runs/texas_solver_28551689783949a4bd938b17e100213b/result.json",
+          "stdout_file": "/content/pokerbot_workspace/PokerBOT/solver_runs/texas_solver_28551689783949a4bd938b17e100213b/stdout.log",
+          "stderr_file": "/content/pokerbot_workspace/PokerBOT/solver_runs/texas_solver_28551689783949a4bd938b17e100213b/stderr.log",
+          "quality_status": "validated",
+          "quality_checks": [
+            {
+              "name": "scope_supported",
+              "status": "ok",
+              "message": "Spot is inside the currently checked scope."
+            },
+            {
+              "name": "actions_exist",
+              "status": "ok",
+              "message": "Action evaluations are present."
+            },
+            {
+              "name": "frequency_sum",
+              "status": "ok",
+              "message": "Frequencies sum to 100.00%."
+            },
+            {
+              "name": "finite_frequencies",
+              "status": "ok",
+              "message": "All frequencies are finite."
+            },
+            {
+              "name": "ev_present",
+              "status": "ok",
+              "message": "EV is present from texas_solver_action_evs."
+            },
+            {
+              "name": "finite_ev",
+              "status": "ok",
+              "message": "All EV values are finite."
+            },
+            {
+              "name": "recommended_action",
+              "status": "ok",
+              "message": "Recommended action has the best EV."
+            },
+            {
+              "name": "ev_sanity",
+              "status": "ok",
+              "message": "EV magnitudes are within a broad sanity bound."
+            },
+            {
+              "name": "high_frequency_ev_alignment",
+              "status": "ok",
+              "message": "High-frequency actions are close to best EV."
+            },
+            {
+              "name": "mixed_action_ev_gap",
+              "status": "ok",
+              "message": "Mixed actions are within 0.01bb EV."
+            }
+          ],
+          "quality_warnings": []
+        }
+      },
+      "started_at": "2026-06-01T05:51:14.343754Z",
+      "finished_at": "2026-06-01T05:56:10.449154Z",
+      "duration_seconds": 296.105
+    },
+    {
+      "item_id": 2007,
+      "spot_id": "bb_vs_btn_flop_jh3c2c_ad2d_75bb_bet_e1d517b6",
+      "solution_id": "bb_vs_btn_flop_jh3c2c_ad2d_75bb_bet_e1d517b6__texas_solver_9cf0927b5f8bc167",
+      "status": "done",
+      "analysis": {
+        "source": "solver",
+        "recommended_action": {
+          "action_type": "check",
+          "amount": 0.0,
+          "label": "Check",
+          "ev_bb": -0.0734,
+          "profitability_percent": -1.33,
+          "frequency_percent": 27.46,
+          "verdict": "best"
+        },
+        "legal_actions": [
+          {
+            "action_type": "check",
+            "amount": 0.0,
+            "label": "Check"
+          },
+          {
+            "action_type": "bet",
+            "amount": 1.815,
+            "label": "Bet 33% pot"
+          },
+          {
+            "action_type": "bet",
+            "amount": 2.75,
+            "label": "Bet 50% pot"
+          },
+          {
+            "action_type": "bet",
+            "amount": 4.125,
+            "label": "Bet 75% pot"
+          },
+          {
+            "action_type": "bet",
+            "amount": 5.5,
+            "label": "Bet 100% pot"
+          },
+          {
+            "action_type": "all_in",
+            "amount": 79.5,
+            "label": "All-in 79.5"
+          }
+        ],
+        "action_evaluations": [
+          {
+            "action_type": "check",
+            "amount": 0.0,
+            "label": "Check",
+            "ev_bb": -0.0734,
+            "profitability_percent": -1.33,
+            "frequency_percent": 27.46,
+            "verdict": "best"
+          },
+          {
+            "action_type": "bet",
+            "amount": 2.0,
+            "label": "Bet 36% pot",
+            "ev_bb": -0.4212,
+            "profitability_percent": -7.66,
+            "frequency_percent": 72.51,
+            "verdict": "bad"
+          },
+          {
+            "action_type": "bet",
+            "amount": 4.0,
+            "label": "Bet 73% pot",
+            "ev_bb": -0.6368,
+            "profitability_percent": -11.58,
+            "frequency_percent": 0.03,
+            "verdict": "bad"
+          }
+        ],
+        "metrics": {
+          "effective_stack": 75.0,
+          "hero_stack_bb": 79.5,
+          "pot_bb": 5.5,
+          "spr": 13.6364,
+          "amount_to_call": 0.0,
+          "pot_odds": null,
+          "min_raise": 1.0
+        },
+        "confidence": 0.8,
+        "explanation": "TexasSolver real output parsed at the resolved action node. The result includes action EV values for the hero combo, so actions are ranked by EV.",
+        "metadata": {
+          "solver_name": "texas_solver",
+          "solver_kind": "texas_solver",
+          "real_solver": true,
+          "solver_output_schema": "texas_solver_tree_json",
+          "node_path": "root/CHECK",
+          "node_type": "action_node",
+          "node_player": 0,
+          "node_resolution": "resolved",
+          "hero_combo": "Ad2d",
+          "requested_hero_combo": "Ad2d",
+          "hero_combo_resolution": "found",
+          "has_real_ev": true,
+          "has_approx_ev": false,
+          "has_ev_like_fields": true,
+          "has_real_frequencies": true,
+          "ev_source": "texas_solver_action_evs",
+          "ev_unavailable_reason": null,
+          "ev_unit": "bb",
+          "frequency_source": "texas_solver_strategy",
+          "strategy_source": "node_strategy",
+          "run_dir": "/content/pokerbot_workspace/PokerBOT/solver_runs/texas_solver_e7cebaf531e846769209d8007b985468",
+          "input_file": "/content/pokerbot_workspace/PokerBOT/solver_runs/texas_solver_e7cebaf531e846769209d8007b985468/commands.txt",
+          "output_file": "/content/pokerbot_workspace/PokerBOT/solver_runs/texas_solver_e7cebaf531e846769209d8007b985468/result.json",
+          "stdout_file": "/content/pokerbot_workspace/PokerBOT/solver_runs/texas_solver_e7cebaf531e846769209d8007b985468/stdout.log",
+          "stderr_file": "/content/pokerbot_workspace/PokerBOT/solver_runs/texas_solver_e7cebaf531e846769209d8007b985468/stderr.log",
+          "quality_status": "warning",
+          "quality_checks": [
+            {
+              "name": "scope_supported",
+              "status": "ok",
+              "message": "Spot is inside the currently checked scope."
+            },
+            {
+              "name": "actions_exist",
+              "status": "ok",
+              "message": "Action evaluations are present."
+            },
+            {
+              "name": "frequency_sum",
+              "status": "ok",
+              "message": "Frequencies sum to 100.00%."
+            },
+            {
+              "name": "finite_frequencies",
+              "status": "ok",
+              "message": "All frequencies are finite."
+            },
+            {
+              "name": "ev_present",
+              "status": "ok",
+              "message": "EV is present from texas_solver_action_evs."
+            },
+            {
+              "name": "finite_ev",
+              "status": "ok",
+              "message": "All EV values are finite."
+            },
+            {
+              "name": "recommended_action",
+              "status": "ok",
+              "message": "Recommended action has the best EV."
+            },
+            {
+              "name": "ev_sanity",
+              "status": "ok",
+              "message": "EV magnitudes are within a broad sanity bound."
+            },
+            {
+              "name": "high_frequency_ev_alignment",
+              "status": "warning",
+              "message": "High-frequency action is not close to best EV: Bet 36% pot (0.35bb below best)."
+            },
+            {
+              "name": "mixed_action_ev_gap",
+              "status": "ok",
+              "message": "Mixed actions are within 0.35bb EV."
+            }
+          ],
+          "quality_warnings": [
+            "High-frequency action is not close to best EV: Bet 36% pot (0.35bb below best)."
+          ]
+        }
+      },
+      "started_at": "2026-06-01T05:56:08.308955Z",
+      "finished_at": "2026-06-01T06:00:57.766083Z",
+      "duration_seconds": 289.457
+    },
+    {
+      "item_id": 2008,
+      "spot_id": "bb_vs_btn_flop_jh3c2c_ah2h_75bb_bet_e1d517b6",
+      "solution_id": "bb_vs_btn_flop_jh3c2c_ah2h_75bb_bet_e1d517b6__texas_solver_9cf0927b5f8bc167",
+      "status": "done",
+      "analysis": {
+        "source": "solver",
+        "recommended_action": {
+          "action_type": "check",
+          "amount": 0.0,
+          "label": "Check",
+          "ev_bb": 0.0744,
+          "profitability_percent": 1.35,
+          "frequency_percent": 0.86,
+          "verdict": "best"
+        },
+        "legal_actions": [
+          {
+            "action_type": "check",
+            "amount": 0.0,
+            "label": "Check"
+          },
+          {
+            "action_type": "bet",
+            "amount": 1.815,
+            "label": "Bet 33% pot"
+          },
+          {
+            "action_type": "bet",
+            "amount": 2.75,
+            "label": "Bet 50% pot"
+          },
+          {
+            "action_type": "bet",
+            "amount": 4.125,
+            "label": "Bet 75% pot"
+          },
+          {
+            "action_type": "bet",
+            "amount": 5.5,
+            "label": "Bet 100% pot"
+          },
+          {
+            "action_type": "all_in",
+            "amount": 79.5,
+            "label": "All-in 79.5"
+          }
+        ],
+        "action_evaluations": [
+          {
+            "action_type": "check",
+            "amount": 0.0,
+            "label": "Check",
+            "ev_bb": 0.0744,
+            "profitability_percent": 1.35,
+            "frequency_percent": 0.86,
+            "verdict": "best"
+          },
+          {
+            "action_type": "bet",
+            "amount": 2.0,
+            "label": "Bet 36% pot",
+            "ev_bb": -0.3545,
+            "profitability_percent": -6.45,
+            "frequency_percent": 98.93,
+            "verdict": "bad"
+          },
+          {
+            "action_type": "bet",
+            "amount": 4.0,
+            "label": "Bet 73% pot",
+            "ev_bb": -0.4288,
+            "profitability_percent": -7.8,
+            "frequency_percent": 0.21,
+            "verdict": "bad"
+          }
+        ],
+        "metrics": {
+          "effective_stack": 75.0,
+          "hero_stack_bb": 79.5,
+          "pot_bb": 5.5,
+          "spr": 13.6364,
+          "amount_to_call": 0.0,
+          "pot_odds": null,
+          "min_raise": 1.0
+        },
+        "confidence": 0.8,
+        "explanation": "TexasSolver real output parsed at the resolved action node. The result includes action EV values for the hero combo, so actions are ranked by EV.",
+        "metadata": {
+          "solver_name": "texas_solver",
+          "solver_kind": "texas_solver",
+          "real_solver": true,
+          "solver_output_schema": "texas_solver_tree_json",
+          "node_path": "root/CHECK",
+          "node_type": "action_node",
+          "node_player": 0,
+          "node_resolution": "resolved",
+          "hero_combo": "Ah2h",
+          "requested_hero_combo": "Ah2h",
+          "hero_combo_resolution": "found",
+          "has_real_ev": true,
+          "has_approx_ev": false,
+          "has_ev_like_fields": true,
+          "has_real_frequencies": true,
+          "ev_source": "texas_solver_action_evs",
+          "ev_unavailable_reason": null,
+          "ev_unit": "bb",
+          "frequency_source": "texas_solver_strategy",
+          "strategy_source": "node_strategy",
+          "run_dir": "/content/pokerbot_workspace/PokerBOT/solver_runs/texas_solver_ceebb7d82674410496f124e231afac12",
+          "input_file": "/content/pokerbot_workspace/PokerBOT/solver_runs/texas_solver_ceebb7d82674410496f124e231afac12/commands.txt",
+          "output_file": "/content/pokerbot_workspace/PokerBOT/solver_runs/texas_solver_ceebb7d82674410496f124e231afac12/result.json",
+          "stdout_file": "/content/pokerbot_workspace/PokerBOT/solver_runs/texas_solver_ceebb7d82674410496f124e231afac12/stdout.log",
+          "stderr_file": "/content/pokerbot_workspace/PokerBOT/solver_runs/texas_solver_ceebb7d82674410496f124e231afac12/stderr.log",
+          "quality_status": "warning",
+          "quality_checks": [
+            {
+              "name": "scope_supported",
+              "status": "ok",
+              "message": "Spot is inside the currently checked scope."
+            },
+            {
+              "name": "actions_exist",
+              "status": "ok",
+              "message": "Action evaluations are present."
+            },
+            {
+              "name": "frequency_sum",
+              "status": "ok",
+              "message": "Frequencies sum to 100.00%."
+            },
+            {
+              "name": "finite_frequencies",
+              "status": "ok",
+              "message": "All frequencies are finite."
+            },
+            {
+              "name": "ev_present",
+              "status": "ok",
+              "message": "EV is present from texas_solver_action_evs."
+            },
+            {
+              "name": "finite_ev",
+              "status": "ok",
+              "message": "All EV values are finite."
+            },
+            {
+              "name": "recommended_action",
+              "status": "ok",
+              "message": "Recommended action has the best EV."
+            },
+            {
+              "name": "ev_sanity",
+              "status": "ok",
+              "message": "EV magnitudes are within a broad sanity bound."
+            },
+            {
+              "name": "high_frequency_ev_alignment",
+              "status": "warning",
+              "message": "High-frequency action is not close to best EV: Bet 36% pot (0.43bb below best)."
+            },
+            {
+              "name": "mixed_action_ev_gap",
+              "status": "ok",
+              "message": "No multi-action mix above the diagnostic threshold."
+            }
+          ],
+          "quality_warnings": [
+            "High-frequency action is not close to best EV: Bet 36% pot (0.43bb below best)."
+          ]
+        }
+      },
+      "started_at": "2026-06-01T05:56:10.449263Z",
+      "finished_at": "2026-06-01T06:00:59.419544Z",
+      "duration_seconds": 288.97
+    },
+    {
+      "item_id": 2009,
+      "spot_id": "bb_vs_btn_flop_jh3c2c_as2s_75bb_bet_e1d517b6",
+      "solution_id": "bb_vs_btn_flop_jh3c2c_as2s_75bb_bet_e1d517b6__texas_solver_9cf0927b5f8bc167",
+      "status": "done",
+      "analysis": {
+        "source": "solver",
+        "recommended_action": {
+          "action_type": "check",
+          "amount": 0.0,
+          "label": "Check",
+          "ev_bb": -0.0734,
+          "profitability_percent": -1.33,
+          "frequency_percent": 27.46,
+          "verdict": "best"
+        },
+        "legal_actions": [
+          {
+            "action_type": "check",
+            "amount": 0.0,
+            "label": "Check"
+          },
+          {
+            "action_type": "bet",
+            "amount": 1.815,
+            "label": "Bet 33% pot"
+          },
+          {
+            "action_type": "bet",
+            "amount": 2.75,
+            "label": "Bet 50% pot"
+          },
+          {
+            "action_type": "bet",
+            "amount": 4.125,
+            "label": "Bet 75% pot"
+          },
+          {
+            "action_type": "bet",
+            "amount": 5.5,
+            "label": "Bet 100% pot"
+          },
+          {
+            "action_type": "all_in",
+            "amount": 79.5,
+            "label": "All-in 79.5"
+          }
+        ],
+        "action_evaluations": [
+          {
+            "action_type": "check",
+            "amount": 0.0,
+            "label": "Check",
+            "ev_bb": -0.0734,
+            "profitability_percent": -1.33,
+            "frequency_percent": 27.46,
+            "verdict": "best"
+          },
+          {
+            "action_type": "bet",
+            "amount": 2.0,
+            "label": "Bet 36% pot",
+            "ev_bb": -0.4212,
+            "profitability_percent": -7.66,
+            "frequency_percent": 72.51,
+            "verdict": "bad"
+          },
+          {
+            "action_type": "bet",
+            "amount": 4.0,
+            "label": "Bet 73% pot",
+            "ev_bb": -0.6368,
+            "profitability_percent": -11.58,
+            "frequency_percent": 0.03,
+            "verdict": "bad"
+          }
+        ],
+        "metrics": {
+          "effective_stack": 75.0,
+          "hero_stack_bb": 79.5,
+          "pot_bb": 5.5,
+          "spr": 13.6364,
+          "amount_to_call": 0.0,
+          "pot_odds": null,
+          "min_raise": 1.0
+        },
+        "confidence": 0.8,
+        "explanation": "TexasSolver real output parsed at the resolved action node. The result includes action EV values for the hero combo, so actions are ranked by EV.",
+        "metadata": {
+          "solver_name": "texas_solver",
+          "solver_kind": "texas_solver",
+          "real_solver": true,
+          "solver_output_schema": "texas_solver_tree_json",
+          "node_path": "root/CHECK",
+          "node_type": "action_node",
+          "node_player": 0,
+          "node_resolution": "resolved",
+          "hero_combo": "As2s",
+          "requested_hero_combo": "As2s",
+          "hero_combo_resolution": "found",
+          "has_real_ev": true,
+          "has_approx_ev": false,
+          "has_ev_like_fields": true,
+          "has_real_frequencies": true,
+          "ev_source": "texas_solver_action_evs",
+          "ev_unavailable_reason": null,
+          "ev_unit": "bb",
+          "frequency_source": "texas_solver_strategy",
+          "strategy_source": "node_strategy",
+          "run_dir": "/content/pokerbot_workspace/PokerBOT/solver_runs/texas_solver_ddbd0cd57ad54d398175f5d6075cc3df",
+          "input_file": "/content/pokerbot_workspace/PokerBOT/solver_runs/texas_solver_ddbd0cd57ad54d398175f5d6075cc3df/commands.txt",
+          "output_file": "/content/pokerbot_workspace/PokerBOT/solver_runs/texas_solver_ddbd0cd57ad54d398175f5d6075cc3df/result.json",
+          "stdout_file": "/content/pokerbot_workspace/PokerBOT/solver_runs/texas_solver_ddbd0cd57ad54d398175f5d6075cc3df/stdout.log",
+          "stderr_file": "/content/pokerbot_workspace/PokerBOT/solver_runs/texas_solver_ddbd0cd57ad54d398175f5d6075cc3df/stderr.log",
+          "quality_status": "warning",
+          "quality_checks": [
+            {
+              "name": "scope_supported",
+              "status": "ok",
+              "message": "Spot is inside the currently checked scope."
+            },
+            {
+              "name": "actions_exist",
+              "status": "ok",
+              "message": "Action evaluations are present."
+            },
+            {
+              "name": "frequency_sum",
+              "status": "ok",
+              "message": "Frequencies sum to 100.00%."
+            },
+            {
+              "name": "finite_frequencies",
+              "status": "ok",
+              "message": "All frequencies are finite."
+            },
+            {
+              "name": "ev_present",
+              "status": "ok",
+              "message": "EV is present from texas_solver_action_evs."
+            },
+            {
+              "name": "finite_ev",
+              "status": "ok",
+              "message": "All EV values are finite."
+            },
+            {
+              "name": "recommended_action",
+              "status": "ok",
+              "message": "Recommended action has the best EV."
+            },
+            {
+              "name": "ev_sanity",
+              "status": "ok",
+              "message": "EV magnitudes are within a broad sanity bound."
+            },
+            {
+              "name": "high_frequency_ev_alignment",
+              "status": "warning",
+              "message": "High-frequency action is not close to best EV: Bet 36% pot (0.35bb below best)."
+            },
+            {
+              "name": "mixed_action_ev_gap",
+              "status": "ok",
+              "message": "Mixed actions are within 0.35bb EV."
+            }
+          ],
+          "quality_warnings": [
+            "High-frequency action is not close to best EV: Bet 36% pot (0.35bb below best)."
+          ]
+        }
+      },
+      "started_at": "2026-06-01T06:00:57.766209Z",
+      "finished_at": "2026-06-01T06:05:47.103738Z",
+      "duration_seconds": 289.338
+    },
+    {
+      "item_id": 2010,
+      "spot_id": "bb_vs_btn_flop_jh3c2c_4d3d_75bb_bet_e1d517b6",
+      "solution_id": "bb_vs_btn_flop_jh3c2c_4d3d_75bb_bet_e1d517b6__texas_solver_9cf0927b5f8bc167",
+      "status": "done",
+      "analysis": {
+        "source": "solver",
+        "recommended_action": {
+          "action_type": "check",
+          "amount": 0.0,
+          "label": "Check",
+          "ev_bb": 0.0167,
+          "profitability_percent": 0.3,
+          "frequency_percent": 0.17,
+          "verdict": "best"
+        },
+        "legal_actions": [
+          {
+            "action_type": "check",
+            "amount": 0.0,
+            "label": "Check"
+          },
+          {
+            "action_type": "bet",
+            "amount": 1.815,
+            "label": "Bet 33% pot"
+          },
+          {
+            "action_type": "bet",
+            "amount": 2.75,
+            "label": "Bet 50% pot"
+          },
+          {
+            "action_type": "bet",
+            "amount": 4.125,
+            "label": "Bet 75% pot"
+          },
+          {
+            "action_type": "bet",
+            "amount": 5.5,
+            "label": "Bet 100% pot"
+          },
+          {
+            "action_type": "all_in",
+            "amount": 79.5,
+            "label": "All-in 79.5"
+          }
+        ],
+        "action_evaluations": [
+          {
+            "action_type": "check",
+            "amount": 0.0,
+            "label": "Check",
+            "ev_bb": 0.0167,
+            "profitability_percent": 0.3,
+            "frequency_percent": 0.17,
+            "verdict": "best"
+          },
+          {
+            "action_type": "bet",
+            "amount": 2.0,
+            "label": "Bet 36% pot",
+            "ev_bb": -0.2791,
+            "profitability_percent": -5.07,
+            "frequency_percent": 34.94,
+            "verdict": "minus_ev"
+          },
+          {
+            "action_type": "bet",
+            "amount": 4.0,
+            "label": "Bet 73% pot",
+            "ev_bb": -0.4198,
+            "profitability_percent": -7.63,
+            "frequency_percent": 64.89,
+            "verdict": "bad"
+          }
+        ],
+        "metrics": {
+          "effective_stack": 75.0,
+          "hero_stack_bb": 79.5,
+          "pot_bb": 5.5,
+          "spr": 13.6364,
+          "amount_to_call": 0.0,
+          "pot_odds": null,
+          "min_raise": 1.0
+        },
+        "confidence": 0.8,
+        "explanation": "TexasSolver real output parsed at the resolved action node. The result includes action EV values for the hero combo, so actions are ranked by EV.",
+        "metadata": {
+          "solver_name": "texas_solver",
+          "solver_kind": "texas_solver",
+          "real_solver": true,
+          "solver_output_schema": "texas_solver_tree_json",
+          "node_path": "root/CHECK",
+          "node_type": "action_node",
+          "node_player": 0,
+          "node_resolution": "resolved",
+          "hero_combo": "4d3d",
+          "requested_hero_combo": "4d3d",
+          "hero_combo_resolution": "found",
+          "has_real_ev": true,
+          "has_approx_ev": false,
+          "has_ev_like_fields": true,
+          "has_real_frequencies": true,
+          "ev_source": "texas_solver_action_evs",
+          "ev_unavailable_reason": null,
+          "ev_unit": "bb",
+          "frequency_source": "texas_solver_strategy",
+          "strategy_source": "node_strategy",
+          "run_dir": "/content/pokerbot_workspace/PokerBOT/solver_runs/texas_solver_2b4de4ef597645b58be888a9725b7eb0",
+          "input_file": "/content/pokerbot_workspace/PokerBOT/solver_runs/texas_solver_2b4de4ef597645b58be888a9725b7eb0/commands.txt",
+          "output_file": "/content/pokerbot_workspace/PokerBOT/solver_runs/texas_solver_2b4de4ef597645b58be888a9725b7eb0/result.json",
+          "stdout_file": "/content/pokerbot_workspace/PokerBOT/solver_runs/texas_solver_2b4de4ef597645b58be888a9725b7eb0/stdout.log",
+          "stderr_file": "/content/pokerbot_workspace/PokerBOT/solver_runs/texas_solver_2b4de4ef597645b58be888a9725b7eb0/stderr.log",
+          "quality_status": "validated",
+          "quality_checks": [
+            {
+              "name": "scope_supported",
+              "status": "ok",
+              "message": "Spot is inside the currently checked scope."
+            },
+            {
+              "name": "actions_exist",
+              "status": "ok",
+              "message": "Action evaluations are present."
+            },
+            {
+              "name": "frequency_sum",
+              "status": "ok",
+              "message": "Frequencies sum to 100.00%."
+            },
+            {
+              "name": "finite_frequencies",
+              "status": "ok",
+              "message": "All frequencies are finite."
+            },
+            {
+              "name": "ev_present",
+              "status": "ok",
+              "message": "EV is present from texas_solver_action_evs."
+            },
+            {
+              "name": "finite_ev",
+              "status": "ok",
+              "message": "All EV values are finite."
+            },
+            {
+              "name": "recommended_action",
+              "status": "ok",
+              "message": "Recommended action has the best EV."
+            },
+            {
+              "name": "ev_sanity",
+              "status": "ok",
+              "message": "EV magnitudes are within a broad sanity bound."
+            },
+            {
+              "name": "high_frequency_ev_alignment",
+              "status": "ok",
+              "message": "High-frequency actions are close to best EV."
+            },
+            {
+              "name": "mixed_action_ev_gap",
+              "status": "ok",
+              "message": "Mixed actions are within 0.14bb EV."
+            }
+          ],
+          "quality_warnings": []
+        }
+      },
+      "started_at": "2026-06-01T06:00:59.419646Z",
+      "finished_at": "2026-06-01T06:05:47.556501Z",
+      "duration_seconds": 288.137
+    },
+    {
+      "item_id": 2011,
+      "spot_id": "bb_vs_btn_flop_7h3d2c_ad2d_75bb_bet_e1d517b6",
+      "solution_id": "bb_vs_btn_flop_7h3d2c_ad2d_75bb_bet_e1d517b6__texas_solver_9cf0927b5f8bc167",
+      "status": "done",
+      "analysis": {
+        "source": "solver",
+        "recommended_action": {
+          "action_type": "bet",
+          "amount": 4.0,
+          "label": "Bet 73% pot",
+          "ev_bb": 0.6591,
+          "profitability_percent": 11.98,
+          "frequency_percent": 79.48,
+          "verdict": "best"
+        },
+        "legal_actions": [
+          {
+            "action_type": "check",
+            "amount": 0.0,
+            "label": "Check"
+          },
+          {
+            "action_type": "bet",
+            "amount": 1.815,
+            "label": "Bet 33% pot"
+          },
+          {
+            "action_type": "bet",
+            "amount": 2.75,
+            "label": "Bet 50% pot"
+          },
+          {
+            "action_type": "bet",
+            "amount": 4.125,
+            "label": "Bet 75% pot"
+          },
+          {
+            "action_type": "bet",
+            "amount": 5.5,
+            "label": "Bet 100% pot"
+          },
+          {
+            "action_type": "all_in",
+            "amount": 79.5,
+            "label": "All-in 79.5"
+          }
+        ],
+        "action_evaluations": [
+          {
+            "action_type": "bet",
+            "amount": 4.0,
+            "label": "Bet 73% pot",
+            "ev_bb": 0.6591,
+            "profitability_percent": 11.98,
+            "frequency_percent": 79.48,
+            "verdict": "best"
+          },
+          {
+            "action_type": "check",
+            "amount": 0.0,
+            "label": "Check",
+            "ev_bb": 0.5111,
+            "profitability_percent": 9.29,
+            "frequency_percent": 0.01,
+            "verdict": "best"
+          },
+          {
+            "action_type": "bet",
+            "amount": 2.0,
+            "label": "Bet 36% pot",
+            "ev_bb": 0.5025,
+            "profitability_percent": 9.14,
+            "frequency_percent": 20.51,
+            "verdict": "best"
+          }
+        ],
+        "metrics": {
+          "effective_stack": 75.0,
+          "hero_stack_bb": 79.5,
+          "pot_bb": 5.5,
+          "spr": 13.6364,
+          "amount_to_call": 0.0,
+          "pot_odds": null,
+          "min_raise": 1.0
+        },
+        "confidence": 0.8,
+        "explanation": "TexasSolver real output parsed at the resolved action node. The result includes action EV values for the hero combo, so actions are ranked by EV.",
+        "metadata": {
+          "solver_name": "texas_solver",
+          "solver_kind": "texas_solver",
+          "real_solver": true,
+          "solver_output_schema": "texas_solver_tree_json",
+          "node_path": "root/CHECK",
+          "node_type": "action_node",
+          "node_player": 0,
+          "node_resolution": "resolved",
+          "hero_combo": "Ad2d",
+          "requested_hero_combo": "Ad2d",
+          "hero_combo_resolution": "found",
+          "has_real_ev": true,
+          "has_approx_ev": false,
+          "has_ev_like_fields": true,
+          "has_real_frequencies": true,
+          "ev_source": "texas_solver_action_evs",
+          "ev_unavailable_reason": null,
+          "ev_unit": "bb",
+          "frequency_source": "texas_solver_strategy",
+          "strategy_source": "node_strategy",
+          "run_dir": "/content/pokerbot_workspace/PokerBOT/solver_runs/texas_solver_0b5f145660db4cdaa36864d90b8ff50c",
+          "input_file": "/content/pokerbot_workspace/PokerBOT/solver_runs/texas_solver_0b5f145660db4cdaa36864d90b8ff50c/commands.txt",
+          "output_file": "/content/pokerbot_workspace/PokerBOT/solver_runs/texas_solver_0b5f145660db4cdaa36864d90b8ff50c/result.json",
+          "stdout_file": "/content/pokerbot_workspace/PokerBOT/solver_runs/texas_solver_0b5f145660db4cdaa36864d90b8ff50c/stdout.log",
+          "stderr_file": "/content/pokerbot_workspace/PokerBOT/solver_runs/texas_solver_0b5f145660db4cdaa36864d90b8ff50c/stderr.log",
+          "quality_status": "validated",
+          "quality_checks": [
+            {
+              "name": "scope_supported",
+              "status": "ok",
+              "message": "Spot is inside the currently checked scope."
+            },
+            {
+              "name": "actions_exist",
+              "status": "ok",
+              "message": "Action evaluations are present."
+            },
+            {
+              "name": "frequency_sum",
+              "status": "ok",
+              "message": "Frequencies sum to 100.00%."
+            },
+            {
+              "name": "finite_frequencies",
+              "status": "ok",
+              "message": "All frequencies are finite."
+            },
+            {
+              "name": "ev_present",
+              "status": "ok",
+              "message": "EV is present from texas_solver_action_evs."
+            },
+            {
+              "name": "finite_ev",
+              "status": "ok",
+              "message": "All EV values are finite."
+            },
+            {
+              "name": "recommended_action",
+              "status": "ok",
+              "message": "Recommended action has the best EV."
+            },
+            {
+              "name": "ev_sanity",
+              "status": "ok",
+              "message": "EV magnitudes are within a broad sanity bound."
+            },
+            {
+              "name": "high_frequency_ev_alignment",
+              "status": "ok",
+              "message": "High-frequency actions are close to best EV."
+            },
+            {
+              "name": "mixed_action_ev_gap",
+              "status": "ok",
+              "message": "Mixed actions are within 0.16bb EV."
+            }
+          ],
+          "quality_warnings": []
+        }
+      },
+      "started_at": "2026-06-01T06:05:47.103927Z",
+      "finished_at": "2026-06-01T06:10:40.661696Z",
+      "duration_seconds": 293.558
+    },
+    {
+      "item_id": 2012,
+      "spot_id": "bb_vs_btn_flop_7h3d2c_ah2h_75bb_bet_e1d517b6",
+      "solution_id": "bb_vs_btn_flop_7h3d2c_ah2h_75bb_bet_e1d517b6__texas_solver_9cf0927b5f8bc167",
+      "status": "done",
+      "analysis": {
+        "source": "solver",
+        "recommended_action": {
+          "action_type": "bet",
+          "amount": 4.0,
+          "label": "Bet 73% pot",
+          "ev_bb": 0.6547,
+          "profitability_percent": 11.9,
+          "frequency_percent": 65.55,
+          "verdict": "best"
+        },
+        "legal_actions": [
+          {
+            "action_type": "check",
+            "amount": 0.0,
+            "label": "Check"
+          },
+          {
+            "action_type": "bet",
+            "amount": 1.815,
+            "label": "Bet 33% pot"
+          },
+          {
+            "action_type": "bet",
+            "amount": 2.75,
+            "label": "Bet 50% pot"
+          },
+          {
+            "action_type": "bet",
+            "amount": 4.125,
+            "label": "Bet 75% pot"
+          },
+          {
+            "action_type": "bet",
+            "amount": 5.5,
+            "label": "Bet 100% pot"
+          },
+          {
+            "action_type": "all_in",
+            "amount": 79.5,
+            "label": "All-in 79.5"
+          }
+        ],
+        "action_evaluations": [
+          {
+            "action_type": "bet",
+            "amount": 4.0,
+            "label": "Bet 73% pot",
+            "ev_bb": 0.6547,
+            "profitability_percent": 11.9,
+            "frequency_percent": 65.55,
+            "verdict": "best"
+          },
+          {
+            "action_type": "check",
+            "amount": 0.0,
+            "label": "Check",
+            "ev_bb": 0.5108,
+            "profitability_percent": 9.29,
+            "frequency_percent": 0.01,
+            "verdict": "best"
+          },
+          {
+            "action_type": "bet",
+            "amount": 2.0,
+            "label": "Bet 36% pot",
+            "ev_bb": 0.4949,
+            "profitability_percent": 9.0,
+            "frequency_percent": 34.45,
+            "verdict": "best"
+          }
+        ],
+        "metrics": {
+          "effective_stack": 75.0,
+          "hero_stack_bb": 79.5,
+          "pot_bb": 5.5,
+          "spr": 13.6364,
+          "amount_to_call": 0.0,
+          "pot_odds": null,
+          "min_raise": 1.0
+        },
+        "confidence": 0.8,
+        "explanation": "TexasSolver real output parsed at the resolved action node. The result includes action EV values for the hero combo, so actions are ranked by EV.",
+        "metadata": {
+          "solver_name": "texas_solver",
+          "solver_kind": "texas_solver",
+          "real_solver": true,
+          "solver_output_schema": "texas_solver_tree_json",
+          "node_path": "root/CHECK",
+          "node_type": "action_node",
+          "node_player": 0,
+          "node_resolution": "resolved",
+          "hero_combo": "Ah2h",
+          "requested_hero_combo": "Ah2h",
+          "hero_combo_resolution": "found",
+          "has_real_ev": true,
+          "has_approx_ev": false,
+          "has_ev_like_fields": true,
+          "has_real_frequencies": true,
+          "ev_source": "texas_solver_action_evs",
+          "ev_unavailable_reason": null,
+          "ev_unit": "bb",
+          "frequency_source": "texas_solver_strategy",
+          "strategy_source": "node_strategy",
+          "run_dir": "/content/pokerbot_workspace/PokerBOT/solver_runs/texas_solver_65473a392273468da6a9648e5b7006d6",
+          "input_file": "/content/pokerbot_workspace/PokerBOT/solver_runs/texas_solver_65473a392273468da6a9648e5b7006d6/commands.txt",
+          "output_file": "/content/pokerbot_workspace/PokerBOT/solver_runs/texas_solver_65473a392273468da6a9648e5b7006d6/result.json",
+          "stdout_file": "/content/pokerbot_workspace/PokerBOT/solver_runs/texas_solver_65473a392273468da6a9648e5b7006d6/stdout.log",
+          "stderr_file": "/content/pokerbot_workspace/PokerBOT/solver_runs/texas_solver_65473a392273468da6a9648e5b7006d6/stderr.log",
+          "quality_status": "validated",
+          "quality_checks": [
+            {
+              "name": "scope_supported",
+              "status": "ok",
+              "message": "Spot is inside the currently checked scope."
+            },
+            {
+              "name": "actions_exist",
+              "status": "ok",
+              "message": "Action evaluations are present."
+            },
+            {
+              "name": "frequency_sum",
+              "status": "ok",
+              "message": "Frequencies sum to 100.01%."
+            },
+            {
+              "name": "finite_frequencies",
+              "status": "ok",
+              "message": "All frequencies are finite."
+            },
+            {
+              "name": "ev_present",
+              "status": "ok",
+              "message": "EV is present from texas_solver_action_evs."
+            },
+            {
+              "name": "finite_ev",
+              "status": "ok",
+              "message": "All EV values are finite."
+            },
+            {
+              "name": "recommended_action",
+              "status": "ok",
+              "message": "Recommended action has the best EV."
+            },
+            {
+              "name": "ev_sanity",
+              "status": "ok",
+              "message": "EV magnitudes are within a broad sanity bound."
+            },
+            {
+              "name": "high_frequency_ev_alignment",
+              "status": "ok",
+              "message": "High-frequency actions are close to best EV."
+            },
+            {
+              "name": "mixed_action_ev_gap",
+              "status": "ok",
+              "message": "Mixed actions are within 0.16bb EV."
+            }
+          ],
+          "quality_warnings": []
+        }
+      },
+      "started_at": "2026-06-01T06:05:47.556590Z",
+      "finished_at": "2026-06-01T06:10:41.711182Z",
+      "duration_seconds": 294.155
+    },
+    {
+      "item_id": 2013,
+      "spot_id": "bb_vs_btn_flop_7h3d2c_as2s_75bb_bet_e1d517b6",
+      "solution_id": "bb_vs_btn_flop_7h3d2c_as2s_75bb_bet_e1d517b6__texas_solver_9cf0927b5f8bc167",
+      "status": "done",
+      "analysis": {
+        "source": "solver",
+        "recommended_action": {
+          "action_type": "bet",
+          "amount": 4.0,
+          "label": "Bet 73% pot",
+          "ev_bb": 0.4354,
+          "profitability_percent": 7.92,
+          "frequency_percent": 99.85,
+          "verdict": "best"
+        },
+        "legal_actions": [
+          {
+            "action_type": "check",
+            "amount": 0.0,
+            "label": "Check"
+          },
+          {
+            "action_type": "bet",
+            "amount": 1.815,
+            "label": "Bet 33% pot"
+          },
+          {
+            "action_type": "bet",
+            "amount": 2.75,
+            "label": "Bet 50% pot"
+          },
+          {
+            "action_type": "bet",
+            "amount": 4.125,
+            "label": "Bet 75% pot"
+          },
+          {
+            "action_type": "bet",
+            "amount": 5.5,
+            "label": "Bet 100% pot"
+          },
+          {
+            "action_type": "all_in",
+            "amount": 79.5,
+            "label": "All-in 79.5"
+          }
+        ],
+        "action_evaluations": [
+          {
+            "action_type": "bet",
+            "amount": 4.0,
+            "label": "Bet 73% pot",
+            "ev_bb": 0.4354,
+            "profitability_percent": 7.92,
+            "frequency_percent": 99.85,
+            "verdict": "best"
+          },
+          {
+            "action_type": "check",
+            "amount": 0.0,
+            "label": "Check",
+            "ev_bb": 0.3872,
+            "profitability_percent": 7.04,
+            "frequency_percent": 0.02,
+            "verdict": "best"
+          },
+          {
+            "action_type": "bet",
+            "amount": 2.0,
+            "label": "Bet 36% pot",
+            "ev_bb": 0.2822,
+            "profitability_percent": 5.13,
+            "frequency_percent": 0.13,
+            "verdict": "best"
+          }
+        ],
+        "metrics": {
+          "effective_stack": 75.0,
+          "hero_stack_bb": 79.5,
+          "pot_bb": 5.5,
+          "spr": 13.6364,
+          "amount_to_call": 0.0,
+          "pot_odds": null,
+          "min_raise": 1.0
+        },
+        "confidence": 0.8,
+        "explanation": "TexasSolver real output parsed at the resolved action node. The result includes action EV values for the hero combo, so actions are ranked by EV.",
+        "metadata": {
+          "solver_name": "texas_solver",
+          "solver_kind": "texas_solver",
+          "real_solver": true,
+          "solver_output_schema": "texas_solver_tree_json",
+          "node_path": "root/CHECK",
+          "node_type": "action_node",
+          "node_player": 0,
+          "node_resolution": "resolved",
+          "hero_combo": "As2s",
+          "requested_hero_combo": "As2s",
+          "hero_combo_resolution": "found",
+          "has_real_ev": true,
+          "has_approx_ev": false,
+          "has_ev_like_fields": true,
+          "has_real_frequencies": true,
+          "ev_source": "texas_solver_action_evs",
+          "ev_unavailable_reason": null,
+          "ev_unit": "bb",
+          "frequency_source": "texas_solver_strategy",
+          "strategy_source": "node_strategy",
+          "run_dir": "/content/pokerbot_workspace/PokerBOT/solver_runs/texas_solver_b9de3b268111423aa7c85141b3022dfd",
+          "input_file": "/content/pokerbot_workspace/PokerBOT/solver_runs/texas_solver_b9de3b268111423aa7c85141b3022dfd/commands.txt",
+          "output_file": "/content/pokerbot_workspace/PokerBOT/solver_runs/texas_solver_b9de3b268111423aa7c85141b3022dfd/result.json",
+          "stdout_file": "/content/pokerbot_workspace/PokerBOT/solver_runs/texas_solver_b9de3b268111423aa7c85141b3022dfd/stdout.log",
+          "stderr_file": "/content/pokerbot_workspace/PokerBOT/solver_runs/texas_solver_b9de3b268111423aa7c85141b3022dfd/stderr.log",
+          "quality_status": "validated",
+          "quality_checks": [
+            {
+              "name": "scope_supported",
+              "status": "ok",
+              "message": "Spot is inside the currently checked scope."
+            },
+            {
+              "name": "actions_exist",
+              "status": "ok",
+              "message": "Action evaluations are present."
+            },
+            {
+              "name": "frequency_sum",
+              "status": "ok",
+              "message": "Frequencies sum to 100.00%."
+            },
+            {
+              "name": "finite_frequencies",
+              "status": "ok",
+              "message": "All frequencies are finite."
+            },
+            {
+              "name": "ev_present",
+              "status": "ok",
+              "message": "EV is present from texas_solver_action_evs."
+            },
+            {
+              "name": "finite_ev",
+              "status": "ok",
+              "message": "All EV values are finite."
+            },
+            {
+              "name": "recommended_action",
+              "status": "ok",
+              "message": "Recommended action has the best EV."
+            },
+            {
+              "name": "ev_sanity",
+              "status": "ok",
+              "message": "EV magnitudes are within a broad sanity bound."
+            },
+            {
+              "name": "high_frequency_ev_alignment",
+              "status": "ok",
+              "message": "High-frequency actions are close to best EV."
+            },
+            {
+              "name": "mixed_action_ev_gap",
+              "status": "ok",
+              "message": "No multi-action mix above the diagnostic threshold."
+            }
+          ],
+          "quality_warnings": []
+        }
+      },
+      "started_at": "2026-06-01T06:10:40.661830Z",
+      "finished_at": "2026-06-01T06:15:34.571276Z",
+      "duration_seconds": 293.909
+    },
+    {
+      "item_id": 2014,
+      "spot_id": "bb_vs_btn_flop_7h3d2c_4c3c_75bb_bet_e1d517b6",
+      "solution_id": "bb_vs_btn_flop_7h3d2c_4c3c_75bb_bet_e1d517b6__texas_solver_9cf0927b5f8bc167",
+      "status": "done",
+      "analysis": {
+        "source": "solver",
+        "recommended_action": {
+          "action_type": "bet",
+          "amount": 4.0,
+          "label": "Bet 73% pot",
+          "ev_bb": 0.7999,
+          "profitability_percent": 14.54,
+          "frequency_percent": 83.19,
+          "verdict": "best"
+        },
+        "legal_actions": [
+          {
+            "action_type": "check",
+            "amount": 0.0,
+            "label": "Check"
+          },
+          {
+            "action_type": "bet",
+            "amount": 1.815,
+            "label": "Bet 33% pot"
+          },
+          {
+            "action_type": "bet",
+            "amount": 2.75,
+            "label": "Bet 50% pot"
+          },
+          {
+            "action_type": "bet",
+            "amount": 4.125,
+            "label": "Bet 75% pot"
+          },
+          {
+            "action_type": "bet",
+            "amount": 5.5,
+            "label": "Bet 100% pot"
+          },
+          {
+            "action_type": "all_in",
+            "amount": 79.5,
+            "label": "All-in 79.5"
+          }
+        ],
+        "action_evaluations": [
+          {
+            "action_type": "bet",
+            "amount": 4.0,
+            "label": "Bet 73% pot",
+            "ev_bb": 0.7999,
+            "profitability_percent": 14.54,
+            "frequency_percent": 83.19,
+            "verdict": "best"
+          },
+          {
+            "action_type": "bet",
+            "amount": 2.0,
+            "label": "Bet 36% pot",
+            "ev_bb": 0.6639,
+            "profitability_percent": 12.07,
+            "frequency_percent": 16.81,
+            "verdict": "best"
+          },
+          {
+            "action_type": "check",
+            "amount": 0.0,
+            "label": "Check",
+            "ev_bb": 0.5723,
+            "profitability_percent": 10.41,
+            "frequency_percent": 0.0,
+            "verdict": "best"
+          }
+        ],
+        "metrics": {
+          "effective_stack": 75.0,
+          "hero_stack_bb": 79.5,
+          "pot_bb": 5.5,
+          "spr": 13.6364,
+          "amount_to_call": 0.0,
+          "pot_odds": null,
+          "min_raise": 1.0
+        },
+        "confidence": 0.8,
+        "explanation": "TexasSolver real output parsed at the resolved action node. The result includes action EV values for the hero combo, so actions are ranked by EV.",
+        "metadata": {
+          "solver_name": "texas_solver",
+          "solver_kind": "texas_solver",
+          "real_solver": true,
+          "solver_output_schema": "texas_solver_tree_json",
+          "node_path": "root/CHECK",
+          "node_type": "action_node",
+          "node_player": 0,
+          "node_resolution": "resolved",
+          "hero_combo": "4c3c",
+          "requested_hero_combo": "4c3c",
+          "hero_combo_resolution": "found",
+          "has_real_ev": true,
+          "has_approx_ev": false,
+          "has_ev_like_fields": true,
+          "has_real_frequencies": true,
+          "ev_source": "texas_solver_action_evs",
+          "ev_unavailable_reason": null,
+          "ev_unit": "bb",
+          "frequency_source": "texas_solver_strategy",
+          "strategy_source": "node_strategy",
+          "run_dir": "/content/pokerbot_workspace/PokerBOT/solver_runs/texas_solver_b37e420ddb974787bc5dd5df2992aac3",
+          "input_file": "/content/pokerbot_workspace/PokerBOT/solver_runs/texas_solver_b37e420ddb974787bc5dd5df2992aac3/commands.txt",
+          "output_file": "/content/pokerbot_workspace/PokerBOT/solver_runs/texas_solver_b37e420ddb974787bc5dd5df2992aac3/result.json",
+          "stdout_file": "/content/pokerbot_workspace/PokerBOT/solver_runs/texas_solver_b37e420ddb974787bc5dd5df2992aac3/stdout.log",
+          "stderr_file": "/content/pokerbot_workspace/PokerBOT/solver_runs/texas_solver_b37e420ddb974787bc5dd5df2992aac3/stderr.log",
+          "quality_status": "validated",
+          "quality_checks": [
+            {
+              "name": "scope_supported",
+              "status": "ok",
+              "message": "Spot is inside the currently checked scope."
+            },
+            {
+              "name": "actions_exist",
+              "status": "ok",
+              "message": "Action evaluations are present."
+            },
+            {
+              "name": "frequency_sum",
+              "status": "ok",
+              "message": "Frequencies sum to 100.00%."
+            },
+            {
+              "name": "finite_frequencies",
+              "status": "ok",
+              "message": "All frequencies are finite."
+            },
+            {
+              "name": "ev_present",
+              "status": "ok",
+              "message": "EV is present from texas_solver_action_evs."
+            },
+            {
+              "name": "finite_ev",
+              "status": "ok",
+              "message": "All EV values are finite."
+            },
+            {
+              "name": "recommended_action",
+              "status": "ok",
+              "message": "Recommended action has the best EV."
+            },
+            {
+              "name": "ev_sanity",
+              "status": "ok",
+              "message": "EV magnitudes are within a broad sanity bound."
+            },
+            {
+              "name": "high_frequency_ev_alignment",
+              "status": "ok",
+              "message": "High-frequency actions are close to best EV."
+            },
+            {
+              "name": "mixed_action_ev_gap",
+              "status": "ok",
+              "message": "Mixed actions are within 0.14bb EV."
+            }
+          ],
+          "quality_warnings": []
+        }
+      },
+      "started_at": "2026-06-01T06:10:41.711276Z",
+      "finished_at": "2026-06-01T06:15:35.207748Z",
+      "duration_seconds": 293.496
+    },
+    {
+      "item_id": 2015,
+      "spot_id": "bb_vs_btn_flop_ah3d2c_ad2d_75bb_bet_e1d517b6",
+      "solution_id": "bb_vs_btn_flop_ah3d2c_ad2d_75bb_bet_e1d517b6__texas_solver_9cf0927b5f8bc167",
+      "status": "done",
+      "analysis": {
+        "source": "solver",
+        "recommended_action": {
+          "action_type": "bet",
+          "amount": 4.0,
+          "label": "Bet 73% pot",
+          "ev_bb": 3.9741,
+          "profitability_percent": 72.26,
+          "frequency_percent": 99.84,
+          "verdict": "best"
+        },
+        "legal_actions": [
+          {
+            "action_type": "check",
+            "amount": 0.0,
+            "label": "Check"
+          },
+          {
+            "action_type": "bet",
+            "amount": 1.815,
+            "label": "Bet 33% pot"
+          },
+          {
+            "action_type": "bet",
+            "amount": 2.75,
+            "label": "Bet 50% pot"
+          },
+          {
+            "action_type": "bet",
+            "amount": 4.125,
+            "label": "Bet 75% pot"
+          },
+          {
+            "action_type": "bet",
+            "amount": 5.5,
+            "label": "Bet 100% pot"
+          },
+          {
+            "action_type": "all_in",
+            "amount": 79.5,
+            "label": "All-in 79.5"
+          }
+        ],
+        "action_evaluations": [
+          {
+            "action_type": "bet",
+            "amount": 4.0,
+            "label": "Bet 73% pot",
+            "ev_bb": 3.9741,
+            "profitability_percent": 72.26,
+            "frequency_percent": 99.84,
+            "verdict": "best"
+          },
+          {
+            "action_type": "bet",
+            "amount": 2.0,
+            "label": "Bet 36% pot",
+            "ev_bb": 3.6401,
+            "profitability_percent": 66.18,
+            "frequency_percent": 0.16,
+            "verdict": "best"
+          },
+          {
+            "action_type": "check",
+            "amount": 0.0,
+            "label": "Check",
+            "ev_bb": 1.874,
+            "profitability_percent": 34.07,
+            "frequency_percent": 0.0,
+            "verdict": "best"
+          }
+        ],
+        "metrics": {
+          "effective_stack": 75.0,
+          "hero_stack_bb": 79.5,
+          "pot_bb": 5.5,
+          "spr": 13.6364,
+          "amount_to_call": 0.0,
+          "pot_odds": null,
+          "min_raise": 1.0
+        },
+        "confidence": 0.8,
+        "explanation": "TexasSolver real output parsed at the resolved action node. The result includes action EV values for the hero combo, so actions are ranked by EV.",
+        "metadata": {
+          "solver_name": "texas_solver",
+          "solver_kind": "texas_solver",
+          "real_solver": true,
+          "solver_output_schema": "texas_solver_tree_json",
+          "node_path": "root/CHECK",
+          "node_type": "action_node",
+          "node_player": 0,
+          "node_resolution": "resolved",
+          "hero_combo": "Ad2d",
+          "requested_hero_combo": "Ad2d",
+          "hero_combo_resolution": "found",
+          "has_real_ev": true,
+          "has_approx_ev": false,
+          "has_ev_like_fields": true,
+          "has_real_frequencies": true,
+          "ev_source": "texas_solver_action_evs",
+          "ev_unavailable_reason": null,
+          "ev_unit": "bb",
+          "frequency_source": "texas_solver_strategy",
+          "strategy_source": "node_strategy",
+          "run_dir": "/content/pokerbot_workspace/PokerBOT/solver_runs/texas_solver_61085e7092644e45b85e05f5ffdb98b6",
+          "input_file": "/content/pokerbot_workspace/PokerBOT/solver_runs/texas_solver_61085e7092644e45b85e05f5ffdb98b6/commands.txt",
+          "output_file": "/content/pokerbot_workspace/PokerBOT/solver_runs/texas_solver_61085e7092644e45b85e05f5ffdb98b6/result.json",
+          "stdout_file": "/content/pokerbot_workspace/PokerBOT/solver_runs/texas_solver_61085e7092644e45b85e05f5ffdb98b6/stdout.log",
+          "stderr_file": "/content/pokerbot_workspace/PokerBOT/solver_runs/texas_solver_61085e7092644e45b85e05f5ffdb98b6/stderr.log",
+          "quality_status": "validated",
+          "quality_checks": [
+            {
+              "name": "scope_supported",
+              "status": "ok",
+              "message": "Spot is inside the currently checked scope."
+            },
+            {
+              "name": "actions_exist",
+              "status": "ok",
+              "message": "Action evaluations are present."
+            },
+            {
+              "name": "frequency_sum",
+              "status": "ok",
+              "message": "Frequencies sum to 100.00%."
+            },
+            {
+              "name": "finite_frequencies",
+              "status": "ok",
+              "message": "All frequencies are finite."
+            },
+            {
+              "name": "ev_present",
+              "status": "ok",
+              "message": "EV is present from texas_solver_action_evs."
+            },
+            {
+              "name": "finite_ev",
+              "status": "ok",
+              "message": "All EV values are finite."
+            },
+            {
+              "name": "recommended_action",
+              "status": "ok",
+              "message": "Recommended action has the best EV."
+            },
+            {
+              "name": "ev_sanity",
+              "status": "ok",
+              "message": "EV magnitudes are within a broad sanity bound."
+            },
+            {
+              "name": "high_frequency_ev_alignment",
+              "status": "ok",
+              "message": "High-frequency actions are close to best EV."
+            },
+            {
+              "name": "mixed_action_ev_gap",
+              "status": "ok",
+              "message": "No multi-action mix above the diagnostic threshold."
+            }
+          ],
+          "quality_warnings": []
+        }
+      },
+      "started_at": "2026-06-01T06:15:34.571407Z",
+      "finished_at": "2026-06-01T06:20:18.206878Z",
+      "duration_seconds": 283.635
+    },
+    {
+      "item_id": 2016,
+      "spot_id": "bb_vs_btn_flop_ah3d2c_as2s_75bb_bet_e1d517b6",
+      "solution_id": "bb_vs_btn_flop_ah3d2c_as2s_75bb_bet_e1d517b6__texas_solver_9cf0927b5f8bc167",
+      "status": "done",
+      "analysis": {
+        "source": "solver",
+        "recommended_action": {
+          "action_type": "bet",
+          "amount": 4.0,
+          "label": "Bet 73% pot",
+          "ev_bb": 3.757,
+          "profitability_percent": 68.31,
+          "frequency_percent": 98.68,
+          "verdict": "best"
+        },
+        "legal_actions": [
+          {
+            "action_type": "check",
+            "amount": 0.0,
+            "label": "Check"
+          },
+          {
+            "action_type": "bet",
+            "amount": 1.815,
+            "label": "Bet 33% pot"
+          },
+          {
+            "action_type": "bet",
+            "amount": 2.75,
+            "label": "Bet 50% pot"
+          },
+          {
+            "action_type": "bet",
+            "amount": 4.125,
+            "label": "Bet 75% pot"
+          },
+          {
+            "action_type": "bet",
+            "amount": 5.5,
+            "label": "Bet 100% pot"
+          },
+          {
+            "action_type": "all_in",
+            "amount": 79.5,
+            "label": "All-in 79.5"
+          }
+        ],
+        "action_evaluations": [
+          {
+            "action_type": "bet",
+            "amount": 4.0,
+            "label": "Bet 73% pot",
+            "ev_bb": 3.757,
+            "profitability_percent": 68.31,
+            "frequency_percent": 98.68,
+            "verdict": "best"
+          },
+          {
+            "action_type": "bet",
+            "amount": 2.0,
+            "label": "Bet 36% pot",
+            "ev_bb": 3.5391,
+            "profitability_percent": 64.35,
+            "frequency_percent": 1.32,
+            "verdict": "best"
+          },
+          {
+            "action_type": "check",
+            "amount": 0.0,
+            "label": "Check",
+            "ev_bb": 1.8394,
+            "profitability_percent": 33.44,
+            "frequency_percent": 0.0,
+            "verdict": "best"
+          }
+        ],
+        "metrics": {
+          "effective_stack": 75.0,
+          "hero_stack_bb": 79.5,
+          "pot_bb": 5.5,
+          "spr": 13.6364,
+          "amount_to_call": 0.0,
+          "pot_odds": null,
+          "min_raise": 1.0
+        },
+        "confidence": 0.8,
+        "explanation": "TexasSolver real output parsed at the resolved action node. The result includes action EV values for the hero combo, so actions are ranked by EV.",
+        "metadata": {
+          "solver_name": "texas_solver",
+          "solver_kind": "texas_solver",
+          "real_solver": true,
+          "solver_output_schema": "texas_solver_tree_json",
+          "node_path": "root/CHECK",
+          "node_type": "action_node",
+          "node_player": 0,
+          "node_resolution": "resolved",
+          "hero_combo": "As2s",
+          "requested_hero_combo": "As2s",
+          "hero_combo_resolution": "found",
+          "has_real_ev": true,
+          "has_approx_ev": false,
+          "has_ev_like_fields": true,
+          "has_real_frequencies": true,
+          "ev_source": "texas_solver_action_evs",
+          "ev_unavailable_reason": null,
+          "ev_unit": "bb",
+          "frequency_source": "texas_solver_strategy",
+          "strategy_source": "node_strategy",
+          "run_dir": "/content/pokerbot_workspace/PokerBOT/solver_runs/texas_solver_99e26469974a44b4b15e8434b0328c48",
+          "input_file": "/content/pokerbot_workspace/PokerBOT/solver_runs/texas_solver_99e26469974a44b4b15e8434b0328c48/commands.txt",
+          "output_file": "/content/pokerbot_workspace/PokerBOT/solver_runs/texas_solver_99e26469974a44b4b15e8434b0328c48/result.json",
+          "stdout_file": "/content/pokerbot_workspace/PokerBOT/solver_runs/texas_solver_99e26469974a44b4b15e8434b0328c48/stdout.log",
+          "stderr_file": "/content/pokerbot_workspace/PokerBOT/solver_runs/texas_solver_99e26469974a44b4b15e8434b0328c48/stderr.log",
+          "quality_status": "validated",
+          "quality_checks": [
+            {
+              "name": "scope_supported",
+              "status": "ok",
+              "message": "Spot is inside the currently checked scope."
+            },
+            {
+              "name": "actions_exist",
+              "status": "ok",
+              "message": "Action evaluations are present."
+            },
+            {
+              "name": "frequency_sum",
+              "status": "ok",
+              "message": "Frequencies sum to 100.00%."
+            },
+            {
+              "name": "finite_frequencies",
+              "status": "ok",
+              "message": "All frequencies are finite."
+            },
+            {
+              "name": "ev_present",
+              "status": "ok",
+              "message": "EV is present from texas_solver_action_evs."
+            },
+            {
+              "name": "finite_ev",
+              "status": "ok",
+              "message": "All EV values are finite."
+            },
+            {
+              "name": "recommended_action",
+              "status": "ok",
+              "message": "Recommended action has the best EV."
+            },
+            {
+              "name": "ev_sanity",
+              "status": "ok",
+              "message": "EV magnitudes are within a broad sanity bound."
+            },
+            {
+              "name": "high_frequency_ev_alignment",
+              "status": "ok",
+              "message": "High-frequency actions are close to best EV."
+            },
+            {
+              "name": "mixed_action_ev_gap",
+              "status": "ok",
+              "message": "No multi-action mix above the diagnostic threshold."
+            }
+          ],
+          "quality_warnings": []
+        }
+      },
+      "started_at": "2026-06-01T06:15:35.207829Z",
+      "finished_at": "2026-06-01T06:20:19.359281Z",
+      "duration_seconds": 284.151
+    },
+    {
+      "item_id": 2017,
+      "spot_id": "bb_vs_btn_flop_ah3d2c_4c3c_75bb_bet_e1d517b6",
+      "solution_id": "bb_vs_btn_flop_ah3d2c_4c3c_75bb_bet_e1d517b6__texas_solver_9cf0927b5f8bc167",
+      "status": "done",
+      "analysis": {
+        "source": "solver",
+        "recommended_action": {
+          "action_type": "check",
+          "amount": 0.0,
+          "label": "Check",
+          "ev_bb": 0.4803,
+          "profitability_percent": 8.73,
+          "frequency_percent": 0.03,
+          "verdict": "best"
+        },
+        "legal_actions": [
+          {
+            "action_type": "check",
+            "amount": 0.0,
+            "label": "Check"
+          },
+          {
+            "action_type": "bet",
+            "amount": 1.815,
+            "label": "Bet 33% pot"
+          },
+          {
+            "action_type": "bet",
+            "amount": 2.75,
+            "label": "Bet 50% pot"
+          },
+          {
+            "action_type": "bet",
+            "amount": 4.125,
+            "label": "Bet 75% pot"
+          },
+          {
+            "action_type": "bet",
+            "amount": 5.5,
+            "label": "Bet 100% pot"
+          },
+          {
+            "action_type": "all_in",
+            "amount": 79.5,
+            "label": "All-in 79.5"
+          }
+        ],
+        "action_evaluations": [
+          {
+            "action_type": "check",
+            "amount": 0.0,
+            "label": "Check",
+            "ev_bb": 0.4803,
+            "profitability_percent": 8.73,
+            "frequency_percent": 0.03,
+            "verdict": "best"
+          },
+          {
+            "action_type": "bet",
+            "amount": 2.0,
+            "label": "Bet 36% pot",
+            "ev_bb": 0.3976,
+            "profitability_percent": 7.23,
+            "frequency_percent": 32.58,
+            "verdict": "best"
+          },
+          {
+            "action_type": "bet",
+            "amount": 4.0,
+            "label": "Bet 73% pot",
+            "ev_bb": 0.387,
+            "profitability_percent": 7.04,
+            "frequency_percent": 67.39,
+            "verdict": "best"
+          }
+        ],
+        "metrics": {
+          "effective_stack": 75.0,
+          "hero_stack_bb": 79.5,
+          "pot_bb": 5.5,
+          "spr": 13.6364,
+          "amount_to_call": 0.0,
+          "pot_odds": null,
+          "min_raise": 1.0
+        },
+        "confidence": 0.8,
+        "explanation": "TexasSolver real output parsed at the resolved action node. The result includes action EV values for the hero combo, so actions are ranked by EV.",
+        "metadata": {
+          "solver_name": "texas_solver",
+          "solver_kind": "texas_solver",
+          "real_solver": true,
+          "solver_output_schema": "texas_solver_tree_json",
+          "node_path": "root/CHECK",
+          "node_type": "action_node",
+          "node_player": 0,
+          "node_resolution": "resolved",
+          "hero_combo": "4c3c",
+          "requested_hero_combo": "4c3c",
+          "hero_combo_resolution": "found",
+          "has_real_ev": true,
+          "has_approx_ev": false,
+          "has_ev_like_fields": true,
+          "has_real_frequencies": true,
+          "ev_source": "texas_solver_action_evs",
+          "ev_unavailable_reason": null,
+          "ev_unit": "bb",
+          "frequency_source": "texas_solver_strategy",
+          "strategy_source": "node_strategy",
+          "run_dir": "/content/pokerbot_workspace/PokerBOT/solver_runs/texas_solver_069415a90ce642b4ae23e397b4b3cf92",
+          "input_file": "/content/pokerbot_workspace/PokerBOT/solver_runs/texas_solver_069415a90ce642b4ae23e397b4b3cf92/commands.txt",
+          "output_file": "/content/pokerbot_workspace/PokerBOT/solver_runs/texas_solver_069415a90ce642b4ae23e397b4b3cf92/result.json",
+          "stdout_file": "/content/pokerbot_workspace/PokerBOT/solver_runs/texas_solver_069415a90ce642b4ae23e397b4b3cf92/stdout.log",
+          "stderr_file": "/content/pokerbot_workspace/PokerBOT/solver_runs/texas_solver_069415a90ce642b4ae23e397b4b3cf92/stderr.log",
+          "quality_status": "validated",
+          "quality_checks": [
+            {
+              "name": "scope_supported",
+              "status": "ok",
+              "message": "Spot is inside the currently checked scope."
+            },
+            {
+              "name": "actions_exist",
+              "status": "ok",
+              "message": "Action evaluations are present."
+            },
+            {
+              "name": "frequency_sum",
+              "status": "ok",
+              "message": "Frequencies sum to 100.00%."
+            },
+            {
+              "name": "finite_frequencies",
+              "status": "ok",
+              "message": "All frequencies are finite."
+            },
+            {
+              "name": "ev_present",
+              "status": "ok",
+              "message": "EV is present from texas_solver_action_evs."
+            },
+            {
+              "name": "finite_ev",
+              "status": "ok",
+              "message": "All EV values are finite."
+            },
+            {
+              "name": "recommended_action",
+              "status": "ok",
+              "message": "Recommended action has the best EV."
+            },
+            {
+              "name": "ev_sanity",
+              "status": "ok",
+              "message": "EV magnitudes are within a broad sanity bound."
+            },
+            {
+              "name": "high_frequency_ev_alignment",
+              "status": "ok",
+              "message": "High-frequency actions are close to best EV."
+            },
+            {
+              "name": "mixed_action_ev_gap",
+              "status": "ok",
+              "message": "Mixed actions are within 0.01bb EV."
+            }
+          ],
+          "quality_warnings": []
+        }
+      },
+      "started_at": "2026-06-01T06:20:18.207015Z",
+      "finished_at": "2026-06-01T06:24:59.584423Z",
+      "duration_seconds": 281.377
+    },
+    {
+      "item_id": 2018,
+      "spot_id": "bb_vs_btn_flop_ah3d2c_5c3c_75bb_bet_e1d517b6",
+      "solution_id": "bb_vs_btn_flop_ah3d2c_5c3c_75bb_bet_e1d517b6__texas_solver_9cf0927b5f8bc167",
+      "status": "done",
+      "analysis": {
+        "source": "solver",
+        "recommended_action": {
+          "action_type": "check",
+          "amount": 0.0,
+          "label": "Check",
+          "ev_bb": 0.4776,
+          "profitability_percent": 8.68,
+          "frequency_percent": 0.03,
+          "verdict": "best"
+        },
+        "legal_actions": [
+          {
+            "action_type": "check",
+            "amount": 0.0,
+            "label": "Check"
+          },
+          {
+            "action_type": "bet",
+            "amount": 1.815,
+            "label": "Bet 33% pot"
+          },
+          {
+            "action_type": "bet",
+            "amount": 2.75,
+            "label": "Bet 50% pot"
+          },
+          {
+            "action_type": "bet",
+            "amount": 4.125,
+            "label": "Bet 75% pot"
+          },
+          {
+            "action_type": "bet",
+            "amount": 5.5,
+            "label": "Bet 100% pot"
+          },
+          {
+            "action_type": "all_in",
+            "amount": 79.5,
+            "label": "All-in 79.5"
+          }
+        ],
+        "action_evaluations": [
+          {
+            "action_type": "check",
+            "amount": 0.0,
+            "label": "Check",
+            "ev_bb": 0.4776,
+            "profitability_percent": 8.68,
+            "frequency_percent": 0.03,
+            "verdict": "best"
+          },
+          {
+            "action_type": "bet",
+            "amount": 4.0,
+            "label": "Bet 73% pot",
+            "ev_bb": 0.3822,
+            "profitability_percent": 6.95,
+            "frequency_percent": 61.68,
+            "verdict": "best"
+          },
+          {
+            "action_type": "bet",
+            "amount": 2.0,
+            "label": "Bet 36% pot",
+            "ev_bb": 0.3124,
+            "profitability_percent": 5.68,
+            "frequency_percent": 38.29,
+            "verdict": "best"
+          }
+        ],
+        "metrics": {
+          "effective_stack": 75.0,
+          "hero_stack_bb": 79.5,
+          "pot_bb": 5.5,
+          "spr": 13.6364,
+          "amount_to_call": 0.0,
+          "pot_odds": null,
+          "min_raise": 1.0
+        },
+        "confidence": 0.8,
+        "explanation": "TexasSolver real output parsed at the resolved action node. The result includes action EV values for the hero combo, so actions are ranked by EV.",
+        "metadata": {
+          "solver_name": "texas_solver",
+          "solver_kind": "texas_solver",
+          "real_solver": true,
+          "solver_output_schema": "texas_solver_tree_json",
+          "node_path": "root/CHECK",
+          "node_type": "action_node",
+          "node_player": 0,
+          "node_resolution": "resolved",
+          "hero_combo": "5c3c",
+          "requested_hero_combo": "5c3c",
+          "hero_combo_resolution": "found",
+          "has_real_ev": true,
+          "has_approx_ev": false,
+          "has_ev_like_fields": true,
+          "has_real_frequencies": true,
+          "ev_source": "texas_solver_action_evs",
+          "ev_unavailable_reason": null,
+          "ev_unit": "bb",
+          "frequency_source": "texas_solver_strategy",
+          "strategy_source": "node_strategy",
+          "run_dir": "/content/pokerbot_workspace/PokerBOT/solver_runs/texas_solver_d590aafc7ebd4b518915a47ee97a2fcd",
+          "input_file": "/content/pokerbot_workspace/PokerBOT/solver_runs/texas_solver_d590aafc7ebd4b518915a47ee97a2fcd/commands.txt",
+          "output_file": "/content/pokerbot_workspace/PokerBOT/solver_runs/texas_solver_d590aafc7ebd4b518915a47ee97a2fcd/result.json",
+          "stdout_file": "/content/pokerbot_workspace/PokerBOT/solver_runs/texas_solver_d590aafc7ebd4b518915a47ee97a2fcd/stdout.log",
+          "stderr_file": "/content/pokerbot_workspace/PokerBOT/solver_runs/texas_solver_d590aafc7ebd4b518915a47ee97a2fcd/stderr.log",
+          "quality_status": "validated",
+          "quality_checks": [
+            {
+              "name": "scope_supported",
+              "status": "ok",
+              "message": "Spot is inside the currently checked scope."
+            },
+            {
+              "name": "actions_exist",
+              "status": "ok",
+              "message": "Action evaluations are present."
+            },
+            {
+              "name": "frequency_sum",
+              "status": "ok",
+              "message": "Frequencies sum to 100.00%."
+            },
+            {
+              "name": "finite_frequencies",
+              "status": "ok",
+              "message": "All frequencies are finite."
+            },
+            {
+              "name": "ev_present",
+              "status": "ok",
+              "message": "EV is present from texas_solver_action_evs."
+            },
+            {
+              "name": "finite_ev",
+              "status": "ok",
+              "message": "All EV values are finite."
+            },
+            {
+              "name": "recommended_action",
+              "status": "ok",
+              "message": "Recommended action has the best EV."
+            },
+            {
+              "name": "ev_sanity",
+              "status": "ok",
+              "message": "EV magnitudes are within a broad sanity bound."
+            },
+            {
+              "name": "high_frequency_ev_alignment",
+              "status": "ok",
+              "message": "High-frequency actions are close to best EV."
+            },
+            {
+              "name": "mixed_action_ev_gap",
+              "status": "ok",
+              "message": "Mixed actions are within 0.07bb EV."
+            }
+          ],
+          "quality_warnings": []
+        }
+      },
+      "started_at": "2026-06-01T06:20:19.359380Z",
+      "finished_at": "2026-06-01T06:25:00.248956Z",
+      "duration_seconds": 280.89
+    },
+    {
+      "item_id": 2019,
+      "spot_id": "bb_vs_btn_flop_th3h2c_ad2d_75bb_bet_e1d517b6",
+      "solution_id": "bb_vs_btn_flop_th3h2c_ad2d_75bb_bet_e1d517b6__texas_solver_9cf0927b5f8bc167",
+      "status": "done",
+      "analysis": {
+        "source": "solver",
+        "recommended_action": {
+          "action_type": "check",
+          "amount": 0.0,
+          "label": "Check",
+          "ev_bb": 0.0374,
+          "profitability_percent": 0.68,
+          "frequency_percent": 45.46,
+          "verdict": "best"
+        },
+        "legal_actions": [
+          {
+            "action_type": "check",
+            "amount": 0.0,
+            "label": "Check"
+          },
+          {
+            "action_type": "bet",
+            "amount": 1.815,
+            "label": "Bet 33% pot"
+          },
+          {
+            "action_type": "bet",
+            "amount": 2.75,
+            "label": "Bet 50% pot"
+          },
+          {
+            "action_type": "bet",
+            "amount": 4.125,
+            "label": "Bet 75% pot"
+          },
+          {
+            "action_type": "bet",
+            "amount": 5.5,
+            "label": "Bet 100% pot"
+          },
+          {
+            "action_type": "all_in",
+            "amount": 79.5,
+            "label": "All-in 79.5"
+          }
+        ],
+        "action_evaluations": [
+          {
+            "action_type": "check",
+            "amount": 0.0,
+            "label": "Check",
+            "ev_bb": 0.0374,
+            "profitability_percent": 0.68,
+            "frequency_percent": 45.46,
+            "verdict": "best"
+          },
+          {
+            "action_type": "bet",
+            "amount": 2.0,
+            "label": "Bet 36% pot",
+            "ev_bb": -0.1989,
+            "profitability_percent": -3.62,
+            "frequency_percent": 20.74,
+            "verdict": "minus_ev"
+          },
+          {
+            "action_type": "bet",
+            "amount": 4.0,
+            "label": "Bet 73% pot",
+            "ev_bb": -0.4084,
+            "profitability_percent": -7.43,
+            "frequency_percent": 33.8,
+            "verdict": "bad"
+          }
+        ],
+        "metrics": {
+          "effective_stack": 75.0,
+          "hero_stack_bb": 79.5,
+          "pot_bb": 5.5,
+          "spr": 13.6364,
+          "amount_to_call": 0.0,
+          "pot_odds": null,
+          "min_raise": 1.0
+        },
+        "confidence": 0.8,
+        "explanation": "TexasSolver real output parsed at the resolved action node. The result includes action EV values for the hero combo, so actions are ranked by EV.",
+        "metadata": {
+          "solver_name": "texas_solver",
+          "solver_kind": "texas_solver",
+          "real_solver": true,
+          "solver_output_schema": "texas_solver_tree_json",
+          "node_path": "root/CHECK",
+          "node_type": "action_node",
+          "node_player": 0,
+          "node_resolution": "resolved",
+          "hero_combo": "Ad2d",
+          "requested_hero_combo": "Ad2d",
+          "hero_combo_resolution": "found",
+          "has_real_ev": true,
+          "has_approx_ev": false,
+          "has_ev_like_fields": true,
+          "has_real_frequencies": true,
+          "ev_source": "texas_solver_action_evs",
+          "ev_unavailable_reason": null,
+          "ev_unit": "bb",
+          "frequency_source": "texas_solver_strategy",
+          "strategy_source": "node_strategy",
+          "run_dir": "/content/pokerbot_workspace/PokerBOT/solver_runs/texas_solver_5be003b70118447b8cd3ebdb3eb2e4c2",
+          "input_file": "/content/pokerbot_workspace/PokerBOT/solver_runs/texas_solver_5be003b70118447b8cd3ebdb3eb2e4c2/commands.txt",
+          "output_file": "/content/pokerbot_workspace/PokerBOT/solver_runs/texas_solver_5be003b70118447b8cd3ebdb3eb2e4c2/result.json",
+          "stdout_file": "/content/pokerbot_workspace/PokerBOT/solver_runs/texas_solver_5be003b70118447b8cd3ebdb3eb2e4c2/stdout.log",
+          "stderr_file": "/content/pokerbot_workspace/PokerBOT/solver_runs/texas_solver_5be003b70118447b8cd3ebdb3eb2e4c2/stderr.log",
+          "quality_status": "validated",
+          "quality_checks": [
+            {
+              "name": "scope_supported",
+              "status": "ok",
+              "message": "Spot is inside the currently checked scope."
+            },
+            {
+              "name": "actions_exist",
+              "status": "ok",
+              "message": "Action evaluations are present."
+            },
+            {
+              "name": "frequency_sum",
+              "status": "ok",
+              "message": "Frequencies sum to 100.00%."
+            },
+            {
+              "name": "finite_frequencies",
+              "status": "ok",
+              "message": "All frequencies are finite."
+            },
+            {
+              "name": "ev_present",
+              "status": "ok",
+              "message": "EV is present from texas_solver_action_evs."
+            },
+            {
+              "name": "finite_ev",
+              "status": "ok",
+              "message": "All EV values are finite."
+            },
+            {
+              "name": "recommended_action",
+              "status": "ok",
+              "message": "Recommended action has the best EV."
+            },
+            {
+              "name": "ev_sanity",
+              "status": "ok",
+              "message": "EV magnitudes are within a broad sanity bound."
+            },
+            {
+              "name": "high_frequency_ev_alignment",
+              "status": "ok",
+              "message": "High-frequency actions are close to best EV."
+            },
+            {
+              "name": "mixed_action_ev_gap",
+              "status": "ok",
+              "message": "Mixed actions are within 0.45bb EV."
+            }
+          ],
+          "quality_warnings": []
+        }
+      },
+      "started_at": "2026-06-01T06:24:59.584560Z",
+      "finished_at": "2026-06-01T06:29:49.245455Z",
+      "duration_seconds": 289.661
+    },
+    {
+      "item_id": 2020,
+      "spot_id": "bb_vs_btn_flop_th3h2c_ah2h_75bb_bet_e1d517b6",
+      "solution_id": "bb_vs_btn_flop_th3h2c_ah2h_75bb_bet_e1d517b6__texas_solver_9cf0927b5f8bc167",
+      "status": "done",
+      "analysis": {
+        "source": "solver",
+        "recommended_action": {
+          "action_type": "bet",
+          "amount": 4.0,
+          "label": "Bet 73% pot",
+          "ev_bb": 2.1419,
+          "profitability_percent": 38.94,
+          "frequency_percent": 97.17,
+          "verdict": "best"
+        },
+        "legal_actions": [
+          {
+            "action_type": "check",
+            "amount": 0.0,
+            "label": "Check"
+          },
+          {
+            "action_type": "bet",
+            "amount": 1.815,
+            "label": "Bet 33% pot"
+          },
+          {
+            "action_type": "bet",
+            "amount": 2.75,
+            "label": "Bet 50% pot"
+          },
+          {
+            "action_type": "bet",
+            "amount": 4.125,
+            "label": "Bet 75% pot"
+          },
+          {
+            "action_type": "bet",
+            "amount": 5.5,
+            "label": "Bet 100% pot"
+          },
+          {
+            "action_type": "all_in",
+            "amount": 79.5,
+            "label": "All-in 79.5"
+          }
+        ],
+        "action_evaluations": [
+          {
+            "action_type": "bet",
+            "amount": 4.0,
+            "label": "Bet 73% pot",
+            "ev_bb": 2.1419,
+            "profitability_percent": 38.94,
+            "frequency_percent": 97.17,
+            "verdict": "best"
+          },
+          {
+            "action_type": "bet",
+            "amount": 2.0,
+            "label": "Bet 36% pot",
+            "ev_bb": 1.978,
+            "profitability_percent": 35.96,
+            "frequency_percent": 2.83,
+            "verdict": "best"
+          },
+          {
+            "action_type": "check",
+            "amount": 0.0,
+            "label": "Check",
+            "ev_bb": 1.096,
+            "profitability_percent": 19.93,
+            "frequency_percent": 0.0,
+            "verdict": "best"
+          }
+        ],
+        "metrics": {
+          "effective_stack": 75.0,
+          "hero_stack_bb": 79.5,
+          "pot_bb": 5.5,
+          "spr": 13.6364,
+          "amount_to_call": 0.0,
+          "pot_odds": null,
+          "min_raise": 1.0
+        },
+        "confidence": 0.8,
+        "explanation": "TexasSolver real output parsed at the resolved action node. The result includes action EV values for the hero combo, so actions are ranked by EV.",
+        "metadata": {
+          "solver_name": "texas_solver",
+          "solver_kind": "texas_solver",
+          "real_solver": true,
+          "solver_output_schema": "texas_solver_tree_json",
+          "node_path": "root/CHECK",
+          "node_type": "action_node",
+          "node_player": 0,
+          "node_resolution": "resolved",
+          "hero_combo": "Ah2h",
+          "requested_hero_combo": "Ah2h",
+          "hero_combo_resolution": "found",
+          "has_real_ev": true,
+          "has_approx_ev": false,
+          "has_ev_like_fields": true,
+          "has_real_frequencies": true,
+          "ev_source": "texas_solver_action_evs",
+          "ev_unavailable_reason": null,
+          "ev_unit": "bb",
+          "frequency_source": "texas_solver_strategy",
+          "strategy_source": "node_strategy",
+          "run_dir": "/content/pokerbot_workspace/PokerBOT/solver_runs/texas_solver_5ee8e7a7607d44e398b1746ce2b9dc2b",
+          "input_file": "/content/pokerbot_workspace/PokerBOT/solver_runs/texas_solver_5ee8e7a7607d44e398b1746ce2b9dc2b/commands.txt",
+          "output_file": "/content/pokerbot_workspace/PokerBOT/solver_runs/texas_solver_5ee8e7a7607d44e398b1746ce2b9dc2b/result.json",
+          "stdout_file": "/content/pokerbot_workspace/PokerBOT/solver_runs/texas_solver_5ee8e7a7607d44e398b1746ce2b9dc2b/stdout.log",
+          "stderr_file": "/content/pokerbot_workspace/PokerBOT/solver_runs/texas_solver_5ee8e7a7607d44e398b1746ce2b9dc2b/stderr.log",
+          "quality_status": "validated",
+          "quality_checks": [
+            {
+              "name": "scope_supported",
+              "status": "ok",
+              "message": "Spot is inside the currently checked scope."
+            },
+            {
+              "name": "actions_exist",
+              "status": "ok",
+              "message": "Action evaluations are present."
+            },
+            {
+              "name": "frequency_sum",
+              "status": "ok",
+              "message": "Frequencies sum to 100.00%."
+            },
+            {
+              "name": "finite_frequencies",
+              "status": "ok",
+              "message": "All frequencies are finite."
+            },
+            {
+              "name": "ev_present",
+              "status": "ok",
+              "message": "EV is present from texas_solver_action_evs."
+            },
+            {
+              "name": "finite_ev",
+              "status": "ok",
+              "message": "All EV values are finite."
+            },
+            {
+              "name": "recommended_action",
+              "status": "ok",
+              "message": "Recommended action has the best EV."
+            },
+            {
+              "name": "ev_sanity",
+              "status": "ok",
+              "message": "EV magnitudes are within a broad sanity bound."
+            },
+            {
+              "name": "high_frequency_ev_alignment",
+              "status": "ok",
+              "message": "High-frequency actions are close to best EV."
+            },
+            {
+              "name": "mixed_action_ev_gap",
+              "status": "ok",
+              "message": "No multi-action mix above the diagnostic threshold."
+            }
+          ],
+          "quality_warnings": []
+        }
+      },
+      "started_at": "2026-06-01T06:25:00.249041Z",
+      "finished_at": "2026-06-01T06:29:50.794680Z",
+      "duration_seconds": 290.546
+    },
+    {
+      "item_id": 2021,
+      "spot_id": "bb_vs_btn_flop_th3h2c_as2s_75bb_bet_e1d517b6",
+      "solution_id": "bb_vs_btn_flop_th3h2c_as2s_75bb_bet_e1d517b6__texas_solver_9cf0927b5f8bc167",
+      "status": "done",
+      "analysis": {
+        "source": "solver",
+        "recommended_action": {
+          "action_type": "check",
+          "amount": 0.0,
+          "label": "Check",
+          "ev_bb": 0.0374,
+          "profitability_percent": 0.68,
+          "frequency_percent": 45.46,
+          "verdict": "best"
+        },
+        "legal_actions": [
+          {
+            "action_type": "check",
+            "amount": 0.0,
+            "label": "Check"
+          },
+          {
+            "action_type": "bet",
+            "amount": 1.815,
+            "label": "Bet 33% pot"
+          },
+          {
+            "action_type": "bet",
+            "amount": 2.75,
+            "label": "Bet 50% pot"
+          },
+          {
+            "action_type": "bet",
+            "amount": 4.125,
+            "label": "Bet 75% pot"
+          },
+          {
+            "action_type": "bet",
+            "amount": 5.5,
+            "label": "Bet 100% pot"
+          },
+          {
+            "action_type": "all_in",
+            "amount": 79.5,
+            "label": "All-in 79.5"
+          }
+        ],
+        "action_evaluations": [
+          {
+            "action_type": "check",
+            "amount": 0.0,
+            "label": "Check",
+            "ev_bb": 0.0374,
+            "profitability_percent": 0.68,
+            "frequency_percent": 45.46,
+            "verdict": "best"
+          },
+          {
+            "action_type": "bet",
+            "amount": 2.0,
+            "label": "Bet 36% pot",
+            "ev_bb": -0.1989,
+            "profitability_percent": -3.62,
+            "frequency_percent": 20.74,
+            "verdict": "minus_ev"
+          },
+          {
+            "action_type": "bet",
+            "amount": 4.0,
+            "label": "Bet 73% pot",
+            "ev_bb": -0.4084,
+            "profitability_percent": -7.43,
+            "frequency_percent": 33.8,
+            "verdict": "bad"
+          }
+        ],
+        "metrics": {
+          "effective_stack": 75.0,
+          "hero_stack_bb": 79.5,
+          "pot_bb": 5.5,
+          "spr": 13.6364,
+          "amount_to_call": 0.0,
+          "pot_odds": null,
+          "min_raise": 1.0
+        },
+        "confidence": 0.8,
+        "explanation": "TexasSolver real output parsed at the resolved action node. The result includes action EV values for the hero combo, so actions are ranked by EV.",
+        "metadata": {
+          "solver_name": "texas_solver",
+          "solver_kind": "texas_solver",
+          "real_solver": true,
+          "solver_output_schema": "texas_solver_tree_json",
+          "node_path": "root/CHECK",
+          "node_type": "action_node",
+          "node_player": 0,
+          "node_resolution": "resolved",
+          "hero_combo": "As2s",
+          "requested_hero_combo": "As2s",
+          "hero_combo_resolution": "found",
+          "has_real_ev": true,
+          "has_approx_ev": false,
+          "has_ev_like_fields": true,
+          "has_real_frequencies": true,
+          "ev_source": "texas_solver_action_evs",
+          "ev_unavailable_reason": null,
+          "ev_unit": "bb",
+          "frequency_source": "texas_solver_strategy",
+          "strategy_source": "node_strategy",
+          "run_dir": "/content/pokerbot_workspace/PokerBOT/solver_runs/texas_solver_11ff6f706ac1480da6f54bf1fe586966",
+          "input_file": "/content/pokerbot_workspace/PokerBOT/solver_runs/texas_solver_11ff6f706ac1480da6f54bf1fe586966/commands.txt",
+          "output_file": "/content/pokerbot_workspace/PokerBOT/solver_runs/texas_solver_11ff6f706ac1480da6f54bf1fe586966/result.json",
+          "stdout_file": "/content/pokerbot_workspace/PokerBOT/solver_runs/texas_solver_11ff6f706ac1480da6f54bf1fe586966/stdout.log",
+          "stderr_file": "/content/pokerbot_workspace/PokerBOT/solver_runs/texas_solver_11ff6f706ac1480da6f54bf1fe586966/stderr.log",
+          "quality_status": "validated",
+          "quality_checks": [
+            {
+              "name": "scope_supported",
+              "status": "ok",
+              "message": "Spot is inside the currently checked scope."
+            },
+            {
+              "name": "actions_exist",
+              "status": "ok",
+              "message": "Action evaluations are present."
+            },
+            {
+              "name": "frequency_sum",
+              "status": "ok",
+              "message": "Frequencies sum to 100.00%."
+            },
+            {
+              "name": "finite_frequencies",
+              "status": "ok",
+              "message": "All frequencies are finite."
+            },
+            {
+              "name": "ev_present",
+              "status": "ok",
+              "message": "EV is present from texas_solver_action_evs."
+            },
+            {
+              "name": "finite_ev",
+              "status": "ok",
+              "message": "All EV values are finite."
+            },
+            {
+              "name": "recommended_action",
+              "status": "ok",
+              "message": "Recommended action has the best EV."
+            },
+            {
+              "name": "ev_sanity",
+              "status": "ok",
+              "message": "EV magnitudes are within a broad sanity bound."
+            },
+            {
+              "name": "high_frequency_ev_alignment",
+              "status": "ok",
+              "message": "High-frequency actions are close to best EV."
+            },
+            {
+              "name": "mixed_action_ev_gap",
+              "status": "ok",
+              "message": "Mixed actions are within 0.45bb EV."
+            }
+          ],
+          "quality_warnings": []
+        }
+      },
+      "started_at": "2026-06-01T06:29:49.245835Z",
+      "finished_at": "2026-06-01T06:34:36.526268Z",
+      "duration_seconds": 287.28
+    },
+    {
+      "item_id": 2022,
+      "spot_id": "bb_vs_btn_flop_th3h2c_4c3c_75bb_bet_e1d517b6",
+      "solution_id": "bb_vs_btn_flop_th3h2c_4c3c_75bb_bet_e1d517b6__texas_solver_9cf0927b5f8bc167",
+      "status": "done",
+      "analysis": {
+        "source": "solver",
+        "recommended_action": {
+          "action_type": "check",
+          "amount": 0.0,
+          "label": "Check",
+          "ev_bb": 0.2447,
+          "profitability_percent": 4.45,
+          "frequency_percent": 0.1,
+          "verdict": "best"
+        },
+        "legal_actions": [
+          {
+            "action_type": "check",
+            "amount": 0.0,
+            "label": "Check"
+          },
+          {
+            "action_type": "bet",
+            "amount": 1.815,
+            "label": "Bet 33% pot"
+          },
+          {
+            "action_type": "bet",
+            "amount": 2.75,
+            "label": "Bet 50% pot"
+          },
+          {
+            "action_type": "bet",
+            "amount": 4.125,
+            "label": "Bet 75% pot"
+          },
+          {
+            "action_type": "bet",
+            "amount": 5.5,
+            "label": "Bet 100% pot"
+          },
+          {
+            "action_type": "all_in",
+            "amount": 79.5,
+            "label": "All-in 79.5"
+          }
+        ],
+        "action_evaluations": [
+          {
+            "action_type": "check",
+            "amount": 0.0,
+            "label": "Check",
+            "ev_bb": 0.2447,
+            "profitability_percent": 4.45,
+            "frequency_percent": 0.1,
+            "verdict": "best"
+          },
+          {
+            "action_type": "bet",
+            "amount": 4.0,
+            "label": "Bet 73% pot",
+            "ev_bb": 0.0155,
+            "profitability_percent": 0.28,
+            "frequency_percent": 99.43,
+            "verdict": "mixed"
+          },
+          {
+            "action_type": "bet",
+            "amount": 2.0,
+            "label": "Bet 36% pot",
+            "ev_bb": -0.0501,
+            "profitability_percent": -0.91,
+            "frequency_percent": 0.47,
+            "verdict": "minus_ev"
+          }
+        ],
+        "metrics": {
+          "effective_stack": 75.0,
+          "hero_stack_bb": 79.5,
+          "pot_bb": 5.5,
+          "spr": 13.6364,
+          "amount_to_call": 0.0,
+          "pot_odds": null,
+          "min_raise": 1.0
+        },
+        "confidence": 0.8,
+        "explanation": "TexasSolver real output parsed at the resolved action node. The result includes action EV values for the hero combo, so actions are ranked by EV.",
+        "metadata": {
+          "solver_name": "texas_solver",
+          "solver_kind": "texas_solver",
+          "real_solver": true,
+          "solver_output_schema": "texas_solver_tree_json",
+          "node_path": "root/CHECK",
+          "node_type": "action_node",
+          "node_player": 0,
+          "node_resolution": "resolved",
+          "hero_combo": "4c3c",
+          "requested_hero_combo": "4c3c",
+          "hero_combo_resolution": "found",
+          "has_real_ev": true,
+          "has_approx_ev": false,
+          "has_ev_like_fields": true,
+          "has_real_frequencies": true,
+          "ev_source": "texas_solver_action_evs",
+          "ev_unavailable_reason": null,
+          "ev_unit": "bb",
+          "frequency_source": "texas_solver_strategy",
+          "strategy_source": "node_strategy",
+          "run_dir": "/content/pokerbot_workspace/PokerBOT/solver_runs/texas_solver_c344afcd64124b8bbfc2315f56cd17ab",
+          "input_file": "/content/pokerbot_workspace/PokerBOT/solver_runs/texas_solver_c344afcd64124b8bbfc2315f56cd17ab/commands.txt",
+          "output_file": "/content/pokerbot_workspace/PokerBOT/solver_runs/texas_solver_c344afcd64124b8bbfc2315f56cd17ab/result.json",
+          "stdout_file": "/content/pokerbot_workspace/PokerBOT/solver_runs/texas_solver_c344afcd64124b8bbfc2315f56cd17ab/stdout.log",
+          "stderr_file": "/content/pokerbot_workspace/PokerBOT/solver_runs/texas_solver_c344afcd64124b8bbfc2315f56cd17ab/stderr.log",
+          "quality_status": "validated",
+          "quality_checks": [
+            {
+              "name": "scope_supported",
+              "status": "ok",
+              "message": "Spot is inside the currently checked scope."
+            },
+            {
+              "name": "actions_exist",
+              "status": "ok",
+              "message": "Action evaluations are present."
+            },
+            {
+              "name": "frequency_sum",
+              "status": "ok",
+              "message": "Frequencies sum to 100.00%."
+            },
+            {
+              "name": "finite_frequencies",
+              "status": "ok",
+              "message": "All frequencies are finite."
+            },
+            {
+              "name": "ev_present",
+              "status": "ok",
+              "message": "EV is present from texas_solver_action_evs."
+            },
+            {
+              "name": "finite_ev",
+              "status": "ok",
+              "message": "All EV values are finite."
+            },
+            {
+              "name": "recommended_action",
+              "status": "ok",
+              "message": "Recommended action has the best EV."
+            },
+            {
+              "name": "ev_sanity",
+              "status": "ok",
+              "message": "EV magnitudes are within a broad sanity bound."
+            },
+            {
+              "name": "high_frequency_ev_alignment",
+              "status": "ok",
+              "message": "High-frequency actions are close to best EV."
+            },
+            {
+              "name": "mixed_action_ev_gap",
+              "status": "ok",
+              "message": "No multi-action mix above the diagnostic threshold."
+            }
+          ],
+          "quality_warnings": []
+        }
+      },
+      "started_at": "2026-06-01T06:29:50.794768Z",
+      "finished_at": "2026-06-01T06:34:39.350824Z",
+      "duration_seconds": 288.556
+    },
+    {
+      "item_id": 2023,
+      "spot_id": "bb_vs_btn_flop_6h3s2c_ad2d_75bb_bet_e1d517b6",
+      "solution_id": "bb_vs_btn_flop_6h3s2c_ad2d_75bb_bet_e1d517b6__texas_solver_9cf0927b5f8bc167",
+      "status": "done",
+      "analysis": {
+        "source": "solver",
+        "recommended_action": {
+          "action_type": "check",
+          "amount": 0.0,
+          "label": "Check",
+          "ev_bb": 0.3579,
+          "profitability_percent": 6.51,
+          "frequency_percent": 0.13,
+          "verdict": "best"
+        },
+        "legal_actions": [
+          {
+            "action_type": "check",
+            "amount": 0.0,
+            "label": "Check"
+          },
+          {
+            "action_type": "bet",
+            "amount": 1.815,
+            "label": "Bet 33% pot"
+          },
+          {
+            "action_type": "bet",
+            "amount": 2.75,
+            "label": "Bet 50% pot"
+          },
+          {
+            "action_type": "bet",
+            "amount": 4.125,
+            "label": "Bet 75% pot"
+          },
+          {
+            "action_type": "bet",
+            "amount": 5.5,
+            "label": "Bet 100% pot"
+          },
+          {
+            "action_type": "all_in",
+            "amount": 79.5,
+            "label": "All-in 79.5"
+          }
+        ],
+        "action_evaluations": [
+          {
+            "action_type": "check",
+            "amount": 0.0,
+            "label": "Check",
+            "ev_bb": 0.3579,
+            "profitability_percent": 6.51,
+            "frequency_percent": 0.13,
+            "verdict": "best"
+          },
+          {
+            "action_type": "bet",
+            "amount": 4.0,
+            "label": "Bet 73% pot",
+            "ev_bb": 0.3371,
+            "profitability_percent": 6.13,
+            "frequency_percent": 99.79,
+            "verdict": "best"
+          },
+          {
+            "action_type": "bet",
+            "amount": 2.0,
+            "label": "Bet 36% pot",
+            "ev_bb": 0.3252,
+            "profitability_percent": 5.91,
+            "frequency_percent": 0.09,
+            "verdict": "best"
+          }
+        ],
+        "metrics": {
+          "effective_stack": 75.0,
+          "hero_stack_bb": 79.5,
+          "pot_bb": 5.5,
+          "spr": 13.6364,
+          "amount_to_call": 0.0,
+          "pot_odds": null,
+          "min_raise": 1.0
+        },
+        "confidence": 0.8,
+        "explanation": "TexasSolver real output parsed at the resolved action node. The result includes action EV values for the hero combo, so actions are ranked by EV.",
+        "metadata": {
+          "solver_name": "texas_solver",
+          "solver_kind": "texas_solver",
+          "real_solver": true,
+          "solver_output_schema": "texas_solver_tree_json",
+          "node_path": "root/CHECK",
+          "node_type": "action_node",
+          "node_player": 0,
+          "node_resolution": "resolved",
+          "hero_combo": "Ad2d",
+          "requested_hero_combo": "Ad2d",
+          "hero_combo_resolution": "found",
+          "has_real_ev": true,
+          "has_approx_ev": false,
+          "has_ev_like_fields": true,
+          "has_real_frequencies": true,
+          "ev_source": "texas_solver_action_evs",
+          "ev_unavailable_reason": null,
+          "ev_unit": "bb",
+          "frequency_source": "texas_solver_strategy",
+          "strategy_source": "node_strategy",
+          "run_dir": "/content/pokerbot_workspace/PokerBOT/solver_runs/texas_solver_db7b7beebf8f4b6aae5e1fcd711e3da2",
+          "input_file": "/content/pokerbot_workspace/PokerBOT/solver_runs/texas_solver_db7b7beebf8f4b6aae5e1fcd711e3da2/commands.txt",
+          "output_file": "/content/pokerbot_workspace/PokerBOT/solver_runs/texas_solver_db7b7beebf8f4b6aae5e1fcd711e3da2/result.json",
+          "stdout_file": "/content/pokerbot_workspace/PokerBOT/solver_runs/texas_solver_db7b7beebf8f4b6aae5e1fcd711e3da2/stdout.log",
+          "stderr_file": "/content/pokerbot_workspace/PokerBOT/solver_runs/texas_solver_db7b7beebf8f4b6aae5e1fcd711e3da2/stderr.log",
+          "quality_status": "validated",
+          "quality_checks": [
+            {
+              "name": "scope_supported",
+              "status": "ok",
+              "message": "Spot is inside the currently checked scope."
+            },
+            {
+              "name": "actions_exist",
+              "status": "ok",
+              "message": "Action evaluations are present."
+            },
+            {
+              "name": "frequency_sum",
+              "status": "ok",
+              "message": "Frequencies sum to 100.01%."
+            },
+            {
+              "name": "finite_frequencies",
+              "status": "ok",
+              "message": "All frequencies are finite."
+            },
+            {
+              "name": "ev_present",
+              "status": "ok",
+              "message": "EV is present from texas_solver_action_evs."
+            },
+            {
+              "name": "finite_ev",
+              "status": "ok",
+              "message": "All EV values are finite."
+            },
+            {
+              "name": "recommended_action",
+              "status": "ok",
+              "message": "Recommended action has the best EV."
+            },
+            {
+              "name": "ev_sanity",
+              "status": "ok",
+              "message": "EV magnitudes are within a broad sanity bound."
+            },
+            {
+              "name": "high_frequency_ev_alignment",
+              "status": "ok",
+              "message": "High-frequency actions are close to best EV."
+            },
+            {
+              "name": "mixed_action_ev_gap",
+              "status": "ok",
+              "message": "No multi-action mix above the diagnostic threshold."
+            }
+          ],
+          "quality_warnings": []
+        }
+      },
+      "started_at": "2026-06-01T06:34:36.526408Z",
+      "finished_at": "2026-06-01T06:39:30.540530Z",
+      "duration_seconds": 294.014
+    },
+    {
+      "item_id": 2024,
+      "spot_id": "bb_vs_btn_flop_6h3s2c_ah2h_75bb_bet_e1d517b6",
+      "solution_id": "bb_vs_btn_flop_6h3s2c_ah2h_75bb_bet_e1d517b6__texas_solver_9cf0927b5f8bc167",
+      "status": "done",
+      "analysis": {
+        "source": "solver",
+        "recommended_action": {
+          "action_type": "bet",
+          "amount": 4.0,
+          "label": "Bet 73% pot",
+          "ev_bb": 0.5144,
+          "profitability_percent": 9.35,
+          "frequency_percent": 98.8,
+          "verdict": "best"
+        },
+        "legal_actions": [
+          {
+            "action_type": "check",
+            "amount": 0.0,
+            "label": "Check"
+          },
+          {
+            "action_type": "bet",
+            "amount": 1.815,
+            "label": "Bet 33% pot"
+          },
+          {
+            "action_type": "bet",
+            "amount": 2.75,
+            "label": "Bet 50% pot"
+          },
+          {
+            "action_type": "bet",
+            "amount": 4.125,
+            "label": "Bet 75% pot"
+          },
+          {
+            "action_type": "bet",
+            "amount": 5.5,
+            "label": "Bet 100% pot"
+          },
+          {
+            "action_type": "all_in",
+            "amount": 79.5,
+            "label": "All-in 79.5"
+          }
+        ],
+        "action_evaluations": [
+          {
+            "action_type": "bet",
+            "amount": 4.0,
+            "label": "Bet 73% pot",
+            "ev_bb": 0.5144,
+            "profitability_percent": 9.35,
+            "frequency_percent": 98.8,
+            "verdict": "best"
+          },
+          {
+            "action_type": "check",
+            "amount": 0.0,
+            "label": "Check",
+            "ev_bb": 0.483,
+            "profitability_percent": 8.78,
+            "frequency_percent": 0.09,
+            "verdict": "best"
+          },
+          {
+            "action_type": "bet",
+            "amount": 2.0,
+            "label": "Bet 36% pot",
+            "ev_bb": 0.4754,
+            "profitability_percent": 8.64,
+            "frequency_percent": 1.1,
+            "verdict": "best"
+          }
+        ],
+        "metrics": {
+          "effective_stack": 75.0,
+          "hero_stack_bb": 79.5,
+          "pot_bb": 5.5,
+          "spr": 13.6364,
+          "amount_to_call": 0.0,
+          "pot_odds": null,
+          "min_raise": 1.0
+        },
+        "confidence": 0.8,
+        "explanation": "TexasSolver real output parsed at the resolved action node. The result includes action EV values for the hero combo, so actions are ranked by EV.",
+        "metadata": {
+          "solver_name": "texas_solver",
+          "solver_kind": "texas_solver",
+          "real_solver": true,
+          "solver_output_schema": "texas_solver_tree_json",
+          "node_path": "root/CHECK",
+          "node_type": "action_node",
+          "node_player": 0,
+          "node_resolution": "resolved",
+          "hero_combo": "Ah2h",
+          "requested_hero_combo": "Ah2h",
+          "hero_combo_resolution": "found",
+          "has_real_ev": true,
+          "has_approx_ev": false,
+          "has_ev_like_fields": true,
+          "has_real_frequencies": true,
+          "ev_source": "texas_solver_action_evs",
+          "ev_unavailable_reason": null,
+          "ev_unit": "bb",
+          "frequency_source": "texas_solver_strategy",
+          "strategy_source": "node_strategy",
+          "run_dir": "/content/pokerbot_workspace/PokerBOT/solver_runs/texas_solver_0baf7c98793e4d2281c71d3e7aa214d9",
+          "input_file": "/content/pokerbot_workspace/PokerBOT/solver_runs/texas_solver_0baf7c98793e4d2281c71d3e7aa214d9/commands.txt",
+          "output_file": "/content/pokerbot_workspace/PokerBOT/solver_runs/texas_solver_0baf7c98793e4d2281c71d3e7aa214d9/result.json",
+          "stdout_file": "/content/pokerbot_workspace/PokerBOT/solver_runs/texas_solver_0baf7c98793e4d2281c71d3e7aa214d9/stdout.log",
+          "stderr_file": "/content/pokerbot_workspace/PokerBOT/solver_runs/texas_solver_0baf7c98793e4d2281c71d3e7aa214d9/stderr.log",
+          "quality_status": "validated",
+          "quality_checks": [
+            {
+              "name": "scope_supported",
+              "status": "ok",
+              "message": "Spot is inside the currently checked scope."
+            },
+            {
+              "name": "actions_exist",
+              "status": "ok",
+              "message": "Action evaluations are present."
+            },
+            {
+              "name": "frequency_sum",
+              "status": "ok",
+              "message": "Frequencies sum to 99.99%."
+            },
+            {
+              "name": "finite_frequencies",
+              "status": "ok",
+              "message": "All frequencies are finite."
+            },
+            {
+              "name": "ev_present",
+              "status": "ok",
+              "message": "EV is present from texas_solver_action_evs."
+            },
+            {
+              "name": "finite_ev",
+              "status": "ok",
+              "message": "All EV values are finite."
+            },
+            {
+              "name": "recommended_action",
+              "status": "ok",
+              "message": "Recommended action has the best EV."
+            },
+            {
+              "name": "ev_sanity",
+              "status": "ok",
+              "message": "EV magnitudes are within a broad sanity bound."
+            },
+            {
+              "name": "high_frequency_ev_alignment",
+              "status": "ok",
+              "message": "High-frequency actions are close to best EV."
+            },
+            {
+              "name": "mixed_action_ev_gap",
+              "status": "ok",
+              "message": "No multi-action mix above the diagnostic threshold."
+            }
+          ],
+          "quality_warnings": []
+        }
+      },
+      "started_at": "2026-06-01T06:34:39.350921Z",
+      "finished_at": "2026-06-01T06:39:31.793333Z",
+      "duration_seconds": 292.442
+    },
+    {
+      "item_id": 2025,
+      "spot_id": "bb_vs_btn_flop_6h3s2c_as2s_75bb_bet_e1d517b6",
+      "solution_id": "bb_vs_btn_flop_6h3s2c_as2s_75bb_bet_e1d517b6__texas_solver_9cf0927b5f8bc167",
+      "status": "done",
+      "analysis": {
+        "source": "solver",
+        "recommended_action": {
+          "action_type": "bet",
+          "amount": 4.0,
+          "label": "Bet 73% pot",
+          "ev_bb": 0.5402,
+          "profitability_percent": 9.82,
+          "frequency_percent": 99.15,
+          "verdict": "best"
+        },
+        "legal_actions": [
+          {
+            "action_type": "check",
+            "amount": 0.0,
+            "label": "Check"
+          },
+          {
+            "action_type": "bet",
+            "amount": 1.815,
+            "label": "Bet 33% pot"
+          },
+          {
+            "action_type": "bet",
+            "amount": 2.75,
+            "label": "Bet 50% pot"
+          },
+          {
+            "action_type": "bet",
+            "amount": 4.125,
+            "label": "Bet 75% pot"
+          },
+          {
+            "action_type": "bet",
+            "amount": 5.5,
+            "label": "Bet 100% pot"
+          },
+          {
+            "action_type": "all_in",
+            "amount": 79.5,
+            "label": "All-in 79.5"
+          }
+        ],
+        "action_evaluations": [
+          {
+            "action_type": "bet",
+            "amount": 4.0,
+            "label": "Bet 73% pot",
+            "ev_bb": 0.5402,
+            "profitability_percent": 9.82,
+            "frequency_percent": 99.15,
+            "verdict": "best"
+          },
+          {
+            "action_type": "bet",
+            "amount": 2.0,
+            "label": "Bet 36% pot",
+            "ev_bb": 0.4862,
+            "profitability_percent": 8.84,
+            "frequency_percent": 0.76,
+            "verdict": "best"
+          },
+          {
+            "action_type": "check",
+            "amount": 0.0,
+            "label": "Check",
+            "ev_bb": 0.4832,
+            "profitability_percent": 8.79,
+            "frequency_percent": 0.09,
+            "verdict": "best"
+          }
+        ],
+        "metrics": {
+          "effective_stack": 75.0,
+          "hero_stack_bb": 79.5,
+          "pot_bb": 5.5,
+          "spr": 13.6364,
+          "amount_to_call": 0.0,
+          "pot_odds": null,
+          "min_raise": 1.0
+        },
+        "confidence": 0.8,
+        "explanation": "TexasSolver real output parsed at the resolved action node. The result includes action EV values for the hero combo, so actions are ranked by EV.",
+        "metadata": {
+          "solver_name": "texas_solver",
+          "solver_kind": "texas_solver",
+          "real_solver": true,
+          "solver_output_schema": "texas_solver_tree_json",
+          "node_path": "root/CHECK",
+          "node_type": "action_node",
+          "node_player": 0,
+          "node_resolution": "resolved",
+          "hero_combo": "As2s",
+          "requested_hero_combo": "As2s",
+          "hero_combo_resolution": "found",
+          "has_real_ev": true,
+          "has_approx_ev": false,
+          "has_ev_like_fields": true,
+          "has_real_frequencies": true,
+          "ev_source": "texas_solver_action_evs",
+          "ev_unavailable_reason": null,
+          "ev_unit": "bb",
+          "frequency_source": "texas_solver_strategy",
+          "strategy_source": "node_strategy",
+          "run_dir": "/content/pokerbot_workspace/PokerBOT/solver_runs/texas_solver_619b1c2bac0447658590e69ca6672294",
+          "input_file": "/content/pokerbot_workspace/PokerBOT/solver_runs/texas_solver_619b1c2bac0447658590e69ca6672294/commands.txt",
+          "output_file": "/content/pokerbot_workspace/PokerBOT/solver_runs/texas_solver_619b1c2bac0447658590e69ca6672294/result.json",
+          "stdout_file": "/content/pokerbot_workspace/PokerBOT/solver_runs/texas_solver_619b1c2bac0447658590e69ca6672294/stdout.log",
+          "stderr_file": "/content/pokerbot_workspace/PokerBOT/solver_runs/texas_solver_619b1c2bac0447658590e69ca6672294/stderr.log",
+          "quality_status": "validated",
+          "quality_checks": [
+            {
+              "name": "scope_supported",
+              "status": "ok",
+              "message": "Spot is inside the currently checked scope."
+            },
+            {
+              "name": "actions_exist",
+              "status": "ok",
+              "message": "Action evaluations are present."
+            },
+            {
+              "name": "frequency_sum",
+              "status": "ok",
+              "message": "Frequencies sum to 100.00%."
+            },
+            {
+              "name": "finite_frequencies",
+              "status": "ok",
+              "message": "All frequencies are finite."
+            },
+            {
+              "name": "ev_present",
+              "status": "ok",
+              "message": "EV is present from texas_solver_action_evs."
+            },
+            {
+              "name": "finite_ev",
+              "status": "ok",
+              "message": "All EV values are finite."
+            },
+            {
+              "name": "recommended_action",
+              "status": "ok",
+              "message": "Recommended action has the best EV."
+            },
+            {
+              "name": "ev_sanity",
+              "status": "ok",
+              "message": "EV magnitudes are within a broad sanity bound."
+            },
+            {
+              "name": "high_frequency_ev_alignment",
+              "status": "ok",
+              "message": "High-frequency actions are close to best EV."
+            },
+            {
+              "name": "mixed_action_ev_gap",
+              "status": "ok",
+              "message": "No multi-action mix above the diagnostic threshold."
+            }
+          ],
+          "quality_warnings": []
+        }
+      },
+      "started_at": "2026-06-01T06:39:30.548780Z",
+      "finished_at": "2026-06-01T06:44:24.164400Z",
+      "duration_seconds": 293.616
+    },
+    {
+      "item_id": 2026,
+      "spot_id": "bb_vs_btn_flop_6h3s2c_4c3c_75bb_bet_e1d517b6",
+      "solution_id": "bb_vs_btn_flop_6h3s2c_4c3c_75bb_bet_e1d517b6__texas_solver_9cf0927b5f8bc167",
+      "status": "done",
+      "analysis": {
+        "source": "solver",
+        "recommended_action": {
+          "action_type": "bet",
+          "amount": 4.0,
+          "label": "Bet 73% pot",
+          "ev_bb": 1.0178,
+          "profitability_percent": 18.51,
+          "frequency_percent": 30.78,
+          "verdict": "best"
+        },
+        "legal_actions": [
+          {
+            "action_type": "check",
+            "amount": 0.0,
+            "label": "Check"
+          },
+          {
+            "action_type": "bet",
+            "amount": 1.815,
+            "label": "Bet 33% pot"
+          },
+          {
+            "action_type": "bet",
+            "amount": 2.75,
+            "label": "Bet 50% pot"
+          },
+          {
+            "action_type": "bet",
+            "amount": 4.125,
+            "label": "Bet 75% pot"
+          },
+          {
+            "action_type": "bet",
+            "amount": 5.5,
+            "label": "Bet 100% pot"
+          },
+          {
+            "action_type": "all_in",
+            "amount": 79.5,
+            "label": "All-in 79.5"
+          }
+        ],
+        "action_evaluations": [
+          {
+            "action_type": "bet",
+            "amount": 4.0,
+            "label": "Bet 73% pot",
+            "ev_bb": 1.0178,
+            "profitability_percent": 18.51,
+            "frequency_percent": 30.78,
+            "verdict": "best"
+          },
+          {
+            "action_type": "bet",
+            "amount": 2.0,
+            "label": "Bet 36% pot",
+            "ev_bb": 0.9727,
+            "profitability_percent": 17.69,
+            "frequency_percent": 69.21,
+            "verdict": "best"
+          },
+          {
+            "action_type": "check",
+            "amount": 0.0,
+            "label": "Check",
+            "ev_bb": 0.776,
+            "profitability_percent": 14.11,
+            "frequency_percent": 0.0,
+            "verdict": "best"
+          }
+        ],
+        "metrics": {
+          "effective_stack": 75.0,
+          "hero_stack_bb": 79.5,
+          "pot_bb": 5.5,
+          "spr": 13.6364,
+          "amount_to_call": 0.0,
+          "pot_odds": null,
+          "min_raise": 1.0
+        },
+        "confidence": 0.8,
+        "explanation": "TexasSolver real output parsed at the resolved action node. The result includes action EV values for the hero combo, so actions are ranked by EV.",
+        "metadata": {
+          "solver_name": "texas_solver",
+          "solver_kind": "texas_solver",
+          "real_solver": true,
+          "solver_output_schema": "texas_solver_tree_json",
+          "node_path": "root/CHECK",
+          "node_type": "action_node",
+          "node_player": 0,
+          "node_resolution": "resolved",
+          "hero_combo": "4c3c",
+          "requested_hero_combo": "4c3c",
+          "hero_combo_resolution": "found",
+          "has_real_ev": true,
+          "has_approx_ev": false,
+          "has_ev_like_fields": true,
+          "has_real_frequencies": true,
+          "ev_source": "texas_solver_action_evs",
+          "ev_unavailable_reason": null,
+          "ev_unit": "bb",
+          "frequency_source": "texas_solver_strategy",
+          "strategy_source": "node_strategy",
+          "run_dir": "/content/pokerbot_workspace/PokerBOT/solver_runs/texas_solver_f9f8342d22c14761b9197beb67377584",
+          "input_file": "/content/pokerbot_workspace/PokerBOT/solver_runs/texas_solver_f9f8342d22c14761b9197beb67377584/commands.txt",
+          "output_file": "/content/pokerbot_workspace/PokerBOT/solver_runs/texas_solver_f9f8342d22c14761b9197beb67377584/result.json",
+          "stdout_file": "/content/pokerbot_workspace/PokerBOT/solver_runs/texas_solver_f9f8342d22c14761b9197beb67377584/stdout.log",
+          "stderr_file": "/content/pokerbot_workspace/PokerBOT/solver_runs/texas_solver_f9f8342d22c14761b9197beb67377584/stderr.log",
+          "quality_status": "validated",
+          "quality_checks": [
+            {
+              "name": "scope_supported",
+              "status": "ok",
+              "message": "Spot is inside the currently checked scope."
+            },
+            {
+              "name": "actions_exist",
+              "status": "ok",
+              "message": "Action evaluations are present."
+            },
+            {
+              "name": "frequency_sum",
+              "status": "ok",
+              "message": "Frequencies sum to 99.99%."
+            },
+            {
+              "name": "finite_frequencies",
+              "status": "ok",
+              "message": "All frequencies are finite."
+            },
+            {
+              "name": "ev_present",
+              "status": "ok",
+              "message": "EV is present from texas_solver_action_evs."
+            },
+            {
+              "name": "finite_ev",
+              "status": "ok",
+              "message": "All EV values are finite."
+            },
+            {
+              "name": "recommended_action",
+              "status": "ok",
+              "message": "Recommended action has the best EV."
+            },
+            {
+              "name": "ev_sanity",
+              "status": "ok",
+              "message": "EV magnitudes are within a broad sanity bound."
+            },
+            {
+              "name": "high_frequency_ev_alignment",
+              "status": "ok",
+              "message": "High-frequency actions are close to best EV."
+            },
+            {
+              "name": "mixed_action_ev_gap",
+              "status": "ok",
+              "message": "Mixed actions are within 0.05bb EV."
+            }
+          ],
+          "quality_warnings": []
+        }
+      },
+      "started_at": "2026-06-01T06:39:31.793444Z",
+      "finished_at": "2026-06-01T06:44:23.808883Z",
+      "duration_seconds": 292.015
+    },
+    {
+      "item_id": 2027,
+      "spot_id": "bb_vs_btn_flop_kh3s2c_ad2d_75bb_bet_e1d517b6",
+      "solution_id": "bb_vs_btn_flop_kh3s2c_ad2d_75bb_bet_e1d517b6__texas_solver_9cf0927b5f8bc167",
+      "status": "done",
+      "analysis": {
+        "source": "solver",
+        "recommended_action": {
+          "action_type": "check",
+          "amount": 0.0,
+          "label": "Check",
+          "ev_bb": 0.0494,
+          "profitability_percent": 0.9,
+          "frequency_percent": 2.65,
+          "verdict": "best"
+        },
+        "legal_actions": [
+          {
+            "action_type": "check",
+            "amount": 0.0,
+            "label": "Check"
+          },
+          {
+            "action_type": "bet",
+            "amount": 1.815,
+            "label": "Bet 33% pot"
+          },
+          {
+            "action_type": "bet",
+            "amount": 2.75,
+            "label": "Bet 50% pot"
+          },
+          {
+            "action_type": "bet",
+            "amount": 4.125,
+            "label": "Bet 75% pot"
+          },
+          {
+            "action_type": "bet",
+            "amount": 5.5,
+            "label": "Bet 100% pot"
+          },
+          {
+            "action_type": "all_in",
+            "amount": 79.5,
+            "label": "All-in 79.5"
+          }
+        ],
+        "action_evaluations": [
+          {
+            "action_type": "check",
+            "amount": 0.0,
+            "label": "Check",
+            "ev_bb": 0.0494,
+            "profitability_percent": 0.9,
+            "frequency_percent": 2.65,
+            "verdict": "best"
+          },
+          {
+            "action_type": "bet",
+            "amount": 4.0,
+            "label": "Bet 73% pot",
+            "ev_bb": -0.075,
+            "profitability_percent": -1.36,
+            "frequency_percent": 48.22,
+            "verdict": "minus_ev"
+          },
+          {
+            "action_type": "bet",
+            "amount": 2.0,
+            "label": "Bet 36% pot",
+            "ev_bb": -0.1623,
+            "profitability_percent": -2.95,
+            "frequency_percent": 49.14,
+            "verdict": "minus_ev"
+          }
+        ],
+        "metrics": {
+          "effective_stack": 75.0,
+          "hero_stack_bb": 79.5,
+          "pot_bb": 5.5,
+          "spr": 13.6364,
+          "amount_to_call": 0.0,
+          "pot_odds": null,
+          "min_raise": 1.0
+        },
+        "confidence": 0.8,
+        "explanation": "TexasSolver real output parsed at the resolved action node. The result includes action EV values for the hero combo, so actions are ranked by EV.",
+        "metadata": {
+          "solver_name": "texas_solver",
+          "solver_kind": "texas_solver",
+          "real_solver": true,
+          "solver_output_schema": "texas_solver_tree_json",
+          "node_path": "root/CHECK",
+          "node_type": "action_node",
+          "node_player": 0,
+          "node_resolution": "resolved",
+          "hero_combo": "Ad2d",
+          "requested_hero_combo": "Ad2d",
+          "hero_combo_resolution": "found",
+          "has_real_ev": true,
+          "has_approx_ev": false,
+          "has_ev_like_fields": true,
+          "has_real_frequencies": true,
+          "ev_source": "texas_solver_action_evs",
+          "ev_unavailable_reason": null,
+          "ev_unit": "bb",
+          "frequency_source": "texas_solver_strategy",
+          "strategy_source": "node_strategy",
+          "run_dir": "/content/pokerbot_workspace/PokerBOT/solver_runs/texas_solver_b57eeb9cac604136bc128be3ec7cc08e",
+          "input_file": "/content/pokerbot_workspace/PokerBOT/solver_runs/texas_solver_b57eeb9cac604136bc128be3ec7cc08e/commands.txt",
+          "output_file": "/content/pokerbot_workspace/PokerBOT/solver_runs/texas_solver_b57eeb9cac604136bc128be3ec7cc08e/result.json",
+          "stdout_file": "/content/pokerbot_workspace/PokerBOT/solver_runs/texas_solver_b57eeb9cac604136bc128be3ec7cc08e/stdout.log",
+          "stderr_file": "/content/pokerbot_workspace/PokerBOT/solver_runs/texas_solver_b57eeb9cac604136bc128be3ec7cc08e/stderr.log",
+          "quality_status": "validated",
+          "quality_checks": [
+            {
+              "name": "scope_supported",
+              "status": "ok",
+              "message": "Spot is inside the currently checked scope."
+            },
+            {
+              "name": "actions_exist",
+              "status": "ok",
+              "message": "Action evaluations are present."
+            },
+            {
+              "name": "frequency_sum",
+              "status": "ok",
+              "message": "Frequencies sum to 100.01%."
+            },
+            {
+              "name": "finite_frequencies",
+              "status": "ok",
+              "message": "All frequencies are finite."
+            },
+            {
+              "name": "ev_present",
+              "status": "ok",
+              "message": "EV is present from texas_solver_action_evs."
+            },
+            {
+              "name": "finite_ev",
+              "status": "ok",
+              "message": "All EV values are finite."
+            },
+            {
+              "name": "recommended_action",
+              "status": "ok",
+              "message": "Recommended action has the best EV."
+            },
+            {
+              "name": "ev_sanity",
+              "status": "ok",
+              "message": "EV magnitudes are within a broad sanity bound."
+            },
+            {
+              "name": "high_frequency_ev_alignment",
+              "status": "ok",
+              "message": "High-frequency actions are close to best EV."
+            },
+            {
+              "name": "mixed_action_ev_gap",
+              "status": "ok",
+              "message": "Mixed actions are within 0.09bb EV."
+            }
+          ],
+          "quality_warnings": []
+        }
+      },
+      "started_at": "2026-06-01T06:44:23.809001Z",
+      "finished_at": "2026-06-01T06:46:50.580258Z",
+      "duration_seconds": 146.771
+    }
+  ]
+}

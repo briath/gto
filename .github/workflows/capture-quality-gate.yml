@@ -1,0 +1,57 @@
+name: Capture Quality Gate
+
+on:
+  workflow_dispatch:
+  pull_request:
+    paths:
+      - "apps/api/app/core/situation_parser.py"
+      - "apps/api/app/core/card_recognition.py"
+      - "apps/api/app/core/capture_calibration.py"
+      - "apps/api/app/core/capture_sessions.py"
+      - "apps/api/app/models/schemas.py"
+      - "apps/api/tests/fixtures/capture_regression/**"
+      - "scripts/run_capture_quality_gate.py"
+      - "scripts/quality_capture.ps1"
+      - "scripts/run_capture_quality_gate.ps1"
+      - ".github/workflows/capture-quality-gate.yml"
+
+concurrency:
+  group: capture-quality-gate-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  capture-quality-gate:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.10"
+
+      - name: Install API dependencies
+        run: |
+          python -m pip install --upgrade pip
+          if (Test-Path requirements.txt) { python -m pip install -r requirements.txt }
+          python -m pip install pytest
+        shell: pwsh
+
+      - name: Run capture regression fixtures
+        run: python -m pytest apps/api/tests/test_capture_regression_fixtures.py -q
+
+      - name: Dry-run capture quality gate
+        run: python scripts/run_capture_quality_gate.py --dry-run --skip-api --report-json reports/capture_gate_dry_run.json --report-md reports/capture_gate_dry_run.md
+
+      - name: Run capture quality gate
+        # Add --require-fixtures when exported capture regression fixtures become mandatory for every PR.
+        run: python scripts/run_capture_quality_gate.py --skip-api --report-json reports/capture_gate.json --report-md reports/capture_gate.md
+
+      - name: Upload capture quality reports
+        uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: capture-quality-gate
+          path: |
+            reports/capture_gate*.json
+            reports/capture_gate*.md
+          if-no-files-found: ignore

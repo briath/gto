@@ -1,0 +1,81 @@
+{
+  "game": {
+    "type": "nlhe",
+    "format": "tournament",
+    "table_size": 6,
+    "street": "flop"
+  },
+  "hero": {
+    "seat": 4,
+    "position": "CO",
+    "cards": ["9h", "9d"],
+    "stack": 72.0
+  },
+  "players": [
+    {
+      "seat": 1,
+      "position": "SB",
+      "stack": 12.0,
+      "current_bet": 0,
+      "status": "folded"
+    },
+    {
+      "seat": 2,
+      "position": "BB",
+      "stack": 18.0,
+      "current_bet": 0,
+      "status": "active"
+    },
+    {
+      "seat": 5,
+      "position": "BTN",
+      "stack": 110.0,
+      "current_bet": 0,
+      "status": "folded"
+    }
+  ],
+  "board": ["8s", "6s", "2c"],
+  "pot": {
+    "total": 7.0,
+    "to_call": 0,
+    "current_bet": 0
+  },
+  "blinds": {
+    "sb": 0.5,
+    "bb": 1.0,
+    "ante": 0.125
+  },
+  "dealer": {
+    "button_seat": 5
+  },
+  "action_history": [
+    {
+      "street": "preflop",
+      "seat": 4,
+      "action": "raise",
+      "amount": 2.3
+    },
+    {
+      "street": "preflop",
+      "seat": 2,
+      "action": "call",
+      "amount": 2.3
+    },
+    {
+      "street": "flop",
+      "seat": 2,
+      "action": "check",
+      "amount": 0
+    }
+  ],
+  "tournament": {
+    "stage": "bubble",
+    "players_left": 25,
+    "paid_places": 23,
+    "hero_rank": 3,
+    "average_stack": 32.0,
+    "is_bubble": true,
+    "is_final_table": false
+  },
+  "allow_mock_fallback": true
+}

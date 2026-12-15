@@ -1,0 +1,6 @@
+{
+  "schema": "pokerbot.training-snapshot-invalidation.v1",
+  "invalidated_at": "2026-06-01T12:03:00Z",
+  "reason": "Phase 215 fixed descendant-node reach propagation in the TexasSolver EV exporter. Regenerate the snapshot after the queued exact rows are solved again.",
+  "replacement_required": true
+}

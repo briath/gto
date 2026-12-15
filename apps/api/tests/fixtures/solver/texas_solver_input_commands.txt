@@ -1,0 +1,16 @@
+set_pot 6.5
+set_effective_stack 28.0
+set_board Qh,7s,3d
+set_range_ip 22+,A2s+,K7s+,Q8s+,J8s+,T8s+,97s+,86s+,75s+,64s+,54s,A8o+,KTo+,QTo+,JTo
+set_range_oop 22+,A2s+,K2s+,Q5s+,J7s+,T7s+,96s+,85s+,74s+,63s+,53s+,43s,A2o+,K8o+,Q9o+,J9o+,T9o
+set_bet_sizes ip,flop,bet,33,75
+set_bet_sizes oop,flop,bet,33,75
+set_bet_sizes ip,flop,raise,250,300
+set_bet_sizes oop,flop,raise,250,300
+set_accuracy 0.01
+set_max_iteration 100
+set_thread_num 4
+build_tree
+start_solve
+set_dump_rounds 1
+dump_result result.json

@@ -1,0 +1,125 @@
+{
+  "case_id": "similar_solution",
+  "description": "Exact spot is missing, but a close solved spot should be returned as similar_library.",
+  "request": {
+    "situation": {
+      "hero_cards": ["Ad", "Kh"],
+      "board_cards": ["As", "7d", "2c"],
+      "players": [
+        {"seat": 0, "stack": 40, "is_active": true, "position": "BTN"},
+        {"seat": 1, "stack": 36, "is_active": true, "position": "BB"}
+      ],
+      "hero_seat": 0,
+      "acting_seat": 0,
+      "button_seat": 0,
+      "small_blind": 0.5,
+      "big_blind": 1,
+      "ante": 0,
+      "pot_size": 6.5,
+      "current_bet": 0,
+      "street": "flop",
+      "action_history": [{"player_seat": 1, "street": "flop", "action_type": "check", "amount": 0}]
+    },
+    "settings": {
+      "ip_range": "AA,KK,AKs,AQs",
+      "oop_range": "QQ,JJ,AQs,KQs",
+      "bet_sizes": [0.33, 0.75],
+      "raise_sizes": [2.5],
+      "all_in_enabled": true,
+      "allin_threshold": null,
+      "accuracy": 0.5,
+      "max_iteration": 100,
+      "threads": 1,
+      "dump_rounds": 1
+    },
+    "solver_kind": "texas_solver",
+    "solver_version": null,
+    "config_name": "advice_smoke",
+    "auto_queue": false,
+    "allow_mock_fallback": false,
+    "allow_similar": true,
+    "queue_if_similar": false,
+    "min_similarity": 0.65,
+    "actor": "advice_smoke",
+    "request_label": "similar library smoke"
+  },
+  "setup_solution": {
+    "situation": {
+      "hero_cards": ["Ah", "Qh"],
+      "board_cards": ["As", "7d", "2c"],
+      "players": [
+        {"seat": 0, "stack": 40, "is_active": true, "position": "BTN"},
+        {"seat": 1, "stack": 36, "is_active": true, "position": "BB"}
+      ],
+      "hero_seat": 0,
+      "acting_seat": 0,
+      "button_seat": 0,
+      "small_blind": 0.5,
+      "big_blind": 1,
+      "ante": 0,
+      "pot_size": 6.5,
+      "current_bet": 0,
+      "street": "flop",
+      "action_history": [{"player_seat": 1, "street": "flop", "action_type": "check", "amount": 0}]
+    },
+    "source": "solver",
+    "recommended_action": {
+      "action_type": "bet",
+      "amount": 4.0,
+      "label": "Bet 4.0",
+      "ev_bb": 2.6,
+      "profitability_percent": 75,
+      "frequency_percent": 66,
+      "verdict": "best"
+    },
+    "legal_actions": [
+      {"action_type": "check", "amount": 0, "label": "Check"},
+      {"action_type": "bet", "amount": 4.0, "label": "Bet 4.0"}
+    ],
+    "action_evaluations": [
+      {
+        "action_type": "bet",
+        "amount": 4.0,
+        "label": "Bet 4.0",
+        "ev_bb": 2.6,
+        "profitability_percent": 75,
+        "frequency_percent": 66,
+        "verdict": "best"
+      },
+      {
+        "action_type": "check",
+        "amount": 0,
+        "label": "Check",
+        "ev_bb": 1.2,
+        "profitability_percent": 55,
+        "frequency_percent": 34,
+        "verdict": "plus_ev"
+      }
+    ],
+    "metrics": {
+      "effective_stack": 36,
+      "hero_stack_bb": 40,
+      "pot_bb": 6.5,
+      "spr": 5.5,
+      "amount_to_call": 0,
+      "pot_odds": null,
+      "min_raise": 1
+    },
+    "confidence": 0.91,
+    "explanation": "advice smoke similar seed solution",
+    "metadata": {"quality_status": "validated", "ev_source": "texas_solver_action_evs"}
+  },
+  "expected": {
+    "status": "similar",
+    "source": "similar_library",
+    "requires_best_action": true,
+    "best_action_label": "Bet 4.0",
+    "best_action_category": "best",
+    "required_fields": ["summary_ru", "explanation_ru", "warnings", "next_steps", "advisor_response"],
+    "non_empty_fields": ["matched_spot_id", "matched_solution_id", "similarity_score"],
+    "allowed_warning_substrings": ["similar", "not exact", "gto"],
+    "forbid_exact_gto_mask": true
+  },
+  "api_smoke": false,
+  "notes": "Setup-dependent; covered by pytest runner."
+}

@@ -1,0 +1,21 @@
+services:
+  postgres:
+    image: postgres:16
+    container_name: pokerbot-postgres
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: pokerbot
+      POSTGRES_USER: pokerbot
+      POSTGRES_PASSWORD: pokerbot
+    ports:
+      - "5433:5432"
+    volumes:
+      - pokerbot_postgres_data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U pokerbot -d pokerbot"]
+      interval: 5s
+      timeout: 5s
+      retries: 20
+
+volumes:
+  pokerbot_postgres_data:

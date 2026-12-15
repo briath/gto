@@ -1,0 +1,48 @@
+{
+  "schema": "pokerbot.parallel-colab-plan.v1",
+  "plan_id": "colab_6h_round01",
+  "created_at": "2026-06-01T20:25:48.716996Z",
+  "worker_zip": "pokerbot_colab_worker.zip",
+  "notebook": "notebooks/pokerbot_colab_solver_worker.ipynb",
+  "lane_count": 3,
+  "requested_hours": 6.0,
+  "workers_per_lane": 2,
+  "observed_seconds_per_item": 128.0,
+  "utilization": 0.9,
+  "items_per_lane": 303,
+  "lanes": [
+    {
+      "lane_id": "colab_6h_round01_lane01_batch4",
+      "batch_id": 4,
+      "bundle_id": "remote_8f878920a47846879d116182718fc18e",
+      "bundle_file": "colab_6h_round01_lane01_batch4.json",
+      "expected_result_file": "colab_6h_round01_lane01_batch4.result.json",
+      "task_count": 303,
+      "workers": 2,
+      "estimated_hours": 5.39,
+      "lease_expires_at": "2026-06-02T08:22:42.366833Z"
+    },
+    {
+      "lane_id": "colab_6h_round01_lane02_batch5",
+      "batch_id": 5,
+      "bundle_id": "remote_10bb51994dac4a2fa71f1d18f96d74b5",
+      "bundle_file": "colab_6h_round01_lane02_batch5.json",
+      "expected_result_file": "colab_6h_round01_lane02_batch5.result.json",
+      "task_count": 303,
+      "workers": 2,
+      "estimated_hours": 5.39,
+      "lease_expires_at": "2026-06-02T08:23:49.579027Z"
+    },
+    {
+      "lane_id": "colab_6h_round01_lane03_batch6",
+      "batch_id": 6,
+      "bundle_id": "remote_d8a964d6d0b8445f81cf50d57ac4bc14",
+      "bundle_file": "colab_6h_round01_lane03_batch6.json",
+      "expected_result_file": "colab_6h_round01_lane03_batch6.result.json",
+      "task_count": 303,
+      "workers": 2,
+      "estimated_hours": 5.39,
+      "lease_expires_at": "2026-06-02T08:24:50.977201Z"
+    }
+  ]
+}

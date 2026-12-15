@@ -1,0 +1,42 @@
+{
+  "schema": "pokerbot.colab-drive-staging.v1",
+  "plan_id": "colab_retry_2h_round02",
+  "drive_cloud_path": "MyDrive/PokerBOT/remote_io",
+  "input_dir": "input",
+  "result_dir": "results",
+  "lane_count": 4,
+  "lanes": [
+    {
+      "lane_id": "colab_retry_2h_round02_lane01_batch4",
+      "bundle_file": "colab_retry_2h_round02_lane01_batch4.json",
+      "expected_result_file": "colab_retry_2h_round02_lane01_batch4.result.json",
+      "notebook_file": "notebooks/colab_retry_2h_round02_lane01_batch4.drive.ipynb",
+      "task_count": 81,
+      "workers": 2
+    },
+    {
+      "lane_id": "colab_retry_2h_round02_lane02_batch5",
+      "bundle_file": "colab_retry_2h_round02_lane02_batch5.json",
+      "expected_result_file": "colab_retry_2h_round02_lane02_batch5.result.json",
+      "notebook_file": "notebooks/colab_retry_2h_round02_lane02_batch5.drive.ipynb",
+      "task_count": 81,
+      "workers": 2
+    },
+    {
+      "lane_id": "colab_retry_2h_round02_lane03_batch3",
+      "bundle_file": "colab_retry_2h_round02_lane03_batch3.json",
+      "expected_result_file": "colab_retry_2h_round02_lane03_batch3.result.json",
+      "notebook_file": "notebooks/colab_retry_2h_round02_lane03_batch3.drive.ipynb",
+      "task_count": 81,
+      "workers": 2
+    },
+    {
+      "lane_id": "colab_retry_2h_round02_lane04_batch13",
+      "bundle_file": "colab_retry_2h_round02_lane04_batch13.json",
+      "expected_result_file": "colab_retry_2h_round02_lane04_batch13.result.json",
+      "notebook_file": "notebooks/colab_retry_2h_round02_lane04_batch13.drive.ipynb",
+      "task_count": 81,
+      "workers": 2
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "actions": [
+    {
+      "action_type": "check",
+      "amount": 0,
+      "label": "Check",
+      "ev_bb": 0.12,
+      "frequency_percent": 35
+    },
+    {
+      "action_type": "bet",
+      "amount": 2.145,
+      "label": "Bet 33% pot",
+      "ev_bb": 0.31,
+      "frequency_percent": 50
+    },
+    {
+      "action_type": "bet",
+      "amount": 4.875,
+      "label": "Bet 75% pot",
+      "ev_bb": 0.22,
+      "frequency_percent": 15
+    }
+  ]
+}
+

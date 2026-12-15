@@ -1,0 +1,11 @@
+{
+  "actions": ["CHECK", "BET 2.000000", "BET 5.000000"],
+  "node_type": "action_node",
+  "player": 0,
+  "strategy": {
+    "actions": ["CHECK", "BET 2.000000", "BET 5.000000"],
+    "strategy": {
+      "AsQs": [0.7728, 0.225, 0.0022]
+    }
+  }
+}

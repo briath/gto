@@ -1,0 +1,67 @@
+{
+  "game": {
+    "type": "nlhe",
+    "format": "tournament",
+    "table_size": 6,
+    "street": "flop"
+  },
+  "hero": {
+    "seat": 3,
+    "position": "BTN",
+    "cards": ["Ah", "Kh"],
+    "stack": 24.5
+  },
+  "players": [
+    {
+      "seat": 1,
+      "position": "SB",
+      "stack": 21.0,
+      "current_bet": 0,
+      "status": "folded"
+    },
+    {
+      "seat": 2,
+      "position": "BB",
+      "stack": 20.0,
+      "current_bet": 0,
+      "status": "active"
+    }
+  ],
+  "board": ["As", "7d", "2c"],
+  "pot": {
+    "total": 5.5,
+    "to_call": 0,
+    "current_bet": 0
+  },
+  "blinds": {
+    "sb": 0.5,
+    "bb": 1.0,
+    "ante": 0.0
+  },
+  "dealer": {
+    "button_seat": 3
+  },
+  "action_history": [
+    {
+      "street": "preflop",
+      "seat": 3,
+      "action": "raise",
+      "amount": 2.5
+    },
+    {
+      "street": "preflop",
+      "seat": 2,
+      "action": "call",
+      "amount": 2.5
+    },
+    {
+      "street": "flop",
+      "seat": 2,
+      "action": "check",
+      "amount": 0
+    }
+  ],
+  "allow_mock_fallback": false,
+  "auto_queue": false,
+  "allow_similar": false
+}

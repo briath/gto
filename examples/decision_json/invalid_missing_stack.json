@@ -1,0 +1,24 @@
+{
+  "game": {
+    "type": "nlhe",
+    "format": "tournament",
+    "street": "flop"
+  },
+  "hero": {
+    "seat": 3,
+    "position": "BTN",
+    "cards": ["Ah", "Kh"]
+  },
+  "players": [],
+  "board": ["As", "7d", "2c"],
+  "pot": {
+    "total": 5.5
+  },
+  "blinds": {
+    "sb": 0.5,
+    "bb": 1.0
+  },
+  "dealer": {
+    "button_seat": 3
+  }
+}

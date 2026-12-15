@@ -1,0 +1,20 @@
+{
+  "hero_cards": ["As", "Qs"],
+  "board_cards": ["Js", "Ts", "8s"],
+  "players": [
+    {"seat": 0, "stack": 32.0, "is_active": true, "position": "BTN"},
+    {"seat": 1, "stack": 28.0, "is_active": true, "position": "BB"}
+  ],
+  "hero_seat": 0,
+  "acting_seat": 0,
+  "button_seat": 0,
+  "small_blind": 0.5,
+  "big_blind": 1.0,
+  "ante": 0.0,
+  "pot_size": 6.5,
+  "current_bet": 0.0,
+  "street": "flop",
+  "action_history": [
+    {"player_seat": 1, "street": "flop", "action_type": "check", "amount": 0}
+  ]
+}

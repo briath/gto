@@ -1,0 +1,63 @@
+{
+  "schema": "pokerbot.approx-model-manifest.v1",
+  "created_at": "2026-06-01T10:30:11.871574Z",
+  "model": {
+    "path": "C:\\Users\\baka-\\Documents\\PokerBOT\\models\\approx_mlp\\btn_vs_bb_flop_shadow_reserved_v3.joblib",
+    "sha256": "4e237b713c620f534205fa0acef8caed0497fa827af5e7eca145657dee113642",
+    "size_bytes": 92408
+  },
+  "dataset": {
+    "path": "C:\\Users\\baka-\\Documents\\PokerBOT\\datasets\\solver_training\\texas_solver_validated.jsonl",
+    "sha256": "37b8b24d212b0930af58a3f4f5c7f2efc3000c852b6b93252f5b5fa8ebc6f410",
+    "size_bytes": 4559934,
+    "row_count": 2603
+  },
+  "splits": {
+    "train": {
+      "path": "C:\\Users\\baka-\\Documents\\PokerBOT\\datasets\\solver_training\\shadow_splits\\train.jsonl",
+      "sha256": "b9c112a1aa2c5ae6ee0cfa9b58af2bf0c0b213b9286ccda193edebc04c4b0316",
+      "size_bytes": 3456445,
+      "row_count": 1972
+    },
+    "validation": {
+      "path": "C:\\Users\\baka-\\Documents\\PokerBOT\\datasets\\solver_training\\shadow_splits\\validation.jsonl",
+      "sha256": "0fdb089261b924674d214d9672ec5c33591ea2d1e0161a24e3866c28596159db",
+      "size_bytes": 457600,
+      "row_count": 261
+    },
+    "test": {
+      "path": "C:\\Users\\baka-\\Documents\\PokerBOT\\datasets\\solver_training\\shadow_splits\\test.jsonl",
+      "sha256": "edbe89cd96350ef96072f4c7474279bd9c6241fc55fed6c70080d49073b54b2c",
+      "size_bytes": 434612,
+      "row_count": 248
+    },
+    "shadow": {
+      "path": "C:\\Users\\baka-\\Documents\\PokerBOT\\datasets\\solver_training\\shadow_splits\\shadow.jsonl",
+      "sha256": "88550f8435db6b28c68127efe3b214c429a806e510388a061ee3738370670b1e",
+      "size_bytes": 213880,
+      "row_count": 122
+    }
+  },
+  "reports": [
+    {
+      "path": "C:\\Users\\baka-\\Documents\\PokerBOT\\reports\\approx_mlp_shadow_reserved_v3_test_evaluation.json",
+      "sha256": "b8ba78f4b195709791a59a4079e70edf696b4dcef0e368434ed94aebaa1435cf",
+      "size_bytes": 194
+    },
+    {
+      "path": "C:\\Users\\baka-\\Documents\\PokerBOT\\reports\\approx_mlp_shadow_reserved_v3_exact_comparison.json",
+      "sha256": "5d773de1a0e592577c8151006407cc33dbdefc3d223a5e73e30b1431dc10021b",
+      "size_bytes": 1380
+    },
+    {
+      "path": "C:\\Users\\baka-\\Documents\\PokerBOT\\reports\\approx_mlp_shadow_reserved_v3_quality_gate.json",
+      "sha256": "24fabfb9e543f5c310c71900bb5cf83f7428741413deda3683275ee43cd14999",
+      "size_bytes": 402
+    }
+  ],
+  "shadow_policy": {
+    "reserved": true,
+    "evaluated": false,
+    "rule": "Do not evaluate the shadow split until model configuration and acceptance thresholds are frozen."
+  }
+}

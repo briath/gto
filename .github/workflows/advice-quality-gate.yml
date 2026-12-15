@@ -1,0 +1,108 @@
+name: Advice Quality Gate
+
+on:
+  workflow_dispatch:
+    inputs:
+      use_history:
+        description: "Download, compare, and upload advice quality history"
+        type: boolean
+        default: true
+      history_guard_mode:
+        description: "History guard mode for workflow-dispatch seeded smoke"
+        type: choice
+        options:
+          - warn
+          - fail
+        default: warn
+  pull_request:
+    paths:
+      - "apps/api/app/main.py"
+      - "apps/api/app/models/schemas.py"
+      - "apps/api/app/core/recommendation_builder.py"
+      - "apps/api/tests/fixtures/advice_smoke/**"
+      - "apps/api/tests/test_advice_smoke_fixtures.py"
+      - "scripts/run_advice_quality_gate.py"
+      - "scripts/export_advice_fixture.py"
+      - "scripts/quality_advice.ps1"
+      - ".github/workflows/advice-quality-gate.yml"
+
+concurrency:
+  group: advice-quality-gate-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  advice-quality-gate:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.10"
+
+      - name: Install API dependencies
+        run: |
+          python -m pip install --upgrade pip
+          if (Test-Path requirements.txt) { python -m pip install -r requirements.txt }
+          python -m pip install pytest
+        shell: pwsh
+
+      - name: Run advice smoke fixtures
+        run: python -m pytest apps/api/tests/test_advice_smoke_fixtures.py -q
+
+      - name: Dry-run advice quality gate
+        run: python scripts/run_advice_quality_gate.py --dry-run --skip-api --report-json reports/advice_gate_dry_run.json --report-md reports/advice_gate_dry_run.md
+
+      - name: Run advice quality gate
+        run: python scripts/run_advice_quality_gate.py --skip-api --require-fixtures --report-json reports/advice_gate.json --report-md reports/advice_gate.md
+
+      - name: Download previous advice history
+        if: github.event_name == 'workflow_dispatch' && inputs.use_history
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python scripts/ci_advice_history.py prepare --history-json reports/advice_quality_gate_history.json
+
+      - name: Run seeded live advice smoke
+        if: github.event_name == 'workflow_dispatch'
+        env:
+          ENABLE_DEBUG_ADVICE_SEED: "true"
+          DEBUG_ADVICE_FIXTURE_TOKEN: "ci-advice-fixture-token"
+        run: |
+          $env:ENABLE_DEBUG_ADVICE_SEED = "true"
+          $env:DEBUG_ADVICE_FIXTURE_TOKEN = "ci-advice-fixture-token"
+          Start-Process -FilePath python -ArgumentList @("-m","uvicorn","app.main:app","--app-dir","apps/api","--host","127.0.0.1","--port","8010") -WindowStyle Hidden
+          Start-Sleep -Seconds 5
+          $historyArgs = @()
+          if ("${{ inputs.use_history }}" -eq "true") {
+            $historyArgs = @(
+              "--append-history",
+              "--compare-history",
+              "--history-json", "reports/advice_quality_gate_history.json",
+              "--history-limit", "50",
+              "--history-guard",
+              "--history-guard-mode", "${{ inputs.history_guard_mode }}",
+              "--forbid-audit-status", "skipped",
+              "--forbid-audit-status", "overwrite_rejected"
+            )
+          }
+          python scripts/run_advice_quality_gate.py --api-base-url http://127.0.0.1:8010 --seed-setup-fixtures --cleanup-seeded-fixtures --cleanup-mode delete_seeded --fetch-debug-audit --report-json reports/advice_gate_seeded.json --report-md reports/advice_gate_seeded.md @historyArgs
+          python scripts/ci_advice_history.py summarize --history-json reports/advice_quality_gate_history.json
+        shell: pwsh
+
+      - name: Upload advice quality history
+        uses: actions/upload-artifact@v4
+        if: always() && github.event_name == 'workflow_dispatch' && inputs.use_history
+        with:
+          name: advice-quality-history
+          path: reports/advice_quality_gate_history.json
+          if-no-files-found: ignore
+
+      - name: Upload advice quality reports
+        uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: advice-quality-gate
+          path: |
+            reports/advice_gate*.json
+            reports/advice_gate*.md
+          if-no-files-found: ignore

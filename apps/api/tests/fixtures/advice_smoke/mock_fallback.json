@@ -1,0 +1,55 @@
+{
+  "case_id": "mock_fallback",
+  "description": "Fallback mode should return an action but clearly mark it as non-GTO.",
+  "request": {
+    "situation": {
+      "hero_cards": ["6h", "5h"],
+      "board_cards": ["Ts", "7d", "2c"],
+      "players": [
+        {"seat": 0, "stack": 28, "is_active": true, "position": "BTN"},
+        {"seat": 1, "stack": 28, "is_active": true, "position": "BB"}
+      ],
+      "hero_seat": 0,
+      "acting_seat": 0,
+      "button_seat": 0,
+      "small_blind": 0.5,
+      "big_blind": 1,
+      "ante": 0,
+      "pot_size": 6,
+      "current_bet": 0,
+      "street": "flop",
+      "action_history": [{"player_seat": 1, "street": "flop", "action_type": "check", "amount": 0}]
+    },
+    "settings": {
+      "ip_range": "AA,KK,AKs,AQs",
+      "oop_range": "QQ,JJ,AQs,KQs",
+      "bet_sizes": [0.33, 0.75],
+      "raise_sizes": [2.5],
+      "all_in_enabled": true,
+      "allin_threshold": null,
+      "accuracy": 0.5,
+      "max_iteration": 100,
+      "threads": 1,
+      "dump_rounds": 1
+    },
+    "solver_kind": "texas_solver",
+    "solver_version": null,
+    "config_name": "advice_smoke",
+    "auto_queue": false,
+    "allow_mock_fallback": true,
+    "allow_similar": false,
+    "queue_if_similar": false,
+    "min_similarity": 0.65,
+    "actor": "advice_smoke",
+    "request_label": "fallback smoke"
+  },
+  "expected": {
+    "status": "fallback",
+    "source": "mock_fallback",
+    "requires_best_action": true,
+    "required_fields": ["summary_ru", "explanation_ru", "warnings", "next_steps", "advisor_response"],
+    "allowed_warning_substrings": ["fallback", "demo", "gto"],
+    "forbid_exact_gto_mask": true
+  },
+  "api_smoke": true
+}

@@ -1,0 +1,2112 @@
+{
+  "schema": "pokerbot.remote-solver-bundle.v1",
+  "bundle_id": "remote_491abb6352544c958adea39f214b6e87",
+  "created_at": "2026-05-31T16:25:39.853571Z",
+  "batch_id": 4,
+  "config_id": "texas_solver_9cf0927b5f8bc167",
+  "worker_id": "colab-deep-demo",
+  "lease_expires_at": "2026-05-31T22:25:37.053264Z",
+  "task_count": 25,
+  "tasks": [
+    {
+      "item_id": 2003,
+      "batch_id": 4,
+      "spot_id": "bb_vs_btn_flop_4h3c2c_ad2d_75bb_bet_e1d517b6",
+      "solution_id": "bb_vs_btn_flop_4h3c2c_ad2d_75bb_bet_e1d517b6__texas_solver_9cf0927b5f8bc167",
+      "situation": {
+        "hero_cards": [
+          "Ad",
+          "2d"
+        ],
+        "board_cards": [
+          "4h",
+          "3c",
+          "2c"
+        ],
+        "players": [
+          {
+            "seat": 2,
+            "stack": 75.0,
+            "is_active": true,
+            "name": null,
+            "position": "BB"
+          },
+          {
+            "seat": 3,
+            "stack": 79.5,
+            "is_active": true,
+            "name": "Hero",
+            "position": "BTN"
+          }
+        ],
+        "hero_seat": 3,
+        "acting_seat": 3,
+        "button_seat": 3,
+        "small_blind": 0.5,
+        "big_blind": 1.0,
+        "ante": 0.0,
+        "pot_size": 5.5,
+        "current_bet": 0.0,
+        "street": "flop",
+        "action_history": [
+          {
+            "player_seat": 3,
+            "street": "preflop",
+            "action_type": "bet",
+            "amount": 2.5,
+            "pot_after_action": null
+          },
+          {
+            "player_seat": 2,
+            "street": "preflop",
+            "action_type": "call",
+            "amount": 2.5,
+            "pot_after_action": null
+          },
+          {
+            "player_seat": 2,
+            "street": "flop",
+            "action_type": "check",
+            "amount": 0.0,
+            "pot_after_action": null
+          }
+        ],
+        "tournament_context": null
+      },
+      "settings": {
+        "ip_range": "AA,KK,QQ,JJ,TT,99:0.75,88:0.75,77:0.5,66:0.25,55:0.25,AK,AQs,AQo:0.75,AJs,AJo:0.5,ATs:0.75,A6s:0.25,A5s:0.75,A4s:0.75,A3s:0.5,A2s:0.5,KQs,KQo:0.5,KJs,KTs:0.75,K5s:0.25,K4s:0.25,QJs:0.75,QTs:0.75,Q9s:0.5,JTs:0.75,J9s:0.75,J8s:0.75,T9s:0.75,T8s:0.75,T7s:0.75,98s:0.75,97s:0.75,96s:0.5,87s:0.75,86s:0.5,85s:0.5,76s:0.75,75s:0.5,65s:0.75,64s:0.5,54s:0.75,53s:0.5,43s:0.5",
+        "oop_range": "QQ:0.5,JJ:0.75,TT,99,88,77,66,55,44,33,22,AKo:0.25,AQs,AQo:0.75,AJs,AJo:0.75,ATs,ATo:0.75,A9s,A8s,A7s,A6s,A5s,A4s,A3s,A2s,KQ,KJ,KTs,KTo:0.5,K9s,K8s,K7s,K6s,K5s,K4s:0.5,K3s:0.5,K2s:0.5,QJ,QTs,Q9s,Q8s,Q7s,JTs,JTo:0.5,J9s,J8s,T9s,T8s,T7s,98s,97s,96s,87s,86s,76s,75s,65s,64s,54s,53s,43s",
+        "bet_sizes": [
+          0.33,
+          0.75
+        ],
+        "raise_sizes": [
+          2.5,
+          3.0
+        ],
+        "all_in_enabled": true,
+        "allin_threshold": null,
+        "accuracy": 0.01,
+        "max_iteration": 100,
+        "threads": 4,
+        "dump_rounds": 1
+      }
+    },
+    {
+      "item_id": 2004,
+      "batch_id": 4,
+      "spot_id": "bb_vs_btn_flop_4h3c2c_ah2h_75bb_bet_e1d517b6",
+      "solution_id": "bb_vs_btn_flop_4h3c2c_ah2h_75bb_bet_e1d517b6__texas_solver_9cf0927b5f8bc167",
+      "situation": {
+        "hero_cards": [
+          "Ah",
+          "2h"
+        ],
+        "board_cards": [
+          "4h",
+          "3c",
+          "2c"
+        ],
+        "players": [
+          {
+            "seat": 2,
+            "stack": 75.0,
+            "is_active": true,
+            "name": null,
+            "position": "BB"
+          },
+          {
+            "seat": 3,
+            "stack": 79.5,
+            "is_active": true,
+            "name": "Hero",
+            "position": "BTN"
+          }
+        ],
+        "hero_seat": 3,
+        "acting_seat": 3,
+        "button_seat": 3,
+        "small_blind": 0.5,
+        "big_blind": 1.0,
+        "ante": 0.0,
+        "pot_size": 5.5,
+        "current_bet": 0.0,
+        "street": "flop",
+        "action_history": [
+          {
+            "player_seat": 3,
+            "street": "preflop",
+            "action_type": "bet",
+            "amount": 2.5,
+            "pot_after_action": null
+          },
+          {
+            "player_seat": 2,
+            "street": "preflop",
+            "action_type": "call",
+            "amount": 2.5,
+            "pot_after_action": null
+          },
+          {
+            "player_seat": 2,
+            "street": "flop",
+            "action_type": "check",
+            "amount": 0.0,
+            "pot_after_action": null
+          }
+        ],
+        "tournament_context": null
+      },
+      "settings": {
+        "ip_range": "AA,KK,QQ,JJ,TT,99:0.75,88:0.75,77:0.5,66:0.25,55:0.25,AK,AQs,AQo:0.75,AJs,AJo:0.5,ATs:0.75,A6s:0.25,A5s:0.75,A4s:0.75,A3s:0.5,A2s:0.5,KQs,KQo:0.5,KJs,KTs:0.75,K5s:0.25,K4s:0.25,QJs:0.75,QTs:0.75,Q9s:0.5,JTs:0.75,J9s:0.75,J8s:0.75,T9s:0.75,T8s:0.75,T7s:0.75,98s:0.75,97s:0.75,96s:0.5,87s:0.75,86s:0.5,85s:0.5,76s:0.75,75s:0.5,65s:0.75,64s:0.5,54s:0.75,53s:0.5,43s:0.5",
+        "oop_range": "QQ:0.5,JJ:0.75,TT,99,88,77,66,55,44,33,22,AKo:0.25,AQs,AQo:0.75,AJs,AJo:0.75,ATs,ATo:0.75,A9s,A8s,A7s,A6s,A5s,A4s,A3s,A2s,KQ,KJ,KTs,KTo:0.5,K9s,K8s,K7s,K6s,K5s,K4s:0.5,K3s:0.5,K2s:0.5,QJ,QTs,Q9s,Q8s,Q7s,JTs,JTo:0.5,J9s,J8s,T9s,T8s,T7s,98s,97s,96s,87s,86s,76s,75s,65s,64s,54s,53s,43s",
+        "bet_sizes": [
+          0.33,
+          0.75
+        ],
+        "raise_sizes": [
+          2.5,
+          3.0
+        ],
+        "all_in_enabled": true,
+        "allin_threshold": null,
+        "accuracy": 0.01,
+        "max_iteration": 100,
+        "threads": 4,
+        "dump_rounds": 1
+      }
+    },
+    {
+      "item_id": 2005,
+      "batch_id": 4,
+      "spot_id": "bb_vs_btn_flop_4h3c2c_as2s_75bb_bet_e1d517b6",
+      "solution_id": "bb_vs_btn_flop_4h3c2c_as2s_75bb_bet_e1d517b6__texas_solver_9cf0927b5f8bc167",
+      "situation": {
+        "hero_cards": [
+          "As",
+          "2s"
+        ],
+        "board_cards": [
+          "4h",
+          "3c",
+          "2c"
+        ],
+        "players": [
+          {
+            "seat": 2,
+            "stack": 75.0,
+            "is_active": true,
+            "name": null,
+            "position": "BB"
+          },
+          {
+            "seat": 3,
+            "stack": 79.5,
+            "is_active": true,
+            "name": "Hero",
+            "position": "BTN"
+          }
+        ],
+        "hero_seat": 3,
+        "acting_seat": 3,
+        "button_seat": 3,
+        "small_blind": 0.5,
+        "big_blind": 1.0,
+        "ante": 0.0,
+        "pot_size": 5.5,
+        "current_bet": 0.0,
+        "street": "flop",
+        "action_history": [
+          {
+            "player_seat": 3,
+            "street": "preflop",
+            "action_type": "bet",
+            "amount": 2.5,
+            "pot_after_action": null
+          },
+          {
+            "player_seat": 2,
+            "street": "preflop",
+            "action_type": "call",
+            "amount": 2.5,
+            "pot_after_action": null
+          },
+          {
+            "player_seat": 2,
+            "street": "flop",
+            "action_type": "check",
+            "amount": 0.0,
+            "pot_after_action": null
+          }
+        ],
+        "tournament_context": null
+      },
+      "settings": {
+        "ip_range": "AA,KK,QQ,JJ,TT,99:0.75,88:0.75,77:0.5,66:0.25,55:0.25,AK,AQs,AQo:0.75,AJs,AJo:0.5,ATs:0.75,A6s:0.25,A5s:0.75,A4s:0.75,A3s:0.5,A2s:0.5,KQs,KQo:0.5,KJs,KTs:0.75,K5s:0.25,K4s:0.25,QJs:0.75,QTs:0.75,Q9s:0.5,JTs:0.75,J9s:0.75,J8s:0.75,T9s:0.75,T8s:0.75,T7s:0.75,98s:0.75,97s:0.75,96s:0.5,87s:0.75,86s:0.5,85s:0.5,76s:0.75,75s:0.5,65s:0.75,64s:0.5,54s:0.75,53s:0.5,43s:0.5",
+        "oop_range": "QQ:0.5,JJ:0.75,TT,99,88,77,66,55,44,33,22,AKo:0.25,AQs,AQo:0.75,AJs,AJo:0.75,ATs,ATo:0.75,A9s,A8s,A7s,A6s,A5s,A4s,A3s,A2s,KQ,KJ,KTs,KTo:0.5,K9s,K8s,K7s,K6s,K5s,K4s:0.5,K3s:0.5,K2s:0.5,QJ,QTs,Q9s,Q8s,Q7s,JTs,JTo:0.5,J9s,J8s,T9s,T8s,T7s,98s,97s,96s,87s,86s,76s,75s,65s,64s,54s,53s,43s",
+        "bet_sizes": [
+          0.33,
+          0.75
+        ],
+        "raise_sizes": [
+          2.5,
+          3.0
+        ],
+        "all_in_enabled": true,
+        "allin_threshold": null,
+        "accuracy": 0.01,
+        "max_iteration": 100,
+        "threads": 4,
+        "dump_rounds": 1
+      }
+    },
+    {
+      "item_id": 2006,
+      "batch_id": 4,
+      "spot_id": "bb_vs_btn_flop_4h3c2c_4d3d_75bb_bet_e1d517b6",
+      "solution_id": "bb_vs_btn_flop_4h3c2c_4d3d_75bb_bet_e1d517b6__texas_solver_9cf0927b5f8bc167",
+      "situation": {
+        "hero_cards": [
+          "4d",
+          "3d"
+        ],
+        "board_cards": [
+          "4h",
+          "3c",
+          "2c"
+        ],
+        "players": [
+          {
+            "seat": 2,
+            "stack": 75.0,
+            "is_active": true,
+            "name": null,
+            "position": "BB"
+          },
+          {
+            "seat": 3,
+            "stack": 79.5,
+            "is_active": true,
+            "name": "Hero",
+            "position": "BTN"
+          }
+        ],
+        "hero_seat": 3,
+        "acting_seat": 3,
+        "button_seat": 3,
+        "small_blind": 0.5,
+        "big_blind": 1.0,
+        "ante": 0.0,
+        "pot_size": 5.5,
+        "current_bet": 0.0,
+        "street": "flop",
+        "action_history": [
+          {
+            "player_seat": 3,
+            "street": "preflop",
+            "action_type": "bet",
+            "amount": 2.5,
+            "pot_after_action": null
+          },
+          {
+            "player_seat": 2,
+            "street": "preflop",
+            "action_type": "call",
+            "amount": 2.5,
+            "pot_after_action": null
+          },
+          {
+            "player_seat": 2,
+            "street": "flop",
+            "action_type": "check",
+            "amount": 0.0,
+            "pot_after_action": null
+          }
+        ],
+        "tournament_context": null
+      },
+      "settings": {
+        "ip_range": "AA,KK,QQ,JJ,TT,99:0.75,88:0.75,77:0.5,66:0.25,55:0.25,AK,AQs,AQo:0.75,AJs,AJo:0.5,ATs:0.75,A6s:0.25,A5s:0.75,A4s:0.75,A3s:0.5,A2s:0.5,KQs,KQo:0.5,KJs,KTs:0.75,K5s:0.25,K4s:0.25,QJs:0.75,QTs:0.75,Q9s:0.5,JTs:0.75,J9s:0.75,J8s:0.75,T9s:0.75,T8s:0.75,T7s:0.75,98s:0.75,97s:0.75,96s:0.5,87s:0.75,86s:0.5,85s:0.5,76s:0.75,75s:0.5,65s:0.75,64s:0.5,54s:0.75,53s:0.5,43s:0.5",
+        "oop_range": "QQ:0.5,JJ:0.75,TT,99,88,77,66,55,44,33,22,AKo:0.25,AQs,AQo:0.75,AJs,AJo:0.75,ATs,ATo:0.75,A9s,A8s,A7s,A6s,A5s,A4s,A3s,A2s,KQ,KJ,KTs,KTo:0.5,K9s,K8s,K7s,K6s,K5s,K4s:0.5,K3s:0.5,K2s:0.5,QJ,QTs,Q9s,Q8s,Q7s,JTs,JTo:0.5,J9s,J8s,T9s,T8s,T7s,98s,97s,96s,87s,86s,76s,75s,65s,64s,54s,53s,43s",
+        "bet_sizes": [
+          0.33,
+          0.75
+        ],
+        "raise_sizes": [
+          2.5,
+          3.0
+        ],
+        "all_in_enabled": true,
+        "allin_threshold": null,
+        "accuracy": 0.01,
+        "max_iteration": 100,
+        "threads": 4,
+        "dump_rounds": 1
+      }
+    },
+    {
+      "item_id": 2007,
+      "batch_id": 4,
+      "spot_id": "bb_vs_btn_flop_jh3c2c_ad2d_75bb_bet_e1d517b6",
+      "solution_id": "bb_vs_btn_flop_jh3c2c_ad2d_75bb_bet_e1d517b6__texas_solver_9cf0927b5f8bc167",
+      "situation": {
+        "hero_cards": [
+          "Ad",
+          "2d"
+        ],
+        "board_cards": [
+          "Jh",
+          "3c",
+          "2c"
+        ],
+        "players": [
+          {
+            "seat": 2,
+            "stack": 75.0,
+            "is_active": true,
+            "name": null,
+            "position": "BB"
+          },
+          {
+            "seat": 3,
+            "stack": 79.5,
+            "is_active": true,
+            "name": "Hero",
+            "position": "BTN"
+          }
+        ],
+        "hero_seat": 3,
+        "acting_seat": 3,
+        "button_seat": 3,
+        "small_blind": 0.5,
+        "big_blind": 1.0,
+        "ante": 0.0,
+        "pot_size": 5.5,
+        "current_bet": 0.0,
+        "street": "flop",
+        "action_history": [
+          {
+            "player_seat": 3,
+            "street": "preflop",
+            "action_type": "bet",
+            "amount": 2.5,
+            "pot_after_action": null
+          },
+          {
+            "player_seat": 2,
+            "street": "preflop",
+            "action_type": "call",
+            "amount": 2.5,
+            "pot_after_action": null
+          },
+          {
+            "player_seat": 2,
+            "street": "flop",
+            "action_type": "check",
+            "amount": 0.0,
+            "pot_after_action": null
+          }
+        ],
+        "tournament_context": null
+      },
+      "settings": {
+        "ip_range": "AA,KK,QQ,JJ,TT,99:0.75,88:0.75,77:0.5,66:0.25,55:0.25,AK,AQs,AQo:0.75,AJs,AJo:0.5,ATs:0.75,A6s:0.25,A5s:0.75,A4s:0.75,A3s:0.5,A2s:0.5,KQs,KQo:0.5,KJs,KTs:0.75,K5s:0.25,K4s:0.25,QJs:0.75,QTs:0.75,Q9s:0.5,JTs:0.75,J9s:0.75,J8s:0.75,T9s:0.75,T8s:0.75,T7s:0.75,98s:0.75,97s:0.75,96s:0.5,87s:0.75,86s:0.5,85s:0.5,76s:0.75,75s:0.5,65s:0.75,64s:0.5,54s:0.75,53s:0.5,43s:0.5",
+        "oop_range": "QQ:0.5,JJ:0.75,TT,99,88,77,66,55,44,33,22,AKo:0.25,AQs,AQo:0.75,AJs,AJo:0.75,ATs,ATo:0.75,A9s,A8s,A7s,A6s,A5s,A4s,A3s,A2s,KQ,KJ,KTs,KTo:0.5,K9s,K8s,K7s,K6s,K5s,K4s:0.5,K3s:0.5,K2s:0.5,QJ,QTs,Q9s,Q8s,Q7s,JTs,JTo:0.5,J9s,J8s,T9s,T8s,T7s,98s,97s,96s,87s,86s,76s,75s,65s,64s,54s,53s,43s",
+        "bet_sizes": [
+          0.33,
+          0.75
+        ],
+        "raise_sizes": [
+          2.5,
+          3.0
+        ],
+        "all_in_enabled": true,
+        "allin_threshold": null,
+        "accuracy": 0.01,
+        "max_iteration": 100,
+        "threads": 4,
+        "dump_rounds": 1
+      }
+    },
+    {
+      "item_id": 2008,
+      "batch_id": 4,
+      "spot_id": "bb_vs_btn_flop_jh3c2c_ah2h_75bb_bet_e1d517b6",
+      "solution_id": "bb_vs_btn_flop_jh3c2c_ah2h_75bb_bet_e1d517b6__texas_solver_9cf0927b5f8bc167",
+      "situation": {
+        "hero_cards": [
+          "Ah",
+          "2h"
+        ],
+        "board_cards": [
+          "Jh",
+          "3c",
+          "2c"
+        ],
+        "players": [
+          {
+            "seat": 2,
+            "stack": 75.0,
+            "is_active": true,
+            "name": null,
+            "position": "BB"
+          },
+          {
+            "seat": 3,
+            "stack": 79.5,
+            "is_active": true,
+            "name": "Hero",
+            "position": "BTN"
+          }
+        ],
+        "hero_seat": 3,
+        "acting_seat": 3,
+        "button_seat": 3,
+        "small_blind": 0.5,
+        "big_blind": 1.0,
+        "ante": 0.0,
+        "pot_size": 5.5,
+        "current_bet": 0.0,
+        "street": "flop",
+        "action_history": [
+          {
+            "player_seat": 3,
+            "street": "preflop",
+            "action_type": "bet",
+            "amount": 2.5,
+            "pot_after_action": null
+          },
+          {
+            "player_seat": 2,
+            "street": "preflop",
+            "action_type": "call",
+            "amount": 2.5,
+            "pot_after_action": null
+          },
+          {
+            "player_seat": 2,
+            "street": "flop",
+            "action_type": "check",
+            "amount": 0.0,
+            "pot_after_action": null
+          }
+        ],
+        "tournament_context": null
+      },
+      "settings": {
+        "ip_range": "AA,KK,QQ,JJ,TT,99:0.75,88:0.75,77:0.5,66:0.25,55:0.25,AK,AQs,AQo:0.75,AJs,AJo:0.5,ATs:0.75,A6s:0.25,A5s:0.75,A4s:0.75,A3s:0.5,A2s:0.5,KQs,KQo:0.5,KJs,KTs:0.75,K5s:0.25,K4s:0.25,QJs:0.75,QTs:0.75,Q9s:0.5,JTs:0.75,J9s:0.75,J8s:0.75,T9s:0.75,T8s:0.75,T7s:0.75,98s:0.75,97s:0.75,96s:0.5,87s:0.75,86s:0.5,85s:0.5,76s:0.75,75s:0.5,65s:0.75,64s:0.5,54s:0.75,53s:0.5,43s:0.5",
+        "oop_range": "QQ:0.5,JJ:0.75,TT,99,88,77,66,55,44,33,22,AKo:0.25,AQs,AQo:0.75,AJs,AJo:0.75,ATs,ATo:0.75,A9s,A8s,A7s,A6s,A5s,A4s,A3s,A2s,KQ,KJ,KTs,KTo:0.5,K9s,K8s,K7s,K6s,K5s,K4s:0.5,K3s:0.5,K2s:0.5,QJ,QTs,Q9s,Q8s,Q7s,JTs,JTo:0.5,J9s,J8s,T9s,T8s,T7s,98s,97s,96s,87s,86s,76s,75s,65s,64s,54s,53s,43s",
+        "bet_sizes": [
+          0.33,
+          0.75
+        ],
+        "raise_sizes": [
+          2.5,
+          3.0
+        ],
+        "all_in_enabled": true,
+        "allin_threshold": null,
+        "accuracy": 0.01,
+        "max_iteration": 100,
+        "threads": 4,
+        "dump_rounds": 1
+      }
+    },
+    {
+      "item_id": 2009,
+      "batch_id": 4,
+      "spot_id": "bb_vs_btn_flop_jh3c2c_as2s_75bb_bet_e1d517b6",
+      "solution_id": "bb_vs_btn_flop_jh3c2c_as2s_75bb_bet_e1d517b6__texas_solver_9cf0927b5f8bc167",
+      "situation": {
+        "hero_cards": [
+          "As",
+          "2s"
+        ],
+        "board_cards": [
+          "Jh",
+          "3c",
+          "2c"
+        ],
+        "players": [
+          {
+            "seat": 2,
+            "stack": 75.0,
+            "is_active": true,
+            "name": null,
+            "position": "BB"
+          },
+          {
+            "seat": 3,
+            "stack": 79.5,
+            "is_active": true,
+            "name": "Hero",
+            "position": "BTN"
+          }
+        ],
+        "hero_seat": 3,
+        "acting_seat": 3,
+        "button_seat": 3,
+        "small_blind": 0.5,
+        "big_blind": 1.0,
+        "ante": 0.0,
+        "pot_size": 5.5,
+        "current_bet": 0.0,
+        "street": "flop",
+        "action_history": [
+          {
+            "player_seat": 3,
+            "street": "preflop",
+            "action_type": "bet",
+            "amount": 2.5,
+            "pot_after_action": null
+          },
+          {
+            "player_seat": 2,
+            "street": "preflop",
+            "action_type": "call",
+            "amount": 2.5,
+            "pot_after_action": null
+          },
+          {
+            "player_seat": 2,
+            "street": "flop",
+            "action_type": "check",
+            "amount": 0.0,
+            "pot_after_action": null
+          }
+        ],
+        "tournament_context": null
+      },
+      "settings": {
+        "ip_range": "AA,KK,QQ,JJ,TT,99:0.75,88:0.75,77:0.5,66:0.25,55:0.25,AK,AQs,AQo:0.75,AJs,AJo:0.5,ATs:0.75,A6s:0.25,A5s:0.75,A4s:0.75,A3s:0.5,A2s:0.5,KQs,KQo:0.5,KJs,KTs:0.75,K5s:0.25,K4s:0.25,QJs:0.75,QTs:0.75,Q9s:0.5,JTs:0.75,J9s:0.75,J8s:0.75,T9s:0.75,T8s:0.75,T7s:0.75,98s:0.75,97s:0.75,96s:0.5,87s:0.75,86s:0.5,85s:0.5,76s:0.75,75s:0.5,65s:0.75,64s:0.5,54s:0.75,53s:0.5,43s:0.5",
+        "oop_range": "QQ:0.5,JJ:0.75,TT,99,88,77,66,55,44,33,22,AKo:0.25,AQs,AQo:0.75,AJs,AJo:0.75,ATs,ATo:0.75,A9s,A8s,A7s,A6s,A5s,A4s,A3s,A2s,KQ,KJ,KTs,KTo:0.5,K9s,K8s,K7s,K6s,K5s,K4s:0.5,K3s:0.5,K2s:0.5,QJ,QTs,Q9s,Q8s,Q7s,JTs,JTo:0.5,J9s,J8s,T9s,T8s,T7s,98s,97s,96s,87s,86s,76s,75s,65s,64s,54s,53s,43s",
+        "bet_sizes": [
+          0.33,
+          0.75
+        ],
+        "raise_sizes": [
+          2.5,
+          3.0
+        ],
+        "all_in_enabled": true,
+        "allin_threshold": null,
+        "accuracy": 0.01,
+        "max_iteration": 100,
+        "threads": 4,
+        "dump_rounds": 1
+      }
+    },
+    {
+      "item_id": 2010,
+      "batch_id": 4,
+      "spot_id": "bb_vs_btn_flop_jh3c2c_4d3d_75bb_bet_e1d517b6",
+      "solution_id": "bb_vs_btn_flop_jh3c2c_4d3d_75bb_bet_e1d517b6__texas_solver_9cf0927b5f8bc167",
+      "situation": {
+        "hero_cards": [
+          "4d",
+          "3d"
+        ],
+        "board_cards": [
+          "Jh",
+          "3c",
+          "2c"
+        ],
+        "players": [
+          {
+            "seat": 2,
+            "stack": 75.0,
+            "is_active": true,
+            "name": null,
+            "position": "BB"
+          },
+          {
+            "seat": 3,
+            "stack": 79.5,
+            "is_active": true,
+            "name": "Hero",
+            "position": "BTN"
+          }
+        ],
+        "hero_seat": 3,
+        "acting_seat": 3,
+        "button_seat": 3,
+        "small_blind": 0.5,
+        "big_blind": 1.0,
+        "ante": 0.0,
+        "pot_size": 5.5,
+        "current_bet": 0.0,
+        "street": "flop",
+        "action_history": [
+          {
+            "player_seat": 3,
+            "street": "preflop",
+            "action_type": "bet",
+            "amount": 2.5,
+            "pot_after_action": null
+          },
+          {
+            "player_seat": 2,
+            "street": "preflop",
+            "action_type": "call",
+            "amount": 2.5,
+            "pot_after_action": null
+          },
+          {
+            "player_seat": 2,
+            "street": "flop",
+            "action_type": "check",
+            "amount": 0.0,
+            "pot_after_action": null
+          }
+        ],
+        "tournament_context": null
+      },
+      "settings": {
+        "ip_range": "AA,KK,QQ,JJ,TT,99:0.75,88:0.75,77:0.5,66:0.25,55:0.25,AK,AQs,AQo:0.75,AJs,AJo:0.5,ATs:0.75,A6s:0.25,A5s:0.75,A4s:0.75,A3s:0.5,A2s:0.5,KQs,KQo:0.5,KJs,KTs:0.75,K5s:0.25,K4s:0.25,QJs:0.75,QTs:0.75,Q9s:0.5,JTs:0.75,J9s:0.75,J8s:0.75,T9s:0.75,T8s:0.75,T7s:0.75,98s:0.75,97s:0.75,96s:0.5,87s:0.75,86s:0.5,85s:0.5,76s:0.75,75s:0.5,65s:0.75,64s:0.5,54s:0.75,53s:0.5,43s:0.5",
+        "oop_range": "QQ:0.5,JJ:0.75,TT,99,88,77,66,55,44,33,22,AKo:0.25,AQs,AQo:0.75,AJs,AJo:0.75,ATs,ATo:0.75,A9s,A8s,A7s,A6s,A5s,A4s,A3s,A2s,KQ,KJ,KTs,KTo:0.5,K9s,K8s,K7s,K6s,K5s,K4s:0.5,K3s:0.5,K2s:0.5,QJ,QTs,Q9s,Q8s,Q7s,JTs,JTo:0.5,J9s,J8s,T9s,T8s,T7s,98s,97s,96s,87s,86s,76s,75s,65s,64s,54s,53s,43s",
+        "bet_sizes": [
+          0.33,
+          0.75
+        ],
+        "raise_sizes": [
+          2.5,
+          3.0
+        ],
+        "all_in_enabled": true,
+        "allin_threshold": null,
+        "accuracy": 0.01,
+        "max_iteration": 100,
+        "threads": 4,
+        "dump_rounds": 1
+      }
+    },
+    {
+      "item_id": 2011,
+      "batch_id": 4,
+      "spot_id": "bb_vs_btn_flop_7h3d2c_ad2d_75bb_bet_e1d517b6",
+      "solution_id": "bb_vs_btn_flop_7h3d2c_ad2d_75bb_bet_e1d517b6__texas_solver_9cf0927b5f8bc167",
+      "situation": {
+        "hero_cards": [
+          "Ad",
+          "2d"
+        ],
+        "board_cards": [
+          "7h",
+          "3d",
+          "2c"
+        ],
+        "players": [
+          {
+            "seat": 2,
+            "stack": 75.0,
+            "is_active": true,
+            "name": null,
+            "position": "BB"
+          },
+          {
+            "seat": 3,
+            "stack": 79.5,
+            "is_active": true,
+            "name": "Hero",
+            "position": "BTN"
+          }
+        ],
+        "hero_seat": 3,
+        "acting_seat": 3,
+        "button_seat": 3,
+        "small_blind": 0.5,
+        "big_blind": 1.0,
+        "ante": 0.0,
+        "pot_size": 5.5,
+        "current_bet": 0.0,
+        "street": "flop",
+        "action_history": [
+          {
+            "player_seat": 3,
+            "street": "preflop",
+            "action_type": "bet",
+            "amount": 2.5,
+            "pot_after_action": null
+          },
+          {
+            "player_seat": 2,
+            "street": "preflop",
+            "action_type": "call",
+            "amount": 2.5,
+            "pot_after_action": null
+          },
+          {
+            "player_seat": 2,
+            "street": "flop",
+            "action_type": "check",
+            "amount": 0.0,
+            "pot_after_action": null
+          }
+        ],
+        "tournament_context": null
+      },
+      "settings": {
+        "ip_range": "AA,KK,QQ,JJ,TT,99:0.75,88:0.75,77:0.5,66:0.25,55:0.25,AK,AQs,AQo:0.75,AJs,AJo:0.5,ATs:0.75,A6s:0.25,A5s:0.75,A4s:0.75,A3s:0.5,A2s:0.5,KQs,KQo:0.5,KJs,KTs:0.75,K5s:0.25,K4s:0.25,QJs:0.75,QTs:0.75,Q9s:0.5,JTs:0.75,J9s:0.75,J8s:0.75,T9s:0.75,T8s:0.75,T7s:0.75,98s:0.75,97s:0.75,96s:0.5,87s:0.75,86s:0.5,85s:0.5,76s:0.75,75s:0.5,65s:0.75,64s:0.5,54s:0.75,53s:0.5,43s:0.5",
+        "oop_range": "QQ:0.5,JJ:0.75,TT,99,88,77,66,55,44,33,22,AKo:0.25,AQs,AQo:0.75,AJs,AJo:0.75,ATs,ATo:0.75,A9s,A8s,A7s,A6s,A5s,A4s,A3s,A2s,KQ,KJ,KTs,KTo:0.5,K9s,K8s,K7s,K6s,K5s,K4s:0.5,K3s:0.5,K2s:0.5,QJ,QTs,Q9s,Q8s,Q7s,JTs,JTo:0.5,J9s,J8s,T9s,T8s,T7s,98s,97s,96s,87s,86s,76s,75s,65s,64s,54s,53s,43s",
+        "bet_sizes": [
+          0.33,
+          0.75
+        ],
+        "raise_sizes": [
+          2.5,
+          3.0
+        ],
+        "all_in_enabled": true,
+        "allin_threshold": null,
+        "accuracy": 0.01,
+        "max_iteration": 100,
+        "threads": 4,
+        "dump_rounds": 1
+      }
+    },
+    {
+      "item_id": 2012,
+      "batch_id": 4,
+      "spot_id": "bb_vs_btn_flop_7h3d2c_ah2h_75bb_bet_e1d517b6",
+      "solution_id": "bb_vs_btn_flop_7h3d2c_ah2h_75bb_bet_e1d517b6__texas_solver_9cf0927b5f8bc167",
+      "situation": {
+        "hero_cards": [
+          "Ah",
+          "2h"
+        ],
+        "board_cards": [
+          "7h",
+          "3d",
+          "2c"
+        ],
+        "players": [
+          {
+            "seat": 2,
+            "stack": 75.0,
+            "is_active": true,
+            "name": null,
+            "position": "BB"
+          },
+          {
+            "seat": 3,
+            "stack": 79.5,
+            "is_active": true,
+            "name": "Hero",
+            "position": "BTN"
+          }
+        ],
+        "hero_seat": 3,
+        "acting_seat": 3,
+        "button_seat": 3,
+        "small_blind": 0.5,
+        "big_blind": 1.0,
+        "ante": 0.0,
+        "pot_size": 5.5,
+        "current_bet": 0.0,
+        "street": "flop",
+        "action_history": [
+          {
+            "player_seat": 3,
+            "street": "preflop",
+            "action_type": "bet",
+            "amount": 2.5,
+            "pot_after_action": null
+          },
+          {
+            "player_seat": 2,
+            "street": "preflop",
+            "action_type": "call",
+            "amount": 2.5,
+            "pot_after_action": null
+          },
+          {
+            "player_seat": 2,
+            "street": "flop",
+            "action_type": "check",
+            "amount": 0.0,
+            "pot_after_action": null
+          }
+        ],
+        "tournament_context": null
+      },
+      "settings": {
+        "ip_range": "AA,KK,QQ,JJ,TT,99:0.75,88:0.75,77:0.5,66:0.25,55:0.25,AK,AQs,AQo:0.75,AJs,AJo:0.5,ATs:0.75,A6s:0.25,A5s:0.75,A4s:0.75,A3s:0.5,A2s:0.5,KQs,KQo:0.5,KJs,KTs:0.75,K5s:0.25,K4s:0.25,QJs:0.75,QTs:0.75,Q9s:0.5,JTs:0.75,J9s:0.75,J8s:0.75,T9s:0.75,T8s:0.75,T7s:0.75,98s:0.75,97s:0.75,96s:0.5,87s:0.75,86s:0.5,85s:0.5,76s:0.75,75s:0.5,65s:0.75,64s:0.5,54s:0.75,53s:0.5,43s:0.5",
+        "oop_range": "QQ:0.5,JJ:0.75,TT,99,88,77,66,55,44,33,22,AKo:0.25,AQs,AQo:0.75,AJs,AJo:0.75,ATs,ATo:0.75,A9s,A8s,A7s,A6s,A5s,A4s,A3s,A2s,KQ,KJ,KTs,KTo:0.5,K9s,K8s,K7s,K6s,K5s,K4s:0.5,K3s:0.5,K2s:0.5,QJ,QTs,Q9s,Q8s,Q7s,JTs,JTo:0.5,J9s,J8s,T9s,T8s,T7s,98s,97s,96s,87s,86s,76s,75s,65s,64s,54s,53s,43s",
+        "bet_sizes": [
+          0.33,
+          0.75
+        ],
+        "raise_sizes": [
+          2.5,
+          3.0
+        ],
+        "all_in_enabled": true,
+        "allin_threshold": null,
+        "accuracy": 0.01,
+        "max_iteration": 100,
+        "threads": 4,
+        "dump_rounds": 1
+      }
+    },
+    {
+      "item_id": 2013,
+      "batch_id": 4,
+      "spot_id": "bb_vs_btn_flop_7h3d2c_as2s_75bb_bet_e1d517b6",
+      "solution_id": "bb_vs_btn_flop_7h3d2c_as2s_75bb_bet_e1d517b6__texas_solver_9cf0927b5f8bc167",
+      "situation": {
+        "hero_cards": [
+          "As",
+          "2s"
+        ],
+        "board_cards": [
+          "7h",
+          "3d",
+          "2c"
+        ],
+        "players": [
+          {
+            "seat": 2,
+            "stack": 75.0,
+            "is_active": true,
+            "name": null,
+            "position": "BB"
+          },
+          {
+            "seat": 3,
+            "stack": 79.5,
+            "is_active": true,
+            "name": "Hero",
+            "position": "BTN"
+          }
+        ],
+        "hero_seat": 3,
+        "acting_seat": 3,
+        "button_seat": 3,
+        "small_blind": 0.5,
+        "big_blind": 1.0,
+        "ante": 0.0,
+        "pot_size": 5.5,
+        "current_bet": 0.0,
+        "street": "flop",
+        "action_history": [
+          {
+            "player_seat": 3,
+            "street": "preflop",
+            "action_type": "bet",
+            "amount": 2.5,
+            "pot_after_action": null
+          },
+          {
+            "player_seat": 2,
+            "street": "preflop",
+            "action_type": "call",
+            "amount": 2.5,
+            "pot_after_action": null
+          },
+          {
+            "player_seat": 2,
+            "street": "flop",
+            "action_type": "check",
+            "amount": 0.0,
+            "pot_after_action": null
+          }
+        ],
+        "tournament_context": null
+      },
+      "settings": {
+        "ip_range": "AA,KK,QQ,JJ,TT,99:0.75,88:0.75,77:0.5,66:0.25,55:0.25,AK,AQs,AQo:0.75,AJs,AJo:0.5,ATs:0.75,A6s:0.25,A5s:0.75,A4s:0.75,A3s:0.5,A2s:0.5,KQs,KQo:0.5,KJs,KTs:0.75,K5s:0.25,K4s:0.25,QJs:0.75,QTs:0.75,Q9s:0.5,JTs:0.75,J9s:0.75,J8s:0.75,T9s:0.75,T8s:0.75,T7s:0.75,98s:0.75,97s:0.75,96s:0.5,87s:0.75,86s:0.5,85s:0.5,76s:0.75,75s:0.5,65s:0.75,64s:0.5,54s:0.75,53s:0.5,43s:0.5",
+        "oop_range": "QQ:0.5,JJ:0.75,TT,99,88,77,66,55,44,33,22,AKo:0.25,AQs,AQo:0.75,AJs,AJo:0.75,ATs,ATo:0.75,A9s,A8s,A7s,A6s,A5s,A4s,A3s,A2s,KQ,KJ,KTs,KTo:0.5,K9s,K8s,K7s,K6s,K5s,K4s:0.5,K3s:0.5,K2s:0.5,QJ,QTs,Q9s,Q8s,Q7s,JTs,JTo:0.5,J9s,J8s,T9s,T8s,T7s,98s,97s,96s,87s,86s,76s,75s,65s,64s,54s,53s,43s",
+        "bet_sizes": [
+          0.33,
+          0.75
+        ],
+        "raise_sizes": [
+          2.5,
+          3.0
+        ],
+        "all_in_enabled": true,
+        "allin_threshold": null,
+        "accuracy": 0.01,
+        "max_iteration": 100,
+        "threads": 4,
+        "dump_rounds": 1
+      }
+    },
+    {
+      "item_id": 2014,
+      "batch_id": 4,
+      "spot_id": "bb_vs_btn_flop_7h3d2c_4c3c_75bb_bet_e1d517b6",
+      "solution_id": "bb_vs_btn_flop_7h3d2c_4c3c_75bb_bet_e1d517b6__texas_solver_9cf0927b5f8bc167",
+      "situation": {
+        "hero_cards": [
+          "4c",
+          "3c"
+        ],
+        "board_cards": [
+          "7h",
+          "3d",
+          "2c"
+        ],
+        "players": [
+          {
+            "seat": 2,
+            "stack": 75.0,
+            "is_active": true,
+            "name": null,
+            "position": "BB"
+          },
+          {
+            "seat": 3,
+            "stack": 79.5,
+            "is_active": true,
+            "name": "Hero",
+            "position": "BTN"
+          }
+        ],
+        "hero_seat": 3,
+        "acting_seat": 3,
+        "button_seat": 3,
+        "small_blind": 0.5,
+        "big_blind": 1.0,
+        "ante": 0.0,
+        "pot_size": 5.5,
+        "current_bet": 0.0,
+        "street": "flop",
+        "action_history": [
+          {
+            "player_seat": 3,
+            "street": "preflop",
+            "action_type": "bet",
+            "amount": 2.5,
+            "pot_after_action": null
+          },
+          {
+            "player_seat": 2,
+            "street": "preflop",
+            "action_type": "call",
+            "amount": 2.5,
+            "pot_after_action": null
+          },
+          {
+            "player_seat": 2,
+            "street": "flop",
+            "action_type": "check",
+            "amount": 0.0,
+            "pot_after_action": null
+          }
+        ],
+        "tournament_context": null
+      },
+      "settings": {
+        "ip_range": "AA,KK,QQ,JJ,TT,99:0.75,88:0.75,77:0.5,66:0.25,55:0.25,AK,AQs,AQo:0.75,AJs,AJo:0.5,ATs:0.75,A6s:0.25,A5s:0.75,A4s:0.75,A3s:0.5,A2s:0.5,KQs,KQo:0.5,KJs,KTs:0.75,K5s:0.25,K4s:0.25,QJs:0.75,QTs:0.75,Q9s:0.5,JTs:0.75,J9s:0.75,J8s:0.75,T9s:0.75,T8s:0.75,T7s:0.75,98s:0.75,97s:0.75,96s:0.5,87s:0.75,86s:0.5,85s:0.5,76s:0.75,75s:0.5,65s:0.75,64s:0.5,54s:0.75,53s:0.5,43s:0.5",
+        "oop_range": "QQ:0.5,JJ:0.75,TT,99,88,77,66,55,44,33,22,AKo:0.25,AQs,AQo:0.75,AJs,AJo:0.75,ATs,ATo:0.75,A9s,A8s,A7s,A6s,A5s,A4s,A3s,A2s,KQ,KJ,KTs,KTo:0.5,K9s,K8s,K7s,K6s,K5s,K4s:0.5,K3s:0.5,K2s:0.5,QJ,QTs,Q9s,Q8s,Q7s,JTs,JTo:0.5,J9s,J8s,T9s,T8s,T7s,98s,97s,96s,87s,86s,76s,75s,65s,64s,54s,53s,43s",
+        "bet_sizes": [
+          0.33,
+          0.75
+        ],
+        "raise_sizes": [
+          2.5,
+          3.0
+        ],
+        "all_in_enabled": true,
+        "allin_threshold": null,
+        "accuracy": 0.01,
+        "max_iteration": 100,
+        "threads": 4,
+        "dump_rounds": 1
+      }
+    },
+    {
+      "item_id": 2015,
+      "batch_id": 4,
+      "spot_id": "bb_vs_btn_flop_ah3d2c_ad2d_75bb_bet_e1d517b6",
+      "solution_id": "bb_vs_btn_flop_ah3d2c_ad2d_75bb_bet_e1d517b6__texas_solver_9cf0927b5f8bc167",
+      "situation": {
+        "hero_cards": [
+          "Ad",
+          "2d"
+        ],
+        "board_cards": [
+          "Ah",
+          "3d",
+          "2c"
+        ],
+        "players": [
+          {
+            "seat": 2,
+            "stack": 75.0,
+            "is_active": true,
+            "name": null,
+            "position": "BB"
+          },
+          {
+            "seat": 3,
+            "stack": 79.5,
+            "is_active": true,
+            "name": "Hero",
+            "position": "BTN"
+          }
+        ],
+        "hero_seat": 3,
+        "acting_seat": 3,
+        "button_seat": 3,
+        "small_blind": 0.5,
+        "big_blind": 1.0,
+        "ante": 0.0,
+        "pot_size": 5.5,
+        "current_bet": 0.0,
+        "street": "flop",
+        "action_history": [
+          {
+            "player_seat": 3,
+            "street": "preflop",
+            "action_type": "bet",
+            "amount": 2.5,
+            "pot_after_action": null
+          },
+          {
+            "player_seat": 2,
+            "street": "preflop",
+            "action_type": "call",
+            "amount": 2.5,
+            "pot_after_action": null
+          },
+          {
+            "player_seat": 2,
+            "street": "flop",
+            "action_type": "check",
+            "amount": 0.0,
+            "pot_after_action": null
+          }
+        ],
+        "tournament_context": null
+      },
+      "settings": {
+        "ip_range": "AA,KK,QQ,JJ,TT,99:0.75,88:0.75,77:0.5,66:0.25,55:0.25,AK,AQs,AQo:0.75,AJs,AJo:0.5,ATs:0.75,A6s:0.25,A5s:0.75,A4s:0.75,A3s:0.5,A2s:0.5,KQs,KQo:0.5,KJs,KTs:0.75,K5s:0.25,K4s:0.25,QJs:0.75,QTs:0.75,Q9s:0.5,JTs:0.75,J9s:0.75,J8s:0.75,T9s:0.75,T8s:0.75,T7s:0.75,98s:0.75,97s:0.75,96s:0.5,87s:0.75,86s:0.5,85s:0.5,76s:0.75,75s:0.5,65s:0.75,64s:0.5,54s:0.75,53s:0.5,43s:0.5",
+        "oop_range": "QQ:0.5,JJ:0.75,TT,99,88,77,66,55,44,33,22,AKo:0.25,AQs,AQo:0.75,AJs,AJo:0.75,ATs,ATo:0.75,A9s,A8s,A7s,A6s,A5s,A4s,A3s,A2s,KQ,KJ,KTs,KTo:0.5,K9s,K8s,K7s,K6s,K5s,K4s:0.5,K3s:0.5,K2s:0.5,QJ,QTs,Q9s,Q8s,Q7s,JTs,JTo:0.5,J9s,J8s,T9s,T8s,T7s,98s,97s,96s,87s,86s,76s,75s,65s,64s,54s,53s,43s",
+        "bet_sizes": [
+          0.33,
+          0.75
+        ],
+        "raise_sizes": [
+          2.5,
+          3.0
+        ],
+        "all_in_enabled": true,
+        "allin_threshold": null,
+        "accuracy": 0.01,
+        "max_iteration": 100,
+        "threads": 4,
+        "dump_rounds": 1
+      }
+    },
+    {
+      "item_id": 2016,
+      "batch_id": 4,
+      "spot_id": "bb_vs_btn_flop_ah3d2c_as2s_75bb_bet_e1d517b6",
+      "solution_id": "bb_vs_btn_flop_ah3d2c_as2s_75bb_bet_e1d517b6__texas_solver_9cf0927b5f8bc167",
+      "situation": {
+        "hero_cards": [
+          "As",
+          "2s"
+        ],
+        "board_cards": [
+          "Ah",
+          "3d",
+          "2c"
+        ],
+        "players": [
+          {
+            "seat": 2,
+            "stack": 75.0,
+            "is_active": true,
+            "name": null,
+            "position": "BB"
+          },
+          {
+            "seat": 3,
+            "stack": 79.5,
+            "is_active": true,
+            "name": "Hero",
+            "position": "BTN"
+          }
+        ],
+        "hero_seat": 3,
+        "acting_seat": 3,
+        "button_seat": 3,
+        "small_blind": 0.5,
+        "big_blind": 1.0,
+        "ante": 0.0,
+        "pot_size": 5.5,
+        "current_bet": 0.0,
+        "street": "flop",
+        "action_history": [
+          {
+            "player_seat": 3,
+            "street": "preflop",
+            "action_type": "bet",
+            "amount": 2.5,
+            "pot_after_action": null
+          },
+          {
+            "player_seat": 2,
+            "street": "preflop",
+            "action_type": "call",
+            "amount": 2.5,
+            "pot_after_action": null
+          },
+          {
+            "player_seat": 2,
+            "street": "flop",
+            "action_type": "check",
+            "amount": 0.0,
+            "pot_after_action": null
+          }
+        ],
+        "tournament_context": null
+      },
+      "settings": {
+        "ip_range": "AA,KK,QQ,JJ,TT,99:0.75,88:0.75,77:0.5,66:0.25,55:0.25,AK,AQs,AQo:0.75,AJs,AJo:0.5,ATs:0.75,A6s:0.25,A5s:0.75,A4s:0.75,A3s:0.5,A2s:0.5,KQs,KQo:0.5,KJs,KTs:0.75,K5s:0.25,K4s:0.25,QJs:0.75,QTs:0.75,Q9s:0.5,JTs:0.75,J9s:0.75,J8s:0.75,T9s:0.75,T8s:0.75,T7s:0.75,98s:0.75,97s:0.75,96s:0.5,87s:0.75,86s:0.5,85s:0.5,76s:0.75,75s:0.5,65s:0.75,64s:0.5,54s:0.75,53s:0.5,43s:0.5",
+        "oop_range": "QQ:0.5,JJ:0.75,TT,99,88,77,66,55,44,33,22,AKo:0.25,AQs,AQo:0.75,AJs,AJo:0.75,ATs,ATo:0.75,A9s,A8s,A7s,A6s,A5s,A4s,A3s,A2s,KQ,KJ,KTs,KTo:0.5,K9s,K8s,K7s,K6s,K5s,K4s:0.5,K3s:0.5,K2s:0.5,QJ,QTs,Q9s,Q8s,Q7s,JTs,JTo:0.5,J9s,J8s,T9s,T8s,T7s,98s,97s,96s,87s,86s,76s,75s,65s,64s,54s,53s,43s",
+        "bet_sizes": [
+          0.33,
+          0.75
+        ],
+        "raise_sizes": [
+          2.5,
+          3.0
+        ],
+        "all_in_enabled": true,
+        "allin_threshold": null,
+        "accuracy": 0.01,
+        "max_iteration": 100,
+        "threads": 4,
+        "dump_rounds": 1
+      }
+    },
+    {
+      "item_id": 2017,
+      "batch_id": 4,
+      "spot_id": "bb_vs_btn_flop_ah3d2c_4c3c_75bb_bet_e1d517b6",
+      "solution_id": "bb_vs_btn_flop_ah3d2c_4c3c_75bb_bet_e1d517b6__texas_solver_9cf0927b5f8bc167",
+      "situation": {
+        "hero_cards": [
+          "4c",
+          "3c"
+        ],
+        "board_cards": [
+          "Ah",
+          "3d",
+          "2c"
+        ],
+        "players": [
+          {
+            "seat": 2,
+            "stack": 75.0,
+            "is_active": true,
+            "name": null,
+            "position": "BB"
+          },
+          {
+            "seat": 3,
+            "stack": 79.5,
+            "is_active": true,
+            "name": "Hero",
+            "position": "BTN"
+          }
+        ],
+        "hero_seat": 3,
+        "acting_seat": 3,
+        "button_seat": 3,
+        "small_blind": 0.5,
+        "big_blind": 1.0,
+        "ante": 0.0,
+        "pot_size": 5.5,
+        "current_bet": 0.0,
+        "street": "flop",
+        "action_history": [
+          {
+            "player_seat": 3,
+            "street": "preflop",
+            "action_type": "bet",
+            "amount": 2.5,
+            "pot_after_action": null
+          },
+          {
+            "player_seat": 2,
+            "street": "preflop",
+            "action_type": "call",
+            "amount": 2.5,
+            "pot_after_action": null
+          },
+          {
+            "player_seat": 2,
+            "street": "flop",
+            "action_type": "check",
+            "amount": 0.0,
+            "pot_after_action": null
+          }
+        ],
+        "tournament_context": null
+      },
+      "settings": {
+        "ip_range": "AA,KK,QQ,JJ,TT,99:0.75,88:0.75,77:0.5,66:0.25,55:0.25,AK,AQs,AQo:0.75,AJs,AJo:0.5,ATs:0.75,A6s:0.25,A5s:0.75,A4s:0.75,A3s:0.5,A2s:0.5,KQs,KQo:0.5,KJs,KTs:0.75,K5s:0.25,K4s:0.25,QJs:0.75,QTs:0.75,Q9s:0.5,JTs:0.75,J9s:0.75,J8s:0.75,T9s:0.75,T8s:0.75,T7s:0.75,98s:0.75,97s:0.75,96s:0.5,87s:0.75,86s:0.5,85s:0.5,76s:0.75,75s:0.5,65s:0.75,64s:0.5,54s:0.75,53s:0.5,43s:0.5",
+        "oop_range": "QQ:0.5,JJ:0.75,TT,99,88,77,66,55,44,33,22,AKo:0.25,AQs,AQo:0.75,AJs,AJo:0.75,ATs,ATo:0.75,A9s,A8s,A7s,A6s,A5s,A4s,A3s,A2s,KQ,KJ,KTs,KTo:0.5,K9s,K8s,K7s,K6s,K5s,K4s:0.5,K3s:0.5,K2s:0.5,QJ,QTs,Q9s,Q8s,Q7s,JTs,JTo:0.5,J9s,J8s,T9s,T8s,T7s,98s,97s,96s,87s,86s,76s,75s,65s,64s,54s,53s,43s",
+        "bet_sizes": [
+          0.33,
+          0.75
+        ],
+        "raise_sizes": [
+          2.5,
+          3.0
+        ],
+        "all_in_enabled": true,
+        "allin_threshold": null,
+        "accuracy": 0.01,
+        "max_iteration": 100,
+        "threads": 4,
+        "dump_rounds": 1
+      }
+    },
+    {
+      "item_id": 2018,
+      "batch_id": 4,
+      "spot_id": "bb_vs_btn_flop_ah3d2c_5c3c_75bb_bet_e1d517b6",
+      "solution_id": "bb_vs_btn_flop_ah3d2c_5c3c_75bb_bet_e1d517b6__texas_solver_9cf0927b5f8bc167",
+      "situation": {
+        "hero_cards": [
+          "5c",
+          "3c"
+        ],
+        "board_cards": [
+          "Ah",
+          "3d",
+          "2c"
+        ],
+        "players": [
+          {
+            "seat": 2,
+            "stack": 75.0,
+            "is_active": true,
+            "name": null,
+            "position": "BB"
+          },
+          {
+            "seat": 3,
+            "stack": 79.5,
+            "is_active": true,
+            "name": "Hero",
+            "position": "BTN"
+          }
+        ],
+        "hero_seat": 3,
+        "acting_seat": 3,
+        "button_seat": 3,
+        "small_blind": 0.5,
+        "big_blind": 1.0,
+        "ante": 0.0,
+        "pot_size": 5.5,
+        "current_bet": 0.0,
+        "street": "flop",
+        "action_history": [
+          {
+            "player_seat": 3,
+            "street": "preflop",
+            "action_type": "bet",
+            "amount": 2.5,
+            "pot_after_action": null
+          },
+          {
+            "player_seat": 2,
+            "street": "preflop",
+            "action_type": "call",
+            "amount": 2.5,
+            "pot_after_action": null
+          },
+          {
+            "player_seat": 2,
+            "street": "flop",
+            "action_type": "check",
+            "amount": 0.0,
+            "pot_after_action": null
+          }
+        ],
+        "tournament_context": null
+      },
+      "settings": {
+        "ip_range": "AA,KK,QQ,JJ,TT,99:0.75,88:0.75,77:0.5,66:0.25,55:0.25,AK,AQs,AQo:0.75,AJs,AJo:0.5,ATs:0.75,A6s:0.25,A5s:0.75,A4s:0.75,A3s:0.5,A2s:0.5,KQs,KQo:0.5,KJs,KTs:0.75,K5s:0.25,K4s:0.25,QJs:0.75,QTs:0.75,Q9s:0.5,JTs:0.75,J9s:0.75,J8s:0.75,T9s:0.75,T8s:0.75,T7s:0.75,98s:0.75,97s:0.75,96s:0.5,87s:0.75,86s:0.5,85s:0.5,76s:0.75,75s:0.5,65s:0.75,64s:0.5,54s:0.75,53s:0.5,43s:0.5",
+        "oop_range": "QQ:0.5,JJ:0.75,TT,99,88,77,66,55,44,33,22,AKo:0.25,AQs,AQo:0.75,AJs,AJo:0.75,ATs,ATo:0.75,A9s,A8s,A7s,A6s,A5s,A4s,A3s,A2s,KQ,KJ,KTs,KTo:0.5,K9s,K8s,K7s,K6s,K5s,K4s:0.5,K3s:0.5,K2s:0.5,QJ,QTs,Q9s,Q8s,Q7s,JTs,JTo:0.5,J9s,J8s,T9s,T8s,T7s,98s,97s,96s,87s,86s,76s,75s,65s,64s,54s,53s,43s",
+        "bet_sizes": [
+          0.33,
+          0.75
+        ],
+        "raise_sizes": [
+          2.5,
+          3.0
+        ],
+        "all_in_enabled": true,
+        "allin_threshold": null,
+        "accuracy": 0.01,
+        "max_iteration": 100,
+        "threads": 4,
+        "dump_rounds": 1
+      }
+    },
+    {
+      "item_id": 2019,
+      "batch_id": 4,
+      "spot_id": "bb_vs_btn_flop_th3h2c_ad2d_75bb_bet_e1d517b6",
+      "solution_id": "bb_vs_btn_flop_th3h2c_ad2d_75bb_bet_e1d517b6__texas_solver_9cf0927b5f8bc167",
+      "situation": {
+        "hero_cards": [
+          "Ad",
+          "2d"
+        ],
+        "board_cards": [
+          "Th",
+          "3h",
+          "2c"
+        ],
+        "players": [
+          {
+            "seat": 2,
+            "stack": 75.0,
+            "is_active": true,
+            "name": null,
+            "position": "BB"
+          },
+          {
+            "seat": 3,
+            "stack": 79.5,
+            "is_active": true,
+            "name": "Hero",
+            "position": "BTN"
+          }
+        ],
+        "hero_seat": 3,
+        "acting_seat": 3,
+        "button_seat": 3,
+        "small_blind": 0.5,
+        "big_blind": 1.0,
+        "ante": 0.0,
+        "pot_size": 5.5,
+        "current_bet": 0.0,
+        "street": "flop",
+        "action_history": [
+          {
+            "player_seat": 3,
+            "street": "preflop",
+            "action_type": "bet",
+            "amount": 2.5,
+            "pot_after_action": null
+          },
+          {
+            "player_seat": 2,
+            "street": "preflop",
+            "action_type": "call",
+            "amount": 2.5,
+            "pot_after_action": null
+          },
+          {
+            "player_seat": 2,
+            "street": "flop",
+            "action_type": "check",
+            "amount": 0.0,
+            "pot_after_action": null
+          }
+        ],
+        "tournament_context": null
+      },
+      "settings": {
+        "ip_range": "AA,KK,QQ,JJ,TT,99:0.75,88:0.75,77:0.5,66:0.25,55:0.25,AK,AQs,AQo:0.75,AJs,AJo:0.5,ATs:0.75,A6s:0.25,A5s:0.75,A4s:0.75,A3s:0.5,A2s:0.5,KQs,KQo:0.5,KJs,KTs:0.75,K5s:0.25,K4s:0.25,QJs:0.75,QTs:0.75,Q9s:0.5,JTs:0.75,J9s:0.75,J8s:0.75,T9s:0.75,T8s:0.75,T7s:0.75,98s:0.75,97s:0.75,96s:0.5,87s:0.75,86s:0.5,85s:0.5,76s:0.75,75s:0.5,65s:0.75,64s:0.5,54s:0.75,53s:0.5,43s:0.5",
+        "oop_range": "QQ:0.5,JJ:0.75,TT,99,88,77,66,55,44,33,22,AKo:0.25,AQs,AQo:0.75,AJs,AJo:0.75,ATs,ATo:0.75,A9s,A8s,A7s,A6s,A5s,A4s,A3s,A2s,KQ,KJ,KTs,KTo:0.5,K9s,K8s,K7s,K6s,K5s,K4s:0.5,K3s:0.5,K2s:0.5,QJ,QTs,Q9s,Q8s,Q7s,JTs,JTo:0.5,J9s,J8s,T9s,T8s,T7s,98s,97s,96s,87s,86s,76s,75s,65s,64s,54s,53s,43s",
+        "bet_sizes": [
+          0.33,
+          0.75
+        ],
+        "raise_sizes": [
+          2.5,
+          3.0
+        ],
+        "all_in_enabled": true,
+        "allin_threshold": null,
+        "accuracy": 0.01,
+        "max_iteration": 100,
+        "threads": 4,
+        "dump_rounds": 1
+      }
+    },
+    {
+      "item_id": 2020,
+      "batch_id": 4,
+      "spot_id": "bb_vs_btn_flop_th3h2c_ah2h_75bb_bet_e1d517b6",
+      "solution_id": "bb_vs_btn_flop_th3h2c_ah2h_75bb_bet_e1d517b6__texas_solver_9cf0927b5f8bc167",
+      "situation": {
+        "hero_cards": [
+          "Ah",
+          "2h"
+        ],
+        "board_cards": [
+          "Th",
+          "3h",
+          "2c"
+        ],
+        "players": [
+          {
+            "seat": 2,
+            "stack": 75.0,
+            "is_active": true,
+            "name": null,
+            "position": "BB"
+          },
+          {
+            "seat": 3,
+            "stack": 79.5,
+            "is_active": true,
+            "name": "Hero",
+            "position": "BTN"
+          }
+        ],
+        "hero_seat": 3,
+        "acting_seat": 3,
+        "button_seat": 3,
+        "small_blind": 0.5,
+        "big_blind": 1.0,
+        "ante": 0.0,
+        "pot_size": 5.5,
+        "current_bet": 0.0,
+        "street": "flop",
+        "action_history": [
+          {
+            "player_seat": 3,
+            "street": "preflop",
+            "action_type": "bet",
+            "amount": 2.5,
+            "pot_after_action": null
+          },
+          {
+            "player_seat": 2,
+            "street": "preflop",
+            "action_type": "call",
+            "amount": 2.5,
+            "pot_after_action": null
+          },
+          {
+            "player_seat": 2,
+            "street": "flop",
+            "action_type": "check",
+            "amount": 0.0,
+            "pot_after_action": null
+          }
+        ],
+        "tournament_context": null
+      },
+      "settings": {
+        "ip_range": "AA,KK,QQ,JJ,TT,99:0.75,88:0.75,77:0.5,66:0.25,55:0.25,AK,AQs,AQo:0.75,AJs,AJo:0.5,ATs:0.75,A6s:0.25,A5s:0.75,A4s:0.75,A3s:0.5,A2s:0.5,KQs,KQo:0.5,KJs,KTs:0.75,K5s:0.25,K4s:0.25,QJs:0.75,QTs:0.75,Q9s:0.5,JTs:0.75,J9s:0.75,J8s:0.75,T9s:0.75,T8s:0.75,T7s:0.75,98s:0.75,97s:0.75,96s:0.5,87s:0.75,86s:0.5,85s:0.5,76s:0.75,75s:0.5,65s:0.75,64s:0.5,54s:0.75,53s:0.5,43s:0.5",
+        "oop_range": "QQ:0.5,JJ:0.75,TT,99,88,77,66,55,44,33,22,AKo:0.25,AQs,AQo:0.75,AJs,AJo:0.75,ATs,ATo:0.75,A9s,A8s,A7s,A6s,A5s,A4s,A3s,A2s,KQ,KJ,KTs,KTo:0.5,K9s,K8s,K7s,K6s,K5s,K4s:0.5,K3s:0.5,K2s:0.5,QJ,QTs,Q9s,Q8s,Q7s,JTs,JTo:0.5,J9s,J8s,T9s,T8s,T7s,98s,97s,96s,87s,86s,76s,75s,65s,64s,54s,53s,43s",
+        "bet_sizes": [
+          0.33,
+          0.75
+        ],
+        "raise_sizes": [
+          2.5,
+          3.0
+        ],
+        "all_in_enabled": true,
+        "allin_threshold": null,
+        "accuracy": 0.01,
+        "max_iteration": 100,
+        "threads": 4,
+        "dump_rounds": 1
+      }
+    },
+    {
+      "item_id": 2021,
+      "batch_id": 4,
+      "spot_id": "bb_vs_btn_flop_th3h2c_as2s_75bb_bet_e1d517b6",
+      "solution_id": "bb_vs_btn_flop_th3h2c_as2s_75bb_bet_e1d517b6__texas_solver_9cf0927b5f8bc167",
+      "situation": {
+        "hero_cards": [
+          "As",
+          "2s"
+        ],
+        "board_cards": [
+          "Th",
+          "3h",
+          "2c"
+        ],
+        "players": [
+          {
+            "seat": 2,
+            "stack": 75.0,
+            "is_active": true,
+            "name": null,
+            "position": "BB"
+          },
+          {
+            "seat": 3,
+            "stack": 79.5,
+            "is_active": true,
+            "name": "Hero",
+            "position": "BTN"
+          }
+        ],
+        "hero_seat": 3,
+        "acting_seat": 3,
+        "button_seat": 3,
+        "small_blind": 0.5,
+        "big_blind": 1.0,
+        "ante": 0.0,
+        "pot_size": 5.5,
+        "current_bet": 0.0,
+        "street": "flop",
+        "action_history": [
+          {
+            "player_seat": 3,
+            "street": "preflop",
+            "action_type": "bet",
+            "amount": 2.5,
+            "pot_after_action": null
+          },
+          {
+            "player_seat": 2,
+            "street": "preflop",
+            "action_type": "call",
+            "amount": 2.5,
+            "pot_after_action": null
+          },
+          {
+            "player_seat": 2,
+            "street": "flop",
+            "action_type": "check",
+            "amount": 0.0,
+            "pot_after_action": null
+          }
+        ],
+        "tournament_context": null
+      },
+      "settings": {
+        "ip_range": "AA,KK,QQ,JJ,TT,99:0.75,88:0.75,77:0.5,66:0.25,55:0.25,AK,AQs,AQo:0.75,AJs,AJo:0.5,ATs:0.75,A6s:0.25,A5s:0.75,A4s:0.75,A3s:0.5,A2s:0.5,KQs,KQo:0.5,KJs,KTs:0.75,K5s:0.25,K4s:0.25,QJs:0.75,QTs:0.75,Q9s:0.5,JTs:0.75,J9s:0.75,J8s:0.75,T9s:0.75,T8s:0.75,T7s:0.75,98s:0.75,97s:0.75,96s:0.5,87s:0.75,86s:0.5,85s:0.5,76s:0.75,75s:0.5,65s:0.75,64s:0.5,54s:0.75,53s:0.5,43s:0.5",
+        "oop_range": "QQ:0.5,JJ:0.75,TT,99,88,77,66,55,44,33,22,AKo:0.25,AQs,AQo:0.75,AJs,AJo:0.75,ATs,ATo:0.75,A9s,A8s,A7s,A6s,A5s,A4s,A3s,A2s,KQ,KJ,KTs,KTo:0.5,K9s,K8s,K7s,K6s,K5s,K4s:0.5,K3s:0.5,K2s:0.5,QJ,QTs,Q9s,Q8s,Q7s,JTs,JTo:0.5,J9s,J8s,T9s,T8s,T7s,98s,97s,96s,87s,86s,76s,75s,65s,64s,54s,53s,43s",
+        "bet_sizes": [
+          0.33,
+          0.75
+        ],
+        "raise_sizes": [
+          2.5,
+          3.0
+        ],
+        "all_in_enabled": true,
+        "allin_threshold": null,
+        "accuracy": 0.01,
+        "max_iteration": 100,
+        "threads": 4,
+        "dump_rounds": 1
+      }
+    },
+    {
+      "item_id": 2022,
+      "batch_id": 4,
+      "spot_id": "bb_vs_btn_flop_th3h2c_4c3c_75bb_bet_e1d517b6",
+      "solution_id": "bb_vs_btn_flop_th3h2c_4c3c_75bb_bet_e1d517b6__texas_solver_9cf0927b5f8bc167",
+      "situation": {
+        "hero_cards": [
+          "4c",
+          "3c"
+        ],
+        "board_cards": [
+          "Th",
+          "3h",
+          "2c"
+        ],
+        "players": [
+          {
+            "seat": 2,
+            "stack": 75.0,
+            "is_active": true,
+            "name": null,
+            "position": "BB"
+          },
+          {
+            "seat": 3,
+            "stack": 79.5,
+            "is_active": true,
+            "name": "Hero",
+            "position": "BTN"
+          }
+        ],
+        "hero_seat": 3,
+        "acting_seat": 3,
+        "button_seat": 3,
+        "small_blind": 0.5,
+        "big_blind": 1.0,
+        "ante": 0.0,
+        "pot_size": 5.5,
+        "current_bet": 0.0,
+        "street": "flop",
+        "action_history": [
+          {
+            "player_seat": 3,
+            "street": "preflop",
+            "action_type": "bet",
+            "amount": 2.5,
+            "pot_after_action": null
+          },
+          {
+            "player_seat": 2,
+            "street": "preflop",
+            "action_type": "call",
+            "amount": 2.5,
+            "pot_after_action": null
+          },
+          {
+            "player_seat": 2,
+            "street": "flop",
+            "action_type": "check",
+            "amount": 0.0,
+            "pot_after_action": null
+          }
+        ],
+        "tournament_context": null
+      },
+      "settings": {
+        "ip_range": "AA,KK,QQ,JJ,TT,99:0.75,88:0.75,77:0.5,66:0.25,55:0.25,AK,AQs,AQo:0.75,AJs,AJo:0.5,ATs:0.75,A6s:0.25,A5s:0.75,A4s:0.75,A3s:0.5,A2s:0.5,KQs,KQo:0.5,KJs,KTs:0.75,K5s:0.25,K4s:0.25,QJs:0.75,QTs:0.75,Q9s:0.5,JTs:0.75,J9s:0.75,J8s:0.75,T9s:0.75,T8s:0.75,T7s:0.75,98s:0.75,97s:0.75,96s:0.5,87s:0.75,86s:0.5,85s:0.5,76s:0.75,75s:0.5,65s:0.75,64s:0.5,54s:0.75,53s:0.5,43s:0.5",
+        "oop_range": "QQ:0.5,JJ:0.75,TT,99,88,77,66,55,44,33,22,AKo:0.25,AQs,AQo:0.75,AJs,AJo:0.75,ATs,ATo:0.75,A9s,A8s,A7s,A6s,A5s,A4s,A3s,A2s,KQ,KJ,KTs,KTo:0.5,K9s,K8s,K7s,K6s,K5s,K4s:0.5,K3s:0.5,K2s:0.5,QJ,QTs,Q9s,Q8s,Q7s,JTs,JTo:0.5,J9s,J8s,T9s,T8s,T7s,98s,97s,96s,87s,86s,76s,75s,65s,64s,54s,53s,43s",
+        "bet_sizes": [
+          0.33,
+          0.75
+        ],
+        "raise_sizes": [
+          2.5,
+          3.0
+        ],
+        "all_in_enabled": true,
+        "allin_threshold": null,
+        "accuracy": 0.01,
+        "max_iteration": 100,
+        "threads": 4,
+        "dump_rounds": 1
+      }
+    },
+    {
+      "item_id": 2023,
+      "batch_id": 4,
+      "spot_id": "bb_vs_btn_flop_6h3s2c_ad2d_75bb_bet_e1d517b6",
+      "solution_id": "bb_vs_btn_flop_6h3s2c_ad2d_75bb_bet_e1d517b6__texas_solver_9cf0927b5f8bc167",
+      "situation": {
+        "hero_cards": [
+          "Ad",
+          "2d"
+        ],
+        "board_cards": [
+          "6h",
+          "3s",
+          "2c"
+        ],
+        "players": [
+          {
+            "seat": 2,
+            "stack": 75.0,
+            "is_active": true,
+            "name": null,
+            "position": "BB"
+          },
+          {
+            "seat": 3,
+            "stack": 79.5,
+            "is_active": true,
+            "name": "Hero",
+            "position": "BTN"
+          }
+        ],
+        "hero_seat": 3,
+        "acting_seat": 3,
+        "button_seat": 3,
+        "small_blind": 0.5,
+        "big_blind": 1.0,
+        "ante": 0.0,
+        "pot_size": 5.5,
+        "current_bet": 0.0,
+        "street": "flop",
+        "action_history": [
+          {
+            "player_seat": 3,
+            "street": "preflop",
+            "action_type": "bet",
+            "amount": 2.5,
+            "pot_after_action": null
+          },
+          {
+            "player_seat": 2,
+            "street": "preflop",
+            "action_type": "call",
+            "amount": 2.5,
+            "pot_after_action": null
+          },
+          {
+            "player_seat": 2,
+            "street": "flop",
+            "action_type": "check",
+            "amount": 0.0,
+            "pot_after_action": null
+          }
+        ],
+        "tournament_context": null
+      },
+      "settings": {
+        "ip_range": "AA,KK,QQ,JJ,TT,99:0.75,88:0.75,77:0.5,66:0.25,55:0.25,AK,AQs,AQo:0.75,AJs,AJo:0.5,ATs:0.75,A6s:0.25,A5s:0.75,A4s:0.75,A3s:0.5,A2s:0.5,KQs,KQo:0.5,KJs,KTs:0.75,K5s:0.25,K4s:0.25,QJs:0.75,QTs:0.75,Q9s:0.5,JTs:0.75,J9s:0.75,J8s:0.75,T9s:0.75,T8s:0.75,T7s:0.75,98s:0.75,97s:0.75,96s:0.5,87s:0.75,86s:0.5,85s:0.5,76s:0.75,75s:0.5,65s:0.75,64s:0.5,54s:0.75,53s:0.5,43s:0.5",
+        "oop_range": "QQ:0.5,JJ:0.75,TT,99,88,77,66,55,44,33,22,AKo:0.25,AQs,AQo:0.75,AJs,AJo:0.75,ATs,ATo:0.75,A9s,A8s,A7s,A6s,A5s,A4s,A3s,A2s,KQ,KJ,KTs,KTo:0.5,K9s,K8s,K7s,K6s,K5s,K4s:0.5,K3s:0.5,K2s:0.5,QJ,QTs,Q9s,Q8s,Q7s,JTs,JTo:0.5,J9s,J8s,T9s,T8s,T7s,98s,97s,96s,87s,86s,76s,75s,65s,64s,54s,53s,43s",
+        "bet_sizes": [
+          0.33,
+          0.75
+        ],
+        "raise_sizes": [
+          2.5,
+          3.0
+        ],
+        "all_in_enabled": true,
+        "allin_threshold": null,
+        "accuracy": 0.01,
+        "max_iteration": 100,
+        "threads": 4,
+        "dump_rounds": 1
+      }
+    },
+    {
+      "item_id": 2024,
+      "batch_id": 4,
+      "spot_id": "bb_vs_btn_flop_6h3s2c_ah2h_75bb_bet_e1d517b6",
+      "solution_id": "bb_vs_btn_flop_6h3s2c_ah2h_75bb_bet_e1d517b6__texas_solver_9cf0927b5f8bc167",
+      "situation": {
+        "hero_cards": [
+          "Ah",
+          "2h"
+        ],
+        "board_cards": [
+          "6h",
+          "3s",
+          "2c"
+        ],
+        "players": [
+          {
+            "seat": 2,
+            "stack": 75.0,
+            "is_active": true,
+            "name": null,
+            "position": "BB"
+          },
+          {
+            "seat": 3,
+            "stack": 79.5,
+            "is_active": true,
+            "name": "Hero",
+            "position": "BTN"
+          }
+        ],
+        "hero_seat": 3,
+        "acting_seat": 3,
+        "button_seat": 3,
+        "small_blind": 0.5,
+        "big_blind": 1.0,
+        "ante": 0.0,
+        "pot_size": 5.5,
+        "current_bet": 0.0,
+        "street": "flop",
+        "action_history": [
+          {
+            "player_seat": 3,
+            "street": "preflop",
+            "action_type": "bet",
+            "amount": 2.5,
+            "pot_after_action": null
+          },
+          {
+            "player_seat": 2,
+            "street": "preflop",
+            "action_type": "call",
+            "amount": 2.5,
+            "pot_after_action": null
+          },
+          {
+            "player_seat": 2,
+            "street": "flop",
+            "action_type": "check",
+            "amount": 0.0,
+            "pot_after_action": null
+          }
+        ],
+        "tournament_context": null
+      },
+      "settings": {
+        "ip_range": "AA,KK,QQ,JJ,TT,99:0.75,88:0.75,77:0.5,66:0.25,55:0.25,AK,AQs,AQo:0.75,AJs,AJo:0.5,ATs:0.75,A6s:0.25,A5s:0.75,A4s:0.75,A3s:0.5,A2s:0.5,KQs,KQo:0.5,KJs,KTs:0.75,K5s:0.25,K4s:0.25,QJs:0.75,QTs:0.75,Q9s:0.5,JTs:0.75,J9s:0.75,J8s:0.75,T9s:0.75,T8s:0.75,T7s:0.75,98s:0.75,97s:0.75,96s:0.5,87s:0.75,86s:0.5,85s:0.5,76s:0.75,75s:0.5,65s:0.75,64s:0.5,54s:0.75,53s:0.5,43s:0.5",
+        "oop_range": "QQ:0.5,JJ:0.75,TT,99,88,77,66,55,44,33,22,AKo:0.25,AQs,AQo:0.75,AJs,AJo:0.75,ATs,ATo:0.75,A9s,A8s,A7s,A6s,A5s,A4s,A3s,A2s,KQ,KJ,KTs,KTo:0.5,K9s,K8s,K7s,K6s,K5s,K4s:0.5,K3s:0.5,K2s:0.5,QJ,QTs,Q9s,Q8s,Q7s,JTs,JTo:0.5,J9s,J8s,T9s,T8s,T7s,98s,97s,96s,87s,86s,76s,75s,65s,64s,54s,53s,43s",
+        "bet_sizes": [
+          0.33,
+          0.75
+        ],
+        "raise_sizes": [
+          2.5,
+          3.0
+        ],
+        "all_in_enabled": true,
+        "allin_threshold": null,
+        "accuracy": 0.01,
+        "max_iteration": 100,
+        "threads": 4,
+        "dump_rounds": 1
+      }
+    },
+    {
+      "item_id": 2025,
+      "batch_id": 4,
+      "spot_id": "bb_vs_btn_flop_6h3s2c_as2s_75bb_bet_e1d517b6",
+      "solution_id": "bb_vs_btn_flop_6h3s2c_as2s_75bb_bet_e1d517b6__texas_solver_9cf0927b5f8bc167",
+      "situation": {
+        "hero_cards": [
+          "As",
+          "2s"
+        ],
+        "board_cards": [
+          "6h",
+          "3s",
+          "2c"
+        ],
+        "players": [
+          {
+            "seat": 2,
+            "stack": 75.0,
+            "is_active": true,
+            "name": null,
+            "position": "BB"
+          },
+          {
+            "seat": 3,
+            "stack": 79.5,
+            "is_active": true,
+            "name": "Hero",
+            "position": "BTN"
+          }
+        ],
+        "hero_seat": 3,
+        "acting_seat": 3,
+        "button_seat": 3,
+        "small_blind": 0.5,
+        "big_blind": 1.0,
+        "ante": 0.0,
+        "pot_size": 5.5,
+        "current_bet": 0.0,
+        "street": "flop",
+        "action_history": [
+          {
+            "player_seat": 3,
+            "street": "preflop",
+            "action_type": "bet",
+            "amount": 2.5,
+            "pot_after_action": null
+          },
+          {
+            "player_seat": 2,
+            "street": "preflop",
+            "action_type": "call",
+            "amount": 2.5,
+            "pot_after_action": null
+          },
+          {
+            "player_seat": 2,
+            "street": "flop",
+            "action_type": "check",
+            "amount": 0.0,
+            "pot_after_action": null
+          }
+        ],
+        "tournament_context": null
+      },
+      "settings": {
+        "ip_range": "AA,KK,QQ,JJ,TT,99:0.75,88:0.75,77:0.5,66:0.25,55:0.25,AK,AQs,AQo:0.75,AJs,AJo:0.5,ATs:0.75,A6s:0.25,A5s:0.75,A4s:0.75,A3s:0.5,A2s:0.5,KQs,KQo:0.5,KJs,KTs:0.75,K5s:0.25,K4s:0.25,QJs:0.75,QTs:0.75,Q9s:0.5,JTs:0.75,J9s:0.75,J8s:0.75,T9s:0.75,T8s:0.75,T7s:0.75,98s:0.75,97s:0.75,96s:0.5,87s:0.75,86s:0.5,85s:0.5,76s:0.75,75s:0.5,65s:0.75,64s:0.5,54s:0.75,53s:0.5,43s:0.5",
+        "oop_range": "QQ:0.5,JJ:0.75,TT,99,88,77,66,55,44,33,22,AKo:0.25,AQs,AQo:0.75,AJs,AJo:0.75,ATs,ATo:0.75,A9s,A8s,A7s,A6s,A5s,A4s,A3s,A2s,KQ,KJ,KTs,KTo:0.5,K9s,K8s,K7s,K6s,K5s,K4s:0.5,K3s:0.5,K2s:0.5,QJ,QTs,Q9s,Q8s,Q7s,JTs,JTo:0.5,J9s,J8s,T9s,T8s,T7s,98s,97s,96s,87s,86s,76s,75s,65s,64s,54s,53s,43s",
+        "bet_sizes": [
+          0.33,
+          0.75
+        ],
+        "raise_sizes": [
+          2.5,
+          3.0
+        ],
+        "all_in_enabled": true,
+        "allin_threshold": null,
+        "accuracy": 0.01,
+        "max_iteration": 100,
+        "threads": 4,
+        "dump_rounds": 1
+      }
+    },
+    {
+      "item_id": 2026,
+      "batch_id": 4,
+      "spot_id": "bb_vs_btn_flop_6h3s2c_4c3c_75bb_bet_e1d517b6",
+      "solution_id": "bb_vs_btn_flop_6h3s2c_4c3c_75bb_bet_e1d517b6__texas_solver_9cf0927b5f8bc167",
+      "situation": {
+        "hero_cards": [
+          "4c",
+          "3c"
+        ],
+        "board_cards": [
+          "6h",
+          "3s",
+          "2c"
+        ],
+        "players": [
+          {
+            "seat": 2,
+            "stack": 75.0,
+            "is_active": true,
+            "name": null,
+            "position": "BB"
+          },
+          {
+            "seat": 3,
+            "stack": 79.5,
+            "is_active": true,
+            "name": "Hero",
+            "position": "BTN"
+          }
+        ],
+        "hero_seat": 3,
+        "acting_seat": 3,
+        "button_seat": 3,
+        "small_blind": 0.5,
+        "big_blind": 1.0,
+        "ante": 0.0,
+        "pot_size": 5.5,
+        "current_bet": 0.0,
+        "street": "flop",
+        "action_history": [
+          {
+            "player_seat": 3,
+            "street": "preflop",
+            "action_type": "bet",
+            "amount": 2.5,
+            "pot_after_action": null
+          },
+          {
+            "player_seat": 2,
+            "street": "preflop",
+            "action_type": "call",
+            "amount": 2.5,
+            "pot_after_action": null
+          },
+          {
+            "player_seat": 2,
+            "street": "flop",
+            "action_type": "check",
+            "amount": 0.0,
+            "pot_after_action": null
+          }
+        ],
+        "tournament_context": null
+      },
+      "settings": {
+        "ip_range": "AA,KK,QQ,JJ,TT,99:0.75,88:0.75,77:0.5,66:0.25,55:0.25,AK,AQs,AQo:0.75,AJs,AJo:0.5,ATs:0.75,A6s:0.25,A5s:0.75,A4s:0.75,A3s:0.5,A2s:0.5,KQs,KQo:0.5,KJs,KTs:0.75,K5s:0.25,K4s:0.25,QJs:0.75,QTs:0.75,Q9s:0.5,JTs:0.75,J9s:0.75,J8s:0.75,T9s:0.75,T8s:0.75,T7s:0.75,98s:0.75,97s:0.75,96s:0.5,87s:0.75,86s:0.5,85s:0.5,76s:0.75,75s:0.5,65s:0.75,64s:0.5,54s:0.75,53s:0.5,43s:0.5",
+        "oop_range": "QQ:0.5,JJ:0.75,TT,99,88,77,66,55,44,33,22,AKo:0.25,AQs,AQo:0.75,AJs,AJo:0.75,ATs,ATo:0.75,A9s,A8s,A7s,A6s,A5s,A4s,A3s,A2s,KQ,KJ,KTs,KTo:0.5,K9s,K8s,K7s,K6s,K5s,K4s:0.5,K3s:0.5,K2s:0.5,QJ,QTs,Q9s,Q8s,Q7s,JTs,JTo:0.5,J9s,J8s,T9s,T8s,T7s,98s,97s,96s,87s,86s,76s,75s,65s,64s,54s,53s,43s",
+        "bet_sizes": [
+          0.33,
+          0.75
+        ],
+        "raise_sizes": [
+          2.5,
+          3.0
+        ],
+        "all_in_enabled": true,
+        "allin_threshold": null,
+        "accuracy": 0.01,
+        "max_iteration": 100,
+        "threads": 4,
+        "dump_rounds": 1
+      }
+    },
+    {
+      "item_id": 2027,
+      "batch_id": 4,
+      "spot_id": "bb_vs_btn_flop_kh3s2c_ad2d_75bb_bet_e1d517b6",
+      "solution_id": "bb_vs_btn_flop_kh3s2c_ad2d_75bb_bet_e1d517b6__texas_solver_9cf0927b5f8bc167",
+      "situation": {
+        "hero_cards": [
+          "Ad",
+          "2d"
+        ],
+        "board_cards": [
+          "Kh",
+          "3s",
+          "2c"
+        ],
+        "players": [
+          {
+            "seat": 2,
+            "stack": 75.0,
+            "is_active": true,
+            "name": null,
+            "position": "BB"
+          },
+          {
+            "seat": 3,
+            "stack": 79.5,
+            "is_active": true,
+            "name": "Hero",
+            "position": "BTN"
+          }
+        ],
+        "hero_seat": 3,
+        "acting_seat": 3,
+        "button_seat": 3,
+        "small_blind": 0.5,
+        "big_blind": 1.0,
+        "ante": 0.0,
+        "pot_size": 5.5,
+        "current_bet": 0.0,
+        "street": "flop",
+        "action_history": [
+          {
+            "player_seat": 3,
+            "street": "preflop",
+            "action_type": "bet",
+            "amount": 2.5,
+            "pot_after_action": null
+          },
+          {
+            "player_seat": 2,
+            "street": "preflop",
+            "action_type": "call",
+            "amount": 2.5,
+            "pot_after_action": null
+          },
+          {
+            "player_seat": 2,
+            "street": "flop",
+            "action_type": "check",
+            "amount": 0.0,
+            "pot_after_action": null
+          }
+        ],
+        "tournament_context": null
+      },
+      "settings": {
+        "ip_range": "AA,KK,QQ,JJ,TT,99:0.75,88:0.75,77:0.5,66:0.25,55:0.25,AK,AQs,AQo:0.75,AJs,AJo:0.5,ATs:0.75,A6s:0.25,A5s:0.75,A4s:0.75,A3s:0.5,A2s:0.5,KQs,KQo:0.5,KJs,KTs:0.75,K5s:0.25,K4s:0.25,QJs:0.75,QTs:0.75,Q9s:0.5,JTs:0.75,J9s:0.75,J8s:0.75,T9s:0.75,T8s:0.75,T7s:0.75,98s:0.75,97s:0.75,96s:0.5,87s:0.75,86s:0.5,85s:0.5,76s:0.75,75s:0.5,65s:0.75,64s:0.5,54s:0.75,53s:0.5,43s:0.5",
+        "oop_range": "QQ:0.5,JJ:0.75,TT,99,88,77,66,55,44,33,22,AKo:0.25,AQs,AQo:0.75,AJs,AJo:0.75,ATs,ATo:0.75,A9s,A8s,A7s,A6s,A5s,A4s,A3s,A2s,KQ,KJ,KTs,KTo:0.5,K9s,K8s,K7s,K6s,K5s,K4s:0.5,K3s:0.5,K2s:0.5,QJ,QTs,Q9s,Q8s,Q7s,JTs,JTo:0.5,J9s,J8s,T9s,T8s,T7s,98s,97s,96s,87s,86s,76s,75s,65s,64s,54s,53s,43s",
+        "bet_sizes": [
+          0.33,
+          0.75
+        ],
+        "raise_sizes": [
+          2.5,
+          3.0
+        ],
+        "all_in_enabled": true,
+        "allin_threshold": null,
+        "accuracy": 0.01,
+        "max_iteration": 100,
+        "threads": 4,
+        "dump_rounds": 1
+      }
+    }
+  ]
+}
